@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-29T13:29:40.922Z",
+  "generated_at": "2026-11-29T14:29:45.395Z",
   "method": "Wednesday spread-based upset screen plus exact-price governance",
   "coverage": {
     "all_current_threshold_candidates_represented": true,
@@ -14,14 +14,14 @@
     {
       "game_id": "2026-W12-NO-CIN",
       "team": "NO",
-      "moneyline": 408,
+      "moneyline": 410,
       "eligible": true,
       "nearThreshold": false,
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
-      "market_implied_probability": 0.1969,
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
+      "market_implied_probability": 0.1961,
       "reason": null,
       "spread": "Cincinnati Bengals -9.5",
       "structuralFair": "Cincinnati Bengals -0.3",
@@ -57,19 +57,67 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 408 via ESPN DraftKings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 410 via ESPN DraftKings; threshold qualification is separate from recommendation."
     },
     {
-      "game_id": "2026-W12-TEN-JAX",
-      "team": "TEN",
-      "moneyline": 600,
+      "game_id": "2026-W12-ATL-MIN",
+      "team": "ATL",
+      "moneyline": 253,
       "eligible": true,
       "nearThreshold": false,
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
-      "market_implied_probability": 0.1429,
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
+      "market_implied_probability": 0.2833,
+      "reason": null,
+      "spread": "Minnesota Vikings -6.5",
+      "structuralFair": "Minnesota Vikings -10.8",
+      "criteria": [
+        {
+          "name": "market-underdog-profile",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Atlanta Falcons is 6.5 points from the current spread favorite."
+        },
+        {
+          "name": "structural-resistance",
+          "status": "FAIL",
+          "passed": false,
+          "evidence": "Current structural lean MIN; structural fair Minnesota Vikings -10.8."
+        },
+        {
+          "name": "prior-quality-gap",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Preseason prior -2.68 vs opponent 0.72."
+        },
+        {
+          "name": "recent-form",
+          "status": "PENDING",
+          "passed": false,
+          "evidence": "No completed live sample."
+        },
+        {
+          "name": "availability",
+          "status": "PENDING",
+          "passed": false,
+          "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
+        }
+      ],
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 253 via ESPN DraftKings; threshold qualification is separate from recommendation."
+    },
+    {
+      "game_id": "2026-W12-TEN-JAX",
+      "team": "TEN",
+      "moneyline": 630,
+      "eligible": true,
+      "nearThreshold": false,
+      "status": "PRICE_QUALIFIED-RESEARCH",
+      "minimum_playable_ml": "NOT_VALIDATED",
+      "priceSource": "ESPN DraftKings",
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
+      "market_implied_probability": 0.137,
       "reason": null,
       "spread": "Jacksonville Jaguars -13.5",
       "structuralFair": "Jacksonville Jaguars -0.5",
@@ -105,55 +153,7 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 600 via ESPN DraftKings; threshold qualification is separate from recommendation."
-    },
-    {
-      "game_id": "2026-W12-BAL-HOU",
-      "team": "BAL",
-      "moneyline": 253,
-      "eligible": true,
-      "nearThreshold": false,
-      "status": "PRICE_QUALIFIED-RESEARCH",
-      "minimum_playable_ml": "NOT_VALIDATED",
-      "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
-      "market_implied_probability": 0.2833,
-      "reason": null,
-      "spread": "Houston Texans -6.5",
-      "structuralFair": "Baltimore Ravens -4.9",
-      "criteria": [
-        {
-          "name": "market-underdog-profile",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Baltimore Ravens is 6.5 points from the current spread favorite."
-        },
-        {
-          "name": "structural-resistance",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Current structural lean BAL; structural fair Baltimore Ravens -4.9."
-        },
-        {
-          "name": "prior-quality-gap",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Preseason prior 2.16 vs opponent 5.66."
-        },
-        {
-          "name": "recent-form",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Prior-week scoring margin -2."
-        },
-        {
-          "name": "availability",
-          "status": "PENDING",
-          "passed": false,
-          "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
-        }
-      ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 253 via ESPN DraftKings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 630 via ESPN DraftKings; threshold qualification is separate from recommendation."
     },
     {
       "game_id": "2026-W12-WSH-ARI",
@@ -164,7 +164,7 @@
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
       "market_implied_probability": 0.2717,
       "reason": null,
       "spread": "Washington Commanders -6.5",
@@ -208,14 +208,14 @@
     {
       "game_id": "2026-W12-NYG-IND",
       "team": "IND",
-      "moneyline": 207,
+      "moneyline": 208,
       "eligible": false,
       "nearThreshold": true,
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
-      "market_implied_probability": 0.3257,
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
+      "market_implied_probability": 0.3247,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "New York Giants -4.5",
       "structuralFair": "Indianapolis Colts -9.7",
@@ -251,19 +251,19 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 207 via ESPN DraftKings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 208 via ESPN DraftKings; threshold qualification is separate from recommendation."
     },
     {
       "game_id": "2026-W12-NYJ-MIA",
       "team": "MIA",
-      "moneyline": 228,
+      "moneyline": 227,
       "eligible": false,
       "nearThreshold": true,
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
-      "market_implied_probability": 0.3049,
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
+      "market_implied_probability": 0.3058,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "New York Jets -6",
       "structuralFair": "Miami Dolphins -6.9",
@@ -299,46 +299,46 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 228 via ESPN DraftKings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 227 via ESPN DraftKings; threshold qualification is separate from recommendation."
     },
     {
-      "game_id": "2026-W12-ATL-MIN",
-      "team": "ATL",
+      "game_id": "2026-W12-BAL-HOU",
+      "team": "BAL",
       "moneyline": 249,
       "eligible": false,
       "nearThreshold": true,
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
       "market_implied_probability": 0.2865,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
-      "spread": "Minnesota Vikings -6.5",
-      "structuralFair": "Minnesota Vikings -10.8",
+      "spread": "Houston Texans -6.5",
+      "structuralFair": "Baltimore Ravens -4.9",
       "criteria": [
         {
           "name": "market-underdog-profile",
           "status": "PASS",
           "passed": true,
-          "evidence": "Atlanta Falcons is 6.5 points from the current spread favorite."
+          "evidence": "Baltimore Ravens is 6.5 points from the current spread favorite."
         },
         {
           "name": "structural-resistance",
-          "status": "FAIL",
-          "passed": false,
-          "evidence": "Current structural lean MIN; structural fair Minnesota Vikings -10.8."
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Current structural lean BAL; structural fair Baltimore Ravens -4.9."
         },
         {
           "name": "prior-quality-gap",
           "status": "PASS",
           "passed": true,
-          "evidence": "Preseason prior -2.68 vs opponent 0.72."
+          "evidence": "Preseason prior 2.16 vs opponent 5.66."
         },
         {
           "name": "recent-form",
-          "status": "PENDING",
-          "passed": false,
-          "evidence": "No completed live sample."
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Prior-week scoring margin -2."
         },
         {
           "name": "availability",
@@ -352,14 +352,14 @@
     {
       "game_id": "2026-W12-LV-CLE",
       "team": "LV",
-      "moneyline": 218,
+      "moneyline": 217,
       "eligible": false,
       "nearThreshold": true,
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-29T13:29:40.382Z",
-      "market_implied_probability": 0.3145,
+      "priceObservedAt": "2026-11-29T14:29:44.314Z",
+      "market_implied_probability": 0.3155,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "Cleveland Browns -6",
       "structuralFair": "Las Vegas Raiders -5.2",
@@ -395,9 +395,9 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 218 via ESPN DraftKings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 217 via ESPN DraftKings; threshold qualification is separate from recommendation."
     }
   ],
   "price_pending": [],
-  "narrativeReconciledAt": "2026-11-29T13:29:51.875Z"
+  "narrativeReconciledAt": "2026-11-29T14:30:00.132Z"
 }
