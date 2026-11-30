@@ -1,29 +1,26 @@
 {
   "season": 2026,
   "week": 12,
-  "checkedAt": "2026-11-30T01:29:49.967584+00:00",
+  "checkedAt": "2026-11-30T02:33:49.281744+00:00",
   "games": [
     {
       "game_id": "2026-W12-LV-CLE",
       "kickoff": "2026-11-30T01:20Z",
-      "temp_f": 45,
-      "wind_mph": 9.0,
-      "gust_mph": 18.4,
-      "precip_chance_pct": 98,
+      "temp_f": null,
+      "wind_mph": null,
+      "gust_mph": null,
+      "precip_chance_pct": null,
       "forecast_timestamp": "2026-11-29T20:01:23+00:00",
       "sources": [
         "https://api.weather.gov/points/41.5061,-81.6995",
-        "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly",
-        "https://api.weather.gov/gridpoints/CLE/83,65"
+        "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly"
       ],
-      "wind_speed_raw": "9 mph",
-      "wind_direction": "SE",
-      "forecast_hour_start": "2026-11-29T20:00:00-05:00",
-      "forecast_hour_end": "2026-11-29T21:00:00-05:00",
-      "conditions": "Light Rain",
-      "verification_status": "verified official NWS kickoff-containing hourly forecast",
-      "gust_unit_original": "wmoUnit:km_h-1",
-      "retrieved_at": "2026-11-30T01:29:49.967563+00:00"
+      "verification_status": "unavailable: official hourly feed does not cover target kickoff",
+      "feed_valid_range": [
+        "2026-11-29T21:00:00-05:00",
+        "2026-12-06T09:00:00-05:00"
+      ],
+      "retrieved_at": "2026-11-30T02:33:49.281729+00:00"
     },
     {
       "game_id": "2026-W12-CAR-TB",
@@ -45,7 +42,7 @@
       "conditions": "Mostly Cloudy",
       "verification_status": "verified official NWS kickoff-containing hourly forecast",
       "gust_unit_original": "wmoUnit:km_h-1",
-      "retrieved_at": "2026-11-30T01:29:49.967581+00:00"
+      "retrieved_at": "2026-11-30T02:33:49.281741+00:00"
     }
   ]
 }
