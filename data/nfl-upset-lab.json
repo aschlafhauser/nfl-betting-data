@@ -1,29 +1,28 @@
 {
   "season": 2026,
   "week": 12,
-  "generated_at": "2026-11-30T00:50:13.813Z",
+  "generated_at": "2026-11-30T01:29:50.012Z",
   "method": "Wednesday spread-based upset screen plus exact-price governance",
   "coverage": {
     "all_current_threshold_candidates_represented": true,
     "selected_week_games": 16,
-    "spread_screen_candidates": 0,
-    "near_threshold_watch": 1,
+    "spread_screen_candidates": 1,
+    "near_threshold_watch": 0,
     "price_policy": "Exact moneylines never inferred from spreads."
   },
-  "candidates": [],
-  "near_threshold_watch": [
+  "candidates": [
     {
       "game_id": "2026-W12-LV-CLE",
       "team": "LV",
-      "moneyline": 218,
+      "moneyline": null,
       "eligible": false,
-      "nearThreshold": true,
-      "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
-      "minimum_playable_ml": "NOT_VALIDATED",
-      "priceSource": "ESPN DraftKings",
-      "priceObservedAt": "2026-11-30T00:50:12.361Z",
-      "market_implied_probability": 0.3145,
-      "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
+      "nearThreshold": false,
+      "status": "PRICE_PENDING",
+      "minimum_playable_ml": "PRICE_PENDING",
+      "priceSource": null,
+      "priceObservedAt": null,
+      "market_implied_probability": null,
+      "reason": null,
       "spread": "Cleveland Browns -6.5",
       "structuralFair": "Las Vegas Raiders -5.2",
       "criteria": [
@@ -58,9 +57,59 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 218 via ESPN DraftKings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Exact moneyline is not inferred; price qualification waits for a directly observed governed ML."
     }
   ],
-  "price_pending": [],
-  "narrativeReconciledAt": "2026-11-30T00:50:31.949Z"
+  "near_threshold_watch": [],
+  "price_pending": [
+    {
+      "game_id": "2026-W12-LV-CLE",
+      "team": "LV",
+      "moneyline": null,
+      "eligible": false,
+      "nearThreshold": false,
+      "status": "PRICE_PENDING",
+      "minimum_playable_ml": "PRICE_PENDING",
+      "priceSource": null,
+      "priceObservedAt": null,
+      "market_implied_probability": null,
+      "reason": null,
+      "spread": "Cleveland Browns -6.5",
+      "structuralFair": "Las Vegas Raiders -5.2",
+      "criteria": [
+        {
+          "name": "market-underdog-profile",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Las Vegas Raiders is 6.5 points from the current spread favorite."
+        },
+        {
+          "name": "structural-resistance",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Current structural lean LV; structural fair Las Vegas Raiders -5.2."
+        },
+        {
+          "name": "prior-quality-gap",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Preseason prior -4.30 vs opponent -5.44."
+        },
+        {
+          "name": "recent-form",
+          "status": "FAIL",
+          "passed": false,
+          "evidence": "Prior-week scoring margin -14."
+        },
+        {
+          "name": "availability",
+          "status": "PENDING",
+          "passed": false,
+          "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
+        }
+      ],
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Exact moneyline is not inferred; price qualification waits for a directly observed governed ML."
+    }
+  ],
+  "narrativeReconciledAt": "2026-11-30T01:30:06.795Z"
 }
