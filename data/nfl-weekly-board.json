@@ -1,638 +1,68 @@
 {
   "season": 2026,
-  "week": 12,
-  "generated_at": "2026-12-01T01:03:59.171Z",
+  "week": 13,
+  "generated_at": "2026-12-01T01:41:26.951433+00:00",
   "schedule_source": "Canonical selected-week NFL board + ESPN scoreboard reconciliation",
   "market_source": "ESPN selected-week odds feed; exact sportsbook/juice required before execution",
   "games": [
     {
-      "id": "401873079",
-      "canonical_game_id": "2026-W12-GB-LAR",
-      "away": "Green Bay Packers",
-      "home": "Los Angeles Rams",
-      "away_abbr": "GB",
-      "home_abbr": "LAR",
-      "kickoff": "2026-11-26T01:00Z",
-      "kickoff_local": "2026-11-26T01:00Z",
-      "tv": "Netflix",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Los Angeles Rams -2.5",
-        "spread": "LAR -3.5",
-        "total": 43.5,
-        "home_margin": 2.5,
-        "home_team_sportsbook_spread": -2.5,
-        "moneyline": {
-          "away": 116,
-          "home": -137
-        },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-26T00:45:54.139Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Los Angeles Rams -3.5",
-        "opening_reference": {
-          "spread": "Los Angeles Rams -3.5",
-          "homeBookSpread": -3.5,
-          "total": 49.5,
-          "moneyline": {
-            "away": "+164",
-            "home": "-198"
-          },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-26T00:45:54.139Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Los Angeles Rams -3.5",
-        "fair_spread_home_margin": 3.507,
-        "executable_edge": 1.007,
-        "edge_side": "LAR",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Los Angeles Rams -3.5",
-        "structural_home_margin": 7.535,
-        "structural_edge": 5.035,
-        "base_structural_home_margin": 8.9,
-        "advanced_process_adjustment": -1.365,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Los Angeles Rams -7.5",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -0.221,
-          "homeProcessRatingPoints": 2.972,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -1.365
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.748,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873081",
-      "canonical_game_id": "2026-W12-CHI-DET",
-      "away": "Chicago Bears",
-      "home": "Detroit Lions",
-      "away_abbr": "CHI",
-      "home_abbr": "DET",
-      "kickoff": "2026-11-26T18:00Z",
-      "kickoff_local": "2026-11-26T18:00Z",
-      "tv": "CBS",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Chicago Bears -1.5",
-        "spread": "CHI -1.5",
-        "total": 56.5,
-        "home_margin": -1.5,
-        "home_team_sportsbook_spread": 1.5,
-        "moneyline": {
-          "away": -115,
-          "home": -103
-        },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-26T17:29:58.032Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Detroit Lions -2.5",
-        "opening_reference": {
-          "spread": "Detroit Lions -2.5",
-          "homeBookSpread": -2.5,
-          "total": 51.5,
-          "moneyline": {
-            "away": "+114",
-            "home": "-135"
-          },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-26T17:29:58.032Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Chicago Bears -1.1",
-        "fair_spread_home_margin": -1.061,
-        "executable_edge": 0.439,
-        "edge_side": "DET",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Chicago Bears -1.1",
-        "structural_home_margin": 0.697,
-        "structural_edge": 2.197,
-        "base_structural_home_margin": 1.204,
-        "advanced_process_adjustment": -0.507,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Detroit Lions -0.7",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": 1.329,
-          "homeProcessRatingPoints": 1.582,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -0.507
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0.134,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873080",
-      "canonical_game_id": "2026-W12-PHI-DAL",
-      "away": "Philadelphia Eagles",
-      "home": "Dallas Cowboys",
-      "away_abbr": "PHI",
-      "home_abbr": "DAL",
-      "kickoff": "2026-11-26T21:30Z",
-      "kickoff_local": "2026-11-26T21:30Z",
-      "tv": "Fox",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Dallas Cowboys -8.5",
-        "spread": "DAL -8.5",
-        "total": 49.5,
-        "home_margin": 8.5,
-        "home_team_sportsbook_spread": -8.5,
-        "moneyline": {
-          "away": 368,
-          "home": -477
-        },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-26T21:29:34.614Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Dallas Cowboys -1.5",
-        "opening_reference": {
-          "spread": "Dallas Cowboys -1.5",
-          "homeBookSpread": -1.5,
-          "total": 49.5,
-          "moneyline": {
-            "away": "+100",
-            "home": "-120"
-          },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-26T21:29:34.614Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Dallas Cowboys -5.9",
-        "fair_spread_home_margin": 5.904,
-        "executable_edge": -2.596,
-        "edge_side": "PHI",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Dallas Cowboys -5.9",
-        "structural_home_margin": -4.478,
-        "structural_edge": 12.978,
-        "base_structural_home_margin": -0.139,
-        "advanced_process_adjustment": -4.339,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Philadelphia Eagles -4.5",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -3.072,
-          "homeProcessRatingPoints": -0.033,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -4.339
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.168,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873082",
-      "canonical_game_id": "2026-W12-KC-BUF",
+      "id": "401873096",
+      "canonical_game_id": "2026-W13-KC-LAR",
       "away": "Kansas City Chiefs",
-      "home": "Buffalo Bills",
+      "home": "Los Angeles Rams",
       "away_abbr": "KC",
-      "home_abbr": "BUF",
-      "kickoff": "2026-11-27T01:20Z",
-      "kickoff_local": "2026-11-27T01:20Z",
-      "tv": "NBC",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Buffalo Bills -3",
-        "spread": "BUF -3",
-        "total": 46.5,
-        "home_margin": 3,
-        "home_team_sportsbook_spread": -3,
-        "moneyline": {
-          "away": 132,
-          "home": -156
-        },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-27T00:45:28.653Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Buffalo Bills -2.5",
-        "opening_reference": {
-          "spread": "Buffalo Bills -2.5",
-          "homeBookSpread": -2.5,
-          "total": 49.5,
-          "moneyline": {
-            "away": "+114",
-            "home": "-135"
-          },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-27T00:45:28.653Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Buffalo Bills -3.2",
-        "fair_spread_home_margin": 3.163,
-        "executable_edge": 0.163,
-        "edge_side": "BUF",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Buffalo Bills -3.2",
-        "structural_home_margin": 3.817,
-        "structural_edge": 0.817,
-        "base_structural_home_margin": 1.099,
-        "advanced_process_adjustment": 2.718,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Buffalo Bills -3.8",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": 3.413,
-          "homeProcessRatingPoints": 2.784,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 2.718
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.524,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873083",
-      "canonical_game_id": "2026-W12-DEN-PIT",
-      "away": "Denver Broncos",
-      "home": "Pittsburgh Steelers",
-      "away_abbr": "DEN",
-      "home_abbr": "PIT",
-      "kickoff": "2026-11-27T20:00Z",
-      "kickoff_local": "2026-11-27T20:00Z",
+      "home_abbr": "LAR",
+      "kickoff": "2026-12-04T01:15Z",
+      "kickoff_local": "2026-12-04T01:15Z",
       "tv": "Prime Video",
       "priority": "High",
       "stage": "high-priority-audit",
       "market": {
-        "spread_display": "Denver Broncos -4.5",
-        "spread": "DEN -2.5",
-        "total": 36.5,
-        "home_margin": -4.5,
-        "home_team_sportsbook_spread": 4.5,
+        "spread_display": "Kansas City Chiefs -2.5",
+        "spread": "KC -2.5",
+        "total": 43.5,
+        "home_margin": -2.5,
+        "home_team_sportsbook_spread": 2.5,
         "moneyline": {
-          "away": -239,
-          "home": 198
+          "away": -131,
+          "home": 111
         },
         "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-27T19:29:17.874Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Denver Broncos -1.5",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Los Angeles Rams -3.5",
         "opening_reference": {
-          "spread": "Denver Broncos -1.5",
-          "homeBookSpread": 1.5,
-          "total": 41.5,
-          "moneyline": {
-            "away": "-118",
-            "home": "-102"
-          },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-27T19:29:17.874Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Denver Broncos -2.5",
-        "fair_spread_home_margin": -2.525,
-        "executable_edge": 1.975,
-        "edge_side": "PIT",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Denver Broncos -2.5",
-        "structural_home_margin": 5.374,
-        "structural_edge": 9.874,
-        "base_structural_home_margin": 0.439,
-        "advanced_process_adjustment": 4.935,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Pittsburgh Steelers -5.4",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": 0.275,
-          "homeProcessRatingPoints": 0.293,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 4.935
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0.198,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873087",
-      "canonical_game_id": "2026-W12-NO-CIN",
-      "away": "New Orleans Saints",
-      "home": "Cincinnati Bengals",
-      "away_abbr": "NO",
-      "home_abbr": "CIN",
-      "kickoff": "2026-11-29T18:00Z",
-      "kickoff_local": "2026-11-29T18:00Z",
-      "tv": "CBS",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Cincinnati Bengals -9.5",
-        "spread": "CIN -10",
-        "total": 47.5,
-        "home_margin": 9.5,
-        "home_team_sportsbook_spread": -9.5,
-        "moneyline": {
-          "away": 389,
-          "home": -507
-        },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-29T17:30:09.431Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Cincinnati Bengals -6.5",
-        "opening_reference": {
-          "spread": "Cincinnati Bengals -6.5",
-          "homeBookSpread": -6.5,
-          "total": 48.5,
-          "moneyline": {
-            "away": "+235",
-            "home": "-290"
-          },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-29T17:30:09.431Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Cincinnati Bengals -7.7",
-        "fair_spread_home_margin": 7.657,
-        "executable_edge": -1.843,
-        "edge_side": "NO",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Cincinnati Bengals -7.7",
-        "structural_home_margin": 0.285,
-        "structural_edge": 9.215,
-        "base_structural_home_margin": 1.104,
-        "advanced_process_adjustment": -0.819,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Cincinnati Bengals -0.3",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -1.61,
-          "homeProcessRatingPoints": 1.565,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -0.819
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0.072,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873088",
-      "canonical_game_id": "2026-W12-NYG-IND",
-      "away": "New York Giants",
-      "home": "Indianapolis Colts",
-      "away_abbr": "NYG",
-      "home_abbr": "IND",
-      "kickoff": "2026-11-29T18:00Z",
-      "kickoff_local": "2026-11-29T18:00Z",
-      "tv": "Fox",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "New York Giants -4.5",
-        "spread": "NYG -3.5",
-        "total": 41.5,
-        "home_margin": -4.5,
-        "home_team_sportsbook_spread": 4.5,
-        "moneyline": {
-          "away": -232,
-          "home": 193
-        },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-29T17:30:09.431Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Indianapolis Colts -2.5",
-        "opening_reference": {
-          "spread": "Indianapolis Colts -2.5",
-          "homeBookSpread": -2.5,
+          "spread": "Los Angeles Rams -3.5",
+          "homeBookSpread": -3.5,
           "total": 47.5,
           "moneyline": {
-            "away": "+114",
-            "home": "-135"
+            "away": "+160",
+            "home": "-192"
           },
           "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-29T17:30:09.431Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
-        "fair_spread_display": "New York Giants -1.7",
-        "fair_spread_home_margin": -1.654,
-        "executable_edge": 2.846,
-        "edge_side": "IND",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "New York Giants -1.7",
-        "structural_home_margin": 9.731,
-        "structural_edge": 14.231,
-        "base_structural_home_margin": 2.144,
-        "advanced_process_adjustment": 7.587,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Indianapolis Colts -9.7",
+        "fair_spread_display": "Kansas City Chiefs -0.1",
+        "fair_spread_home_margin": -0.125,
+        "executable_edge": 2.375,
+        "edge_side": "LAR",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Kansas City Chiefs -0.1",
+        "structural_home_margin": 9.373,
+        "structural_edge": 11.873,
+        "base_structural_home_margin": 14.074,
+        "advanced_process_adjustment": -4.701,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Los Angeles Rams -9.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
-          "throughWeek": 11,
+          "throughWeek": 12,
           "offenseDefenseMetrics": [
             "netEpa",
             "netSuccess",
@@ -643,17 +73,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -0.46,
-          "homeProcessRatingPoints": -2.299,
+          "awayProcessRatingPoints": 3.223,
+          "homeProcessRatingPoints": 3.014,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 7.587
+          "structuralAdjustment": -4.701
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0.388,
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.904,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -662,8 +92,8 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
         "priority": "High",
@@ -671,443 +101,63 @@
       }
     },
     {
-      "id": "401873089",
-      "canonical_game_id": "2026-W12-NYJ-MIA",
-      "away": "New York Jets",
-      "home": "Miami Dolphins",
-      "away_abbr": "NYJ",
-      "home_abbr": "MIA",
-      "kickoff": "2026-11-29T18:00Z",
-      "kickoff_local": "2026-11-29T18:00Z",
-      "tv": "CBS",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "New York Jets -6.5",
-        "spread": "NYJ -3",
-        "total": 39.5,
-        "home_margin": -6.5,
-        "home_team_sportsbook_spread": 6.5,
-        "moneyline": {
-          "away": -306,
-          "home": 247
-        },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-29T17:30:09.431Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Miami Dolphins -1.5",
-        "opening_reference": {
-          "spread": "Miami Dolphins -1.5",
-          "homeBookSpread": -1.5,
-          "total": 41.5,
-          "moneyline": {
-            "away": "+105",
-            "home": "-125"
-          },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-29T17:30:09.431Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "New York Jets -3.8",
-        "fair_spread_home_margin": -3.828,
-        "executable_edge": 2.672,
-        "edge_side": "MIA",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "New York Jets -3.8",
-        "structural_home_margin": 6.862,
-        "structural_edge": 13.362,
-        "base_structural_home_margin": 1.473,
-        "advanced_process_adjustment": 5.389,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Miami Dolphins -6.9",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -1.211,
-          "homeProcessRatingPoints": -2.628,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 5.389
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873084",
-      "canonical_game_id": "2026-W12-ATL-MIN",
-      "away": "Atlanta Falcons",
-      "home": "Minnesota Vikings",
-      "away_abbr": "ATL",
-      "home_abbr": "MIN",
-      "kickoff": "2026-11-29T18:00Z",
-      "kickoff_local": "2026-11-29T18:00Z",
-      "tv": "Fox",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Minnesota Vikings -6.5",
-        "spread": "MIN -7",
-        "total": 41.5,
-        "home_margin": 6.5,
-        "home_team_sportsbook_spread": -6.5,
-        "moneyline": {
-          "away": 256,
-          "home": -316
-        },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-29T17:30:09.431Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Minnesota Vikings -4.5",
-        "opening_reference": {
-          "spread": "Minnesota Vikings -4.5",
-          "homeBookSpread": -4.5,
-          "total": 43.5,
-          "moneyline": {
-            "away": "+180",
-            "home": "-218"
-          },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-29T17:30:09.431Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Minnesota Vikings -7.4",
-        "fair_spread_home_margin": 7.357,
-        "executable_edge": 0.857,
-        "edge_side": "MIN",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Minnesota Vikings -7.4",
-        "structural_home_margin": 10.787,
-        "structural_edge": 4.287,
-        "base_structural_home_margin": 3.878,
-        "advanced_process_adjustment": 6.909,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Minnesota Vikings -10.8",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -0.962,
-          "homeProcessRatingPoints": 0.541,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 6.909
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.3,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873090",
-      "canonical_game_id": "2026-W12-TEN-JAX",
-      "away": "Tennessee Titans",
-      "home": "Jacksonville Jaguars",
-      "away_abbr": "TEN",
-      "home_abbr": "JAX",
-      "kickoff": "2026-11-29T18:00Z",
-      "kickoff_local": "2026-11-29T18:00Z",
-      "tv": "Fox",
-      "priority": "Low",
-      "stage": "monitor",
-      "market": {
-        "spread_display": "Jacksonville Jaguars -13.5",
-        "spread": "JAX -14.5",
-        "total": 47.5,
-        "home_margin": 13.5,
-        "home_team_sportsbook_spread": -13.5,
-        "moneyline": {
-          "away": 660,
-          "home": -990
-        },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-29T17:30:09.431Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Jacksonville Jaguars -5.5",
-        "opening_reference": {
-          "spread": "Jacksonville Jaguars -5.5",
-          "homeBookSpread": -5.5,
-          "total": 45.5,
-          "moneyline": {
-            "away": "+210",
-            "home": "-258"
-          },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-29T17:30:09.431Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Jacksonville Jaguars -10.9",
-        "fair_spread_home_margin": 10.897,
-        "executable_edge": -2.603,
-        "edge_side": "TEN",
-        "confidence": "low",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Jacksonville Jaguars -10.9",
-        "structural_home_margin": 0.487,
-        "structural_edge": 13.013,
-        "base_structural_home_margin": 3.398,
-        "advanced_process_adjustment": -2.911,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Jacksonville Jaguars -0.5",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -2.652,
-          "homeProcessRatingPoints": 3.309,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -2.911
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0.412,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "monitor",
-        "priority": "Low",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873085",
-      "canonical_game_id": "2026-W12-BAL-HOU",
-      "away": "Baltimore Ravens",
-      "home": "Houston Texans",
-      "away_abbr": "BAL",
-      "home_abbr": "HOU",
-      "kickoff": "2026-11-29T18:00Z",
-      "kickoff_local": "2026-11-29T18:00Z",
-      "tv": "CBS",
-      "priority": "High",
-      "stage": "high-priority-audit",
-      "market": {
-        "spread_display": "Houston Texans -6.5",
-        "spread": "HOU -6",
-        "total": 47.5,
-        "home_margin": 6.5,
-        "home_team_sportsbook_spread": -6.5,
-        "moneyline": {
-          "away": 246,
-          "home": -302
-        },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-11-29T17:30:09.431Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Houston Texans -1.5",
-        "opening_reference": {
-          "spread": "Houston Texans -1.5",
-          "homeBookSpread": -1.5,
-          "total": 45.5,
-          "moneyline": {
-            "away": "-102",
-            "home": "-118"
-          },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-11-29T17:30:09.431Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
-      },
-      "model": {
-        "fair_spread_display": "Houston Texans -4.2",
-        "fair_spread_home_margin": 4.219,
-        "executable_edge": -2.281,
-        "edge_side": "BAL",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Houston Texans -4.2",
-        "structural_home_margin": -4.907,
-        "structural_edge": 11.407,
-        "base_structural_home_margin": 1.963,
-        "advanced_process_adjustment": -6.87,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Baltimore Ravens -4.9",
-        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
-        "advanced_process": {
-          "throughWeek": 11,
-          "offenseDefenseMetrics": [
-            "netEpa",
-            "netSuccess",
-            "netEarlyDownEpa",
-            "netDropbackEpa",
-            "netRushEpa",
-            "netExplosiveRate",
-            "netPressureRate",
-            "netSituationalRate"
-          ],
-          "awayProcessRatingPoints": -0.036,
-          "homeProcessRatingPoints": 1.275,
-          "liveScoringMarginShare": 0.6,
-          "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -6.87
-        },
-        "motion_matchup": {
-          "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 0.176,
-          "earlySample": true,
-          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
-        }
-      },
-      "availability": {
-        "high_risk_flags": [],
-        "timestamp": null
-      },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
-      "research": {
-        "stage": "high-priority-audit",
-        "priority": "High",
-        "model_review": "frozen v1.1 Wednesday rebuild"
-      }
-    },
-    {
-      "id": "401873093",
-      "canonical_game_id": "2026-W12-NE-LAC",
-      "away": "New England Patriots",
-      "home": "Los Angeles Chargers",
-      "away_abbr": "NE",
-      "home_abbr": "LAC",
-      "kickoff": "2026-11-29T21:05Z",
-      "kickoff_local": "2026-11-29T21:05Z",
+      "id": "401873098",
+      "canonical_game_id": "2026-W13-DET-ATL",
+      "away": "Detroit Lions",
+      "home": "Atlanta Falcons",
+      "away_abbr": "DET",
+      "home_abbr": "ATL",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
       "tv": "CBS",
       "priority": "Medium",
       "stage": "research",
       "market": {
-        "spread_display": "New England Patriots -3",
-        "spread": "LAC -3.5",
-        "total": 36.5,
-        "home_margin": -3,
-        "home_team_sportsbook_spread": 3,
+        "spread_display": "Detroit Lions -5.5",
+        "spread": "DET -5.5",
+        "total": 52.5,
+        "home_margin": -5.5,
+        "home_team_sportsbook_spread": 5.5,
         "moneyline": {
-          "away": -178,
-          "home": 150
+          "away": -265,
+          "home": 217
         },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-29T20:29:40.216Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Los Angeles Chargers -2.5",
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Detroit Lions -3.5",
         "opening_reference": {
-          "spread": "Los Angeles Chargers -2.5",
-          "homeBookSpread": -2.5,
-          "total": 45.5,
+          "spread": "Detroit Lions -3.5",
+          "homeBookSpread": 3.5,
+          "total": 47.5,
           "moneyline": {
-            "away": "+114",
-            "home": "-135"
+            "away": "-185",
+            "home": "+154"
           },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-29T20:29:40.216Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
-        "fair_spread_display": "New England Patriots -2.7",
-        "fair_spread_home_margin": -2.726,
-        "executable_edge": 0.274,
-        "edge_side": "LAC",
-        "confidence": "medium",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "New England Patriots -2.7",
-        "structural_home_margin": -1.631,
-        "structural_edge": 1.369,
-        "base_structural_home_margin": -2.893,
-        "advanced_process_adjustment": 1.262,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "New England Patriots -1.6",
+        "fair_spread_display": "Detroit Lions -5.4",
+        "fair_spread_home_margin": -5.437,
+        "executable_edge": 0.063,
+        "edge_side": "ATL",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Detroit Lions -5.4",
+        "structural_home_margin": -5.184,
+        "structural_edge": 0.316,
+        "base_structural_home_margin": -7.411,
+        "advanced_process_adjustment": 2.227,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Detroit Lions -5.2",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
-          "throughWeek": 11,
+          "throughWeek": 12,
           "offenseDefenseMetrics": [
             "netEpa",
             "netSuccess",
@@ -1118,17 +168,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -0.038,
-          "homeProcessRatingPoints": -2.987,
+          "awayProcessRatingPoints": 1.428,
+          "homeProcessRatingPoints": -0.894,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 1.262
+          "structuralAdjustment": 2.227
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.298,
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": 0.012,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -1137,8 +187,8 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
       "research": {
         "stage": "research",
         "priority": "Medium",
@@ -1146,63 +196,158 @@
       }
     },
     {
-      "id": "401873092",
-      "canonical_game_id": "2026-W12-WSH-ARI",
-      "away": "Washington Commanders",
-      "home": "Arizona Cardinals",
-      "away_abbr": "WSH",
-      "home_abbr": "ARI",
-      "kickoff": "2026-11-29T21:25Z",
-      "kickoff_local": "2026-11-29T21:25Z",
+      "id": "401873100",
+      "canonical_game_id": "2026-W13-JAX-CHI",
+      "away": "Jacksonville Jaguars",
+      "home": "Chicago Bears",
+      "away_abbr": "JAX",
+      "home_abbr": "CHI",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
       "tv": "Fox",
       "priority": "High",
       "stage": "high-priority-audit",
       "market": {
-        "spread_display": "Washington Commanders -6",
-        "spread": "WSH -6",
-        "total": 42.5,
-        "home_margin": -6,
-        "home_team_sportsbook_spread": 6,
+        "spread_display": "Chicago Bears -3.5",
+        "spread": "CHI -3.5",
+        "total": 47.5,
+        "home_margin": 3.5,
+        "home_team_sportsbook_spread": -3.5,
         "moneyline": {
-          "away": -308,
-          "home": 251
+          "away": 157,
+          "home": -187
         },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-29T20:29:40.216Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Washington Commanders -4.5",
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Chicago Bears -2.5",
         "opening_reference": {
-          "spread": "Washington Commanders -4.5",
-          "homeBookSpread": 4.5,
+          "spread": "Chicago Bears -2.5",
+          "homeBookSpread": -2.5,
           "total": 47.5,
+          "moneyline": {
+            "away": "+120",
+            "home": "-142"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Chicago Bears -1.5",
+        "fair_spread_home_margin": 1.494,
+        "executable_edge": -2.006,
+        "edge_side": "JAX",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Chicago Bears -1.5",
+        "structural_home_margin": -6.531,
+        "structural_edge": 10.031,
+        "base_structural_home_margin": -9.695,
+        "advanced_process_adjustment": 3.164,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Jacksonville Jaguars -6.5",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": 3.309,
+          "homeProcessRatingPoints": 1.22,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": 3.164
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.412,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "high-priority-audit",
+        "priority": "High",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873097",
+      "canonical_game_id": "2026-W13-CIN-CLE",
+      "away": "Cincinnati Bengals",
+      "home": "Cleveland Browns",
+      "away_abbr": "CIN",
+      "home_abbr": "CLE",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
+      "tv": "CBS",
+      "priority": "Medium",
+      "stage": "research",
+      "market": {
+        "spread_display": "Cincinnati Bengals -7",
+        "spread": "CIN -7",
+        "total": 42.5,
+        "home_margin": -7,
+        "home_team_sportsbook_spread": 7,
+        "moneyline": {
+          "away": -343,
+          "home": 276
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Cincinnati Bengals -4.5",
+        "opening_reference": {
+          "spread": "Cincinnati Bengals -4.5",
+          "homeBookSpread": 4.5,
+          "total": 45.5,
           "moneyline": {
             "away": "-218",
             "home": "+180"
           },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-29T20:29:40.216Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
-        "fair_spread_display": "Washington Commanders -2.9",
-        "fair_spread_home_margin": -2.914,
-        "executable_edge": 3.086,
-        "edge_side": "ARI",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Washington Commanders -2.9",
-        "structural_home_margin": 9.429,
-        "structural_edge": 15.429,
-        "base_structural_home_margin": 1.572,
-        "advanced_process_adjustment": 7.857,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Arizona Cardinals -9.4",
+        "fair_spread_display": "Cincinnati Bengals -6.9",
+        "fair_spread_home_margin": -6.887,
+        "executable_edge": 0.113,
+        "edge_side": "CLE",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Cincinnati Bengals -6.9",
+        "structural_home_margin": -6.437,
+        "structural_edge": 0.563,
+        "base_structural_home_margin": -9.492,
+        "advanced_process_adjustment": 3.055,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Cincinnati Bengals -6.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
-          "throughWeek": 11,
+          "throughWeek": 12,
           "offenseDefenseMetrics": [
             "netEpa",
             "netSuccess",
@@ -1213,17 +358,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -0.729,
-          "homeProcessRatingPoints": -2.636,
+          "awayProcessRatingPoints": 1.67,
+          "homeProcessRatingPoints": -0.795,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 7.857
+          "structuralAdjustment": 3.055
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.16,
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.072,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -1232,8 +377,103 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "research",
+        "priority": "Medium",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873102",
+      "canonical_game_id": "2026-W13-WSH-TEN",
+      "away": "Washington Commanders",
+      "home": "Tennessee Titans",
+      "away_abbr": "WSH",
+      "home_abbr": "TEN",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
+      "tv": "CBS",
+      "priority": "High",
+      "stage": "high-priority-audit",
+      "market": {
+        "spread_display": "Washington Commanders -5.5",
+        "spread": "WSH -5.5",
+        "total": 48.5,
+        "home_margin": -5.5,
+        "home_team_sportsbook_spread": 5.5,
+        "moneyline": {
+          "away": -268,
+          "home": 220
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Washington Commanders -1.5",
+        "opening_reference": {
+          "spread": "Washington Commanders -1.5",
+          "homeBookSpread": 1.5,
+          "total": 46.5,
+          "moneyline": {
+            "away": "-118",
+            "home": "-102"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Washington Commanders -6.6",
+        "fair_spread_home_margin": -6.615,
+        "executable_edge": -1.115,
+        "edge_side": "WSH",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Washington Commanders -6.6",
+        "structural_home_margin": -11.076,
+        "structural_edge": 5.576,
+        "base_structural_home_margin": -18.322,
+        "advanced_process_adjustment": 7.246,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Washington Commanders -11.1",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": -0.654,
+          "homeProcessRatingPoints": -2.668,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": 7.246
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.0,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
         "priority": "High",
@@ -1241,63 +481,63 @@
       }
     },
     {
-      "id": "401873091",
-      "canonical_game_id": "2026-W12-SEA-SF",
-      "away": "Seattle Seahawks",
-      "home": "San Francisco 49ers",
-      "away_abbr": "SEA",
-      "home_abbr": "SF",
-      "kickoff": "2026-11-29T21:25Z",
-      "kickoff_local": "2026-11-29T21:25Z",
+      "id": "401873099",
+      "canonical_game_id": "2026-W13-GB-NO",
+      "away": "Green Bay Packers",
+      "home": "New Orleans Saints",
+      "away_abbr": "GB",
+      "home_abbr": "NO",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
       "tv": "Fox",
       "priority": "High",
       "stage": "high-priority-audit",
       "market": {
-        "spread_display": "Seattle Seahawks -1.5",
-        "spread": "SF -3",
-        "total": 40.5,
-        "home_margin": -1.5,
-        "home_team_sportsbook_spread": 1.5,
+        "spread_display": "Green Bay Packers -7",
+        "spread": "GB -7",
+        "total": 44.5,
+        "home_margin": -7,
+        "home_team_sportsbook_spread": 7,
         "moneyline": {
-          "away": -119,
-          "home": 101
+          "away": -329,
+          "home": 266
         },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-29T20:29:40.216Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "San Francisco 49ers -1.5",
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Green Bay Packers -4.5",
         "opening_reference": {
-          "spread": "San Francisco 49ers -1.5",
-          "homeBookSpread": -1.5,
-          "total": 46.5,
+          "spread": "Green Bay Packers -4.5",
+          "homeBookSpread": 4.5,
+          "total": 45.5,
           "moneyline": {
-            "away": "-108",
-            "home": "-112"
+            "away": "-230",
+            "home": "+190"
           },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-29T20:29:40.216Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
-        "fair_spread_display": "Seattle Seahawks -3.1",
-        "fair_spread_home_margin": -3.141,
-        "executable_edge": -1.641,
-        "edge_side": "SEA",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Seattle Seahawks -3.1",
-        "structural_home_margin": -9.704,
-        "structural_edge": 8.204,
-        "base_structural_home_margin": -5.69,
-        "advanced_process_adjustment": -4.014,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Seattle Seahawks -9.7",
+        "fair_spread_display": "Green Bay Packers -5.3",
+        "fair_spread_home_margin": -5.327,
+        "executable_edge": 1.673,
+        "edge_side": "NO",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Green Bay Packers -5.3",
+        "structural_home_margin": 1.364,
+        "structural_edge": 8.364,
+        "base_structural_home_margin": 2.614,
+        "advanced_process_adjustment": -1.25,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "New Orleans Saints -1.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
-          "throughWeek": 11,
+          "throughWeek": 12,
           "offenseDefenseMetrics": [
             "netEpa",
             "netSuccess",
@@ -1308,17 +548,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 1.43,
-          "homeProcessRatingPoints": 4.91,
+          "awayProcessRatingPoints": -0.404,
+          "homeProcessRatingPoints": -1.714,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -4.014
+          "structuralAdjustment": -1.25
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.712,
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.486,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -1327,8 +567,8 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
         "priority": "High",
@@ -1336,63 +576,63 @@
       }
     },
     {
-      "id": "401873086",
-      "canonical_game_id": "2026-W12-LV-CLE",
-      "away": "Las Vegas Raiders",
-      "home": "Cleveland Browns",
-      "away_abbr": "LV",
-      "home_abbr": "CLE",
-      "kickoff": "2026-11-30T01:20Z",
-      "kickoff_local": "2026-11-30T01:20Z",
-      "tv": "NBC",
-      "priority": "Low",
-      "stage": "no-signal",
+      "id": "401873095",
+      "canonical_game_id": "2026-W13-SF-NYG",
+      "away": "San Francisco 49ers",
+      "home": "New York Giants",
+      "away_abbr": "SF",
+      "home_abbr": "NYG",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
+      "tv": "Fox",
+      "priority": "High",
+      "stage": "high-priority-audit",
       "market": {
-        "spread_display": "Cleveland Browns -6.5",
-        "spread": "CLE -3.5",
-        "total": 37.5,
-        "home_margin": 6.5,
-        "home_team_sportsbook_spread": -6.5,
+        "spread_display": "San Francisco 49ers -6",
+        "spread": "SF -6",
+        "total": 45.5,
+        "home_margin": -6,
+        "home_team_sportsbook_spread": 6,
         "moneyline": {
-          "away": 218,
-          "home": -265
+          "away": -283,
+          "home": 231
         },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-11-30T00:50:12.361Z",
-        "status": "historical closing snapshot; completed game exempt from live-market freshness",
-        "opener_display": "Cleveland Browns -2.5",
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "San Francisco 49ers -3",
         "opening_reference": {
-          "spread": "Cleveland Browns -2.5",
-          "homeBookSpread": -2.5,
-          "total": 39.5,
+          "spread": "San Francisco 49ers -3",
+          "homeBookSpread": 3,
+          "total": 47.5,
           "moneyline": {
-            "away": "+110",
-            "home": "-130"
+            "away": "-162",
+            "home": "+136"
           },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-11-30T00:50:12.361Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
-        "fair_spread_display": "Cleveland Browns -4.2",
-        "fair_spread_home_margin": 4.154,
-        "executable_edge": -2.346,
-        "edge_side": "LV",
-        "confidence": "low",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Cleveland Browns -4.2",
-        "structural_home_margin": -5.232,
-        "structural_edge": 11.732,
-        "base_structural_home_margin": -3.258,
-        "advanced_process_adjustment": -1.974,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Las Vegas Raiders -5.2",
+        "fair_spread_display": "San Francisco 49ers -5.1",
+        "fair_spread_home_margin": -5.103,
+        "executable_edge": 0.897,
+        "edge_side": "NYG",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "San Francisco 49ers -5.1",
+        "structural_home_margin": -1.515,
+        "structural_edge": 4.485,
+        "base_structural_home_margin": 0.278,
+        "advanced_process_adjustment": -1.793,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "San Francisco 49ers -1.5",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
-          "throughWeek": 11,
+          "throughWeek": 12,
           "offenseDefenseMetrics": [
             "netEpa",
             "netSuccess",
@@ -1403,17 +643,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -2.901,
-          "homeProcessRatingPoints": -1.148,
+          "awayProcessRatingPoints": 4.795,
+          "homeProcessRatingPoints": -0.387,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -1.974
+          "structuralAdjustment": -1.793
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": -0.15,
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.732,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -1422,72 +662,55 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
-      "event_state": "final",
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
       "research": {
-        "stage": "no-signal",
-        "priority": "Low",
+        "stage": "high-priority-audit",
+        "priority": "High",
         "model_review": "frozen v1.1 Wednesday rebuild"
       }
     },
     {
-      "id": "401873094",
-      "canonical_game_id": "2026-W12-CAR-TB",
-      "away": "Carolina Panthers",
+      "id": "401873101",
+      "canonical_game_id": "2026-W13-LAC-TB",
+      "away": "Los Angeles Chargers",
       "home": "Tampa Bay Buccaneers",
-      "away_abbr": "CAR",
+      "away_abbr": "LAC",
       "home_abbr": "TB",
-      "kickoff": "2026-12-01T01:15Z",
-      "kickoff_local": "2026-12-01T01:15Z",
-      "tv": "ESPN",
-      "priority": "High",
-      "stage": "high-priority-audit",
+      "kickoff": "2026-12-06T18:00Z",
+      "kickoff_local": "2026-12-06T18:00Z",
+      "tv": "CBS",
+      "priority": "Medium",
+      "stage": "market-pending",
       "market": {
-        "spread_display": "Tampa Bay Buccaneers -3.5",
-        "spread": "TB -2.5",
-        "total": 43.5,
-        "home_margin": 3.5,
-        "home_team_sportsbook_spread": -3.5,
-        "moneyline": {
-          "away": 160,
-          "home": -191
-        },
-        "source": "ESPN DraftKings",
-        "timestamp": "2026-12-01T01:03:43.608Z",
-        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
-        "opener_display": "Tampa Bay Buccaneers -3.5",
-        "opening_reference": {
-          "spread": "Tampa Bay Buccaneers -3.5",
-          "homeBookSpread": -3.5,
-          "total": 44.5,
-          "moneyline": {
-            "away": "+160",
-            "home": "-192"
-          },
-          "source": "ESPN DraftKings",
-          "observedAt": "2026-12-01T01:03:43.608Z",
-          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-          "note": "Provider opening reference; source does not publish the original quote timestamp."
-        }
+        "spread_display": null,
+        "spread": null,
+        "total": null,
+        "home_margin": null,
+        "home_team_sportsbook_spread": null,
+        "moneyline": null,
+        "source": "Schedule only",
+        "timestamp": "2026-12-01T01:40:31.493Z",
+        "status": "PRICE-RECHECK-REQUIRED"
       },
       "model": {
-        "fair_spread_display": "Tampa Bay Buccaneers -3.9",
-        "fair_spread_home_margin": 3.864,
-        "executable_edge": 0.364,
-        "edge_side": "TB",
-        "confidence": "high-review",
-        "edge_reconciled_at": "2026-12-01T01:03:59.171Z",
-        "edge_convention": "production fair home margin - current market home margin",
-        "fair_spread": "Tampa Bay Buccaneers -3.9",
-        "structural_home_margin": 5.319,
-        "structural_edge": 1.819,
-        "base_structural_home_margin": 1.825,
-        "advanced_process_adjustment": 3.494,
-        "motion_matchup_adjustment": 0,
-        "structural_fair": "Tampa Bay Buccaneers -5.3",
+        "fair_spread_display": null,
+        "fair_spread_home_margin": null,
+        "executable_edge": null,
+        "edge_side": "NONE",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": null,
+        "structural_home_margin": 11.153,
+        "structural_edge": null,
+        "base_structural_home_margin": 16.499,
+        "advanced_process_adjustment": -5.346,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Tampa Bay Buccaneers -11.2",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
-          "throughWeek": 11,
+          "throughWeek": 12,
           "offenseDefenseMetrics": [
             "netEpa",
             "netSuccess",
@@ -1498,17 +721,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -0.051,
-          "homeProcessRatingPoints": -0.004,
+          "awayProcessRatingPoints": -3.553,
+          "homeProcessRatingPoints": 0.012,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 3.494
+          "structuralAdjustment": -5.346
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0,
-          "structuralAdjustment": 0,
-          "researchSignal": 1,
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.254,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -1517,7 +740,560 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Selected-week governed model rebuilt 2026-12-01T01:03:59.171Z; NFL-v1.2 advanced process + research-only motion matchup.",
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "market-pending",
+        "priority": "Medium",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873103",
+      "canonical_game_id": "2026-W13-MIA-DEN",
+      "away": "Miami Dolphins",
+      "home": "Denver Broncos",
+      "away_abbr": "MIA",
+      "home_abbr": "DEN",
+      "kickoff": "2026-12-06T21:05Z",
+      "kickoff_local": "2026-12-06T21:05Z",
+      "tv": "Fox",
+      "priority": "High",
+      "stage": "high-priority-audit",
+      "market": {
+        "spread_display": "Denver Broncos -14.5",
+        "spread": "DEN -14.5",
+        "total": 35.5,
+        "home_margin": 14.5,
+        "home_team_sportsbook_spread": -14.5,
+        "moneyline": {
+          "away": 820,
+          "home": -1380
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Denver Broncos -9.5",
+        "opening_reference": {
+          "spread": "Denver Broncos -9.5",
+          "homeBookSpread": -9.5,
+          "total": 42.5,
+          "moneyline": {
+            "away": "+380",
+            "home": "-500"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Denver Broncos -11.4",
+        "fair_spread_home_margin": 11.428,
+        "executable_edge": -3.072,
+        "edge_side": "MIA",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Denver Broncos -11.4",
+        "structural_home_margin": -0.859,
+        "structural_edge": 15.359,
+        "base_structural_home_margin": -4.863,
+        "advanced_process_adjustment": 4.004,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Miami Dolphins -0.9",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": -2.755,
+          "homeProcessRatingPoints": 0.051,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": 4.004
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": -0.26,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "high-priority-audit",
+        "priority": "High",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873104",
+      "canonical_game_id": "2026-W13-PHI-ARI",
+      "away": "Philadelphia Eagles",
+      "home": "Arizona Cardinals",
+      "away_abbr": "PHI",
+      "home_abbr": "ARI",
+      "kickoff": "2026-12-06T21:05Z",
+      "kickoff_local": "2026-12-06T21:05Z",
+      "tv": "Fox",
+      "priority": "High",
+      "stage": "high-priority-audit",
+      "market": {
+        "spread_display": "Philadelphia Eagles -4.5",
+        "spread": "PHI -4.5",
+        "total": 38.5,
+        "home_margin": -4.5,
+        "home_team_sportsbook_spread": 4.5,
+        "moneyline": {
+          "away": -222,
+          "home": 185
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Philadelphia Eagles -8.5",
+        "opening_reference": {
+          "spread": "Philadelphia Eagles -8.5",
+          "homeBookSpread": 8.5,
+          "total": 43.5,
+          "moneyline": {
+            "away": "-425",
+            "home": "+330"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Philadelphia Eagles -4.6",
+        "fair_spread_home_margin": -4.569,
+        "executable_edge": -0.069,
+        "edge_side": "PHI",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Philadelphia Eagles -4.6",
+        "structural_home_margin": -4.846,
+        "structural_edge": 0.346,
+        "base_structural_home_margin": -8.163,
+        "advanced_process_adjustment": 3.317,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Philadelphia Eagles -4.8",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": -2.978,
+          "homeProcessRatingPoints": -2.54,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": 3.317
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": 0.0,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "high-priority-audit",
+        "priority": "High",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873106",
+      "canonical_game_id": "2026-W13-CAR-MIN",
+      "away": "Carolina Panthers",
+      "home": "Minnesota Vikings",
+      "away_abbr": "CAR",
+      "home_abbr": "MIN",
+      "kickoff": "2026-12-06T21:25Z",
+      "kickoff_local": "2026-12-06T21:25Z",
+      "tv": "CBS",
+      "priority": "Medium",
+      "stage": "market-pending",
+      "market": {
+        "spread_display": null,
+        "spread": null,
+        "total": null,
+        "home_margin": null,
+        "home_team_sportsbook_spread": null,
+        "moneyline": null,
+        "source": "Schedule only",
+        "timestamp": "2026-12-01T01:40:31.493Z",
+        "status": "PRICE-RECHECK-REQUIRED"
+      },
+      "model": {
+        "fair_spread_display": null,
+        "fair_spread_home_margin": null,
+        "executable_edge": null,
+        "edge_side": "NONE",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": null,
+        "structural_home_margin": 7.026,
+        "structural_edge": null,
+        "base_structural_home_margin": 10.042,
+        "advanced_process_adjustment": -3.016,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Minnesota Vikings -7",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": -0.037,
+          "homeProcessRatingPoints": 0.562,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": -3.016
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": 0.184,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "market-pending",
+        "priority": "Medium",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873105",
+      "canonical_game_id": "2026-W13-BUF-NE",
+      "away": "Buffalo Bills",
+      "home": "New England Patriots",
+      "away_abbr": "BUF",
+      "home_abbr": "NE",
+      "kickoff": "2026-12-06T21:25Z",
+      "kickoff_local": "2026-12-06T21:25Z",
+      "tv": "CBS",
+      "priority": "High",
+      "stage": "high-priority-audit",
+      "market": {
+        "spread_display": "Buffalo Bills -9.5",
+        "spread": "BUF -9.5",
+        "total": 42.5,
+        "home_margin": -9.5,
+        "home_team_sportsbook_spread": 9.5,
+        "moneyline": {
+          "away": -516,
+          "home": 394
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "New England Patriots -1.5",
+        "opening_reference": {
+          "spread": "New England Patriots -1.5",
+          "homeBookSpread": -1.5,
+          "total": 48.5,
+          "moneyline": {
+            "away": "-105",
+            "home": "-115"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Buffalo Bills -5.5",
+        "fair_spread_home_margin": -5.525,
+        "executable_edge": 3.975,
+        "edge_side": "NE",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Buffalo Bills -5.5",
+        "structural_home_margin": 10.374,
+        "structural_edge": 19.874,
+        "base_structural_home_margin": 17.308,
+        "advanced_process_adjustment": -6.934,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "New England Patriots -10.4",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": 2.684,
+          "homeProcessRatingPoints": 0.773,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": -6.934
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": 0.17,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "high-priority-audit",
+        "priority": "High",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873107",
+      "canonical_game_id": "2026-W13-HOU-PIT",
+      "away": "Houston Texans",
+      "home": "Pittsburgh Steelers",
+      "away_abbr": "HOU",
+      "home_abbr": "PIT",
+      "kickoff": "2026-12-07T01:20Z",
+      "kickoff_local": "2026-12-07T01:20Z",
+      "tv": "NBC",
+      "priority": "High",
+      "stage": "high-priority-audit",
+      "market": {
+        "spread_display": "Houston Texans -3",
+        "spread": "HOU -3",
+        "total": 40.5,
+        "home_margin": -3,
+        "home_team_sportsbook_spread": 3,
+        "moneyline": {
+          "away": -156,
+          "home": 132
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Houston Texans -1.5",
+        "opening_reference": {
+          "spread": "Houston Texans -1.5",
+          "homeBookSpread": 1.5,
+          "total": 41.5,
+          "moneyline": {
+            "away": "-118",
+            "home": "-102"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Houston Texans -0.8",
+        "fair_spread_home_margin": -0.849,
+        "executable_edge": 2.151,
+        "edge_side": "PIT",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Houston Texans -0.8",
+        "structural_home_margin": 7.757,
+        "structural_edge": 10.757,
+        "base_structural_home_margin": 13.455,
+        "advanced_process_adjustment": -5.698,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Pittsburgh Steelers -7.8",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": 1.141,
+          "homeProcessRatingPoints": 0.492,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": -5.698
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": 0.222,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "event_state": "scheduled",
+      "research": {
+        "stage": "high-priority-audit",
+        "priority": "High",
+        "model_review": "frozen v1.1 Wednesday rebuild"
+      }
+    },
+    {
+      "id": "401873108",
+      "canonical_game_id": "2026-W13-DAL-SEA",
+      "away": "Dallas Cowboys",
+      "home": "Seattle Seahawks",
+      "away_abbr": "DAL",
+      "home_abbr": "SEA",
+      "kickoff": "2026-12-08T01:15Z",
+      "kickoff_local": "2026-12-08T01:15Z",
+      "tv": "ESPN",
+      "priority": "High",
+      "stage": "high-priority-audit",
+      "market": {
+        "spread_display": "Seattle Seahawks -6.5",
+        "spread": "SEA -6.5",
+        "total": 51.5,
+        "home_margin": 6.5,
+        "home_team_sportsbook_spread": -6.5,
+        "moneyline": {
+          "away": 245,
+          "home": -301
+        },
+        "source": "ESPN Draft Kings",
+        "timestamp": "2026-12-01T01:41:20.655Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Seattle Seahawks -4.5",
+        "opening_reference": {
+          "spread": "Seattle Seahawks -4.5",
+          "homeBookSpread": -4.5,
+          "total": 48.5,
+          "moneyline": {
+            "away": "+185",
+            "home": "-225"
+          },
+          "source": "ESPN Draft Kings",
+          "observedAt": "2026-12-01T01:41:20.655Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
+      },
+      "model": {
+        "fair_spread_display": "Seattle Seahawks -5.8",
+        "fair_spread_home_margin": 5.826,
+        "executable_edge": -0.674,
+        "edge_side": "DAL",
+        "confidence": "pending",
+        "edge_reconciled_at": "2026-12-01T01:41:26.951433+00:00",
+        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "fair_spread": "Seattle Seahawks -5.8",
+        "structural_home_margin": 3.13,
+        "structural_edge": 3.37,
+        "base_structural_home_margin": 2.201,
+        "advanced_process_adjustment": 0.929,
+        "motion_matchup_adjustment": 0.0,
+        "structural_fair": "Seattle Seahawks -3.1",
+        "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
+        "advanced_process": {
+          "throughWeek": 12,
+          "offenseDefenseMetrics": [
+            "netEpa",
+            "netSuccess",
+            "netEarlyDownEpa",
+            "netDropbackEpa",
+            "netRushEpa",
+            "netExplosiveRate",
+            "netPressureRate",
+            "netSituationalRate"
+          ],
+          "awayProcessRatingPoints": 0.003,
+          "homeProcessRatingPoints": 1.206,
+          "liveScoringMarginShare": 0.6,
+          "liveAdvancedProcessShare": 0.4,
+          "structuralAdjustment": 0.929
+        },
+        "motion_matchup": {
+          "source": "governed motion-rate + categorical defensive response",
+          "directPointCap": 0.0,
+          "structuralAdjustment": 0.0,
+          "researchSignal": 0.02,
+          "earlySample": true,
+          "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
+        }
+      },
+      "availability": {
+        "high_risk_flags": [],
+        "timestamp": null
+      },
+      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -1527,26 +1303,20 @@
     }
   ],
   "runtime_refresh": {
-    "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12&limit=100",
-    "observed_at": "2026-12-01T01:03:43.608Z",
-    "espn_events": 16,
-    "current_odds_games": 1,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+    "observed_at": "2026-12-01T01:41:20.655Z",
+    "espn_events": 14,
+    "current_odds_games": 12,
     "identity_normalization": "registry v1: canonical abbreviations and aliases normalized before joins",
     "edge_reconciliation": "Every legacy portal executable edge recomputed from fair_spread_home_margin - current market.home_margin"
   },
   "model_methodology_version": "1.2-advanced-process-motion-research-only",
   "advanced_process_runtime": {
     "status": "ACTIVE",
-    "throughWeek": 11,
+    "throughWeek": 12,
     "teamCoverage": 32,
     "processShareOfLiveLayer": 0.4,
-    "motionPointCap": 0,
-    "leakageRule": "Target Week 12 uses Weeks 1-11 only"
-  },
-  "model_runtime": {
-    "status": "SYNCHRONIZED",
-    "canonicalWeek": 12,
-    "matchedGames": 16,
-    "verifiedAt": "2026-12-01T01:03:59.171Z"
+    "motionPointCap": 0.0,
+    "leakageRule": "Target Week 13 uses Weeks 1-12 only"
   }
 }
