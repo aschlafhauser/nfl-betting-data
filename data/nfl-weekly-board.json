@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-01T04:38:51.631016+00:00",
+  "generated_at": "2026-12-01T05:37:03.098Z",
   "schedule_source": "Canonical selected-week NFL board + ESPN scoreboard reconciliation",
   "market_source": "ESPN selected-week odds feed; exact sportsbook/juice required before execution",
   "games": [
@@ -24,11 +24,11 @@
         "home_margin": -2.5,
         "home_team_sportsbook_spread": 2.5,
         "moneyline": {
-          "away": -130,
+          "away": -131,
           "home": 111
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Los Angeles Rams -3.5",
         "opening_reference": {
@@ -39,8 +39,8 @@
             "away": "+160",
             "home": "-192"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -50,15 +50,15 @@
         "fair_spread_home_margin": -0.125,
         "executable_edge": 2.375,
         "edge_side": "LAR",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Kansas City Chiefs -0.1",
         "structural_home_margin": 9.373,
         "structural_edge": 11.873,
         "base_structural_home_margin": 14.074,
         "advanced_process_adjustment": -4.701,
-        "motion_matchup_adjustment": 0.0,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Los Angeles Rams -9.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -73,16 +73,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 3.223,
-          "homeProcessRatingPoints": 3.014,
+          "awayProcessRatingPoints": 3.217,
+          "homeProcessRatingPoints": 3.007,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
           "structuralAdjustment": -4.701
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.904,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -92,7 +92,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -119,11 +119,11 @@
         "home_margin": -5.5,
         "home_team_sportsbook_spread": 5.5,
         "moneyline": {
-          "away": -255,
-          "home": 209
+          "away": -258,
+          "home": 211
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Detroit Lions -3.5",
         "opening_reference": {
@@ -134,8 +134,8 @@
             "away": "-185",
             "home": "+154"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -145,15 +145,15 @@
         "fair_spread_home_margin": -5.437,
         "executable_edge": 0.063,
         "edge_side": "ATL",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "medium",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Detroit Lions -5.4",
-        "structural_home_margin": -5.184,
-        "structural_edge": 0.316,
+        "structural_home_margin": -5.183,
+        "structural_edge": 0.317,
         "base_structural_home_margin": -7.411,
-        "advanced_process_adjustment": 2.227,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": 2.228,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Detroit Lions -5.2",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -168,16 +168,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 1.428,
-          "homeProcessRatingPoints": -0.894,
+          "awayProcessRatingPoints": 1.427,
+          "homeProcessRatingPoints": -0.889,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 2.227
+          "structuralAdjustment": 2.228
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": 0.012,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -187,7 +187,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "research",
@@ -217,8 +217,8 @@
           "away": 164,
           "home": -196
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Chicago Bears -2.5",
         "opening_reference": {
@@ -229,8 +229,8 @@
             "away": "+120",
             "home": "-142"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -240,15 +240,15 @@
         "fair_spread_home_margin": 1.494,
         "executable_edge": -2.006,
         "edge_side": "JAX",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Chicago Bears -1.5",
-        "structural_home_margin": -6.531,
-        "structural_edge": 10.031,
+        "structural_home_margin": -6.53,
+        "structural_edge": 10.03,
         "base_structural_home_margin": -9.695,
-        "advanced_process_adjustment": 3.164,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": 3.165,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Jacksonville Jaguars -6.5",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -263,16 +263,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 3.309,
-          "homeProcessRatingPoints": 1.22,
+          "awayProcessRatingPoints": 3.302,
+          "homeProcessRatingPoints": 1.217,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 3.164
+          "structuralAdjustment": 3.165
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.412,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -282,7 +282,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -305,15 +305,15 @@
       "market": {
         "spread_display": "Cincinnati Bengals -7",
         "spread": "CIN -7",
-        "total": 42.5,
+        "total": 43.5,
         "home_margin": -7,
         "home_team_sportsbook_spread": 7,
         "moneyline": {
-          "away": -343,
-          "home": 276
+          "away": -363,
+          "home": 290
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Cincinnati Bengals -4.5",
         "opening_reference": {
@@ -324,8 +324,8 @@
             "away": "-218",
             "home": "+180"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -335,15 +335,15 @@
         "fair_spread_home_margin": -6.887,
         "executable_edge": 0.113,
         "edge_side": "CLE",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "medium",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Cincinnati Bengals -6.9",
-        "structural_home_margin": -6.437,
-        "structural_edge": 0.563,
+        "structural_home_margin": -6.434,
+        "structural_edge": 0.566,
         "base_structural_home_margin": -9.492,
-        "advanced_process_adjustment": 3.055,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": 3.058,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Cincinnati Bengals -6.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -358,16 +358,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 1.67,
+          "awayProcessRatingPoints": 1.661,
           "homeProcessRatingPoints": -0.795,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 3.055
+          "structuralAdjustment": 3.058
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.072,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -377,7 +377,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "research",
@@ -407,8 +407,8 @@
           "away": -268,
           "home": 220
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Washington Commanders -1.5",
         "opening_reference": {
@@ -419,8 +419,8 @@
             "away": "-118",
             "home": "-102"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -430,15 +430,15 @@
         "fair_spread_home_margin": -6.615,
         "executable_edge": -1.115,
         "edge_side": "WSH",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Washington Commanders -6.6",
-        "structural_home_margin": -11.076,
-        "structural_edge": 5.576,
+        "structural_home_margin": -11.075,
+        "structural_edge": 5.575,
         "base_structural_home_margin": -18.322,
-        "advanced_process_adjustment": 7.246,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": 7.247,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Washington Commanders -11.1",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -453,17 +453,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -0.654,
-          "homeProcessRatingPoints": -2.668,
+          "awayProcessRatingPoints": -0.651,
+          "homeProcessRatingPoints": -2.662,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 7.246
+          "structuralAdjustment": 7.247
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
-          "researchSignal": -0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
+          "researchSignal": 0,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -472,7 +472,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -499,11 +499,11 @@
         "home_margin": -7,
         "home_team_sportsbook_spread": 7,
         "moneyline": {
-          "away": -329,
-          "home": 266
+          "away": -331,
+          "home": 267
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Green Bay Packers -4.5",
         "opening_reference": {
@@ -514,8 +514,8 @@
             "away": "-230",
             "home": "+190"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -525,15 +525,15 @@
         "fair_spread_home_margin": -5.327,
         "executable_edge": 1.673,
         "edge_side": "NO",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Green Bay Packers -5.3",
         "structural_home_margin": 1.364,
         "structural_edge": 8.364,
         "base_structural_home_margin": 2.614,
         "advanced_process_adjustment": -1.25,
-        "motion_matchup_adjustment": 0.0,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "New Orleans Saints -1.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -549,15 +549,15 @@
             "netSituationalRate"
           ],
           "awayProcessRatingPoints": -0.404,
-          "homeProcessRatingPoints": -1.714,
+          "homeProcessRatingPoints": -1.713,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
           "structuralAdjustment": -1.25
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.486,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -567,7 +567,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -597,8 +597,8 @@
           "away": -283,
           "home": 232
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "San Francisco 49ers -3",
         "opening_reference": {
@@ -609,26 +609,26 @@
             "away": "-162",
             "home": "+136"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
         "fair_spread_display": "San Francisco 49ers -5.1",
-        "fair_spread_home_margin": -5.103,
-        "executable_edge": 0.897,
+        "fair_spread_home_margin": -5.102,
+        "executable_edge": 0.898,
         "edge_side": "NYG",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "San Francisco 49ers -5.1",
-        "structural_home_margin": -1.515,
-        "structural_edge": 4.485,
+        "structural_home_margin": -1.512,
+        "structural_edge": 4.488,
         "base_structural_home_margin": 0.278,
-        "advanced_process_adjustment": -1.793,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": -1.79,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "San Francisco 49ers -1.5",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -643,16 +643,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 4.795,
-          "homeProcessRatingPoints": -0.387,
+          "awayProcessRatingPoints": 4.788,
+          "homeProcessRatingPoints": -0.386,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -1.793
+          "structuralAdjustment": -1.79
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.732,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -662,7 +662,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -680,33 +680,50 @@
       "kickoff": "2026-12-06T18:00Z",
       "kickoff_local": "2026-12-06T18:00Z",
       "tv": "CBS",
-      "priority": "Medium",
-      "stage": "market-pending",
+      "priority": "Low",
+      "stage": "monitor",
       "market": {
-        "spread_display": null,
+        "spread_display": "Tampa Bay Buccaneers -7",
         "spread": null,
-        "total": null,
-        "home_margin": null,
-        "home_team_sportsbook_spread": null,
-        "moneyline": null,
-        "source": "Schedule only",
-        "timestamp": "2026-12-01T01:40:31.493Z",
-        "status": "PRICE-RECHECK-REQUIRED"
+        "total": 40.5,
+        "home_margin": 7,
+        "home_team_sportsbook_spread": -7,
+        "moneyline": {
+          "away": 296,
+          "home": -372
+        },
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
+        "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+        "opener_display": "Los Angeles Chargers -1.5",
+        "opening_reference": {
+          "spread": "Los Angeles Chargers -1.5",
+          "homeBookSpread": 1.5,
+          "total": 46.5,
+          "moneyline": {
+            "away": "-125",
+            "home": "+105"
+          },
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+          "note": "Provider opening reference; source does not publish the original quote timestamp."
+        }
       },
       "model": {
-        "fair_spread_display": null,
-        "fair_spread_home_margin": null,
-        "executable_edge": null,
-        "edge_side": "NONE",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
-        "fair_spread": null,
-        "structural_home_margin": 15.503,
-        "structural_edge": null,
+        "fair_spread_display": "Tampa Bay Buccaneers -8.7",
+        "fair_spread_home_margin": 8.693,
+        "executable_edge": 1.693,
+        "edge_side": "TB",
+        "confidence": "low",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
+        "fair_spread": "Tampa Bay Buccaneers -8.7",
+        "structural_home_margin": 15.466,
+        "structural_edge": 8.466,
         "base_structural_home_margin": 16.499,
-        "advanced_process_adjustment": -0.996,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": -1.033,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Tampa Bay Buccaneers -15.5",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -721,16 +738,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -3.553,
-          "homeProcessRatingPoints": 0.012,
+          "awayProcessRatingPoints": -3.545,
+          "homeProcessRatingPoints": -0.107,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": -0.996
+          "structuralAdjustment": -1.033
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.254,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -740,11 +757,11 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
-        "stage": "market-pending",
-        "priority": "Medium",
+        "stage": "monitor",
+        "priority": "Low",
         "model_review": "frozen v1.1 Wednesday rebuild"
       }
     },
@@ -770,8 +787,8 @@
           "away": 820,
           "home": -1380
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Denver Broncos -9.5",
         "opening_reference": {
@@ -782,8 +799,8 @@
             "away": "+380",
             "home": "-500"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -793,15 +810,15 @@
         "fair_spread_home_margin": 11.428,
         "executable_edge": -3.072,
         "edge_side": "MIA",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Denver Broncos -11.4",
-        "structural_home_margin": -0.859,
-        "structural_edge": 15.359,
+        "structural_home_margin": -0.861,
+        "structural_edge": 15.361,
         "base_structural_home_margin": -4.863,
-        "advanced_process_adjustment": 4.004,
-        "motion_matchup_adjustment": 0.0,
+        "advanced_process_adjustment": 4.002,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Miami Dolphins -0.9",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -816,16 +833,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -2.755,
+          "awayProcessRatingPoints": -2.749,
           "homeProcessRatingPoints": 0.051,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 4.004
+          "structuralAdjustment": 4.002
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": -0.26,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -835,7 +852,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -865,8 +882,8 @@
           "away": -222,
           "home": 185
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Philadelphia Eagles -8.5",
         "opening_reference": {
@@ -877,8 +894,8 @@
             "away": "-425",
             "home": "+330"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -888,15 +905,15 @@
         "fair_spread_home_margin": -4.569,
         "executable_edge": -0.069,
         "edge_side": "PHI",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Philadelphia Eagles -4.6",
         "structural_home_margin": -4.846,
         "structural_edge": 0.346,
         "base_structural_home_margin": -8.163,
         "advanced_process_adjustment": 3.317,
-        "motion_matchup_adjustment": 0.0,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Philadelphia Eagles -4.8",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -911,17 +928,17 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -2.978,
-          "homeProcessRatingPoints": -2.54,
+          "awayProcessRatingPoints": -2.975,
+          "homeProcessRatingPoints": -2.536,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
           "structuralAdjustment": 3.317
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
-          "researchSignal": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
+          "researchSignal": 0,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
         }
@@ -930,7 +947,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -960,8 +977,8 @@
           "away": 237,
           "home": -291
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Minnesota Vikings -3.5",
         "opening_reference": {
@@ -972,27 +989,27 @@
             "away": "+164",
             "home": "-198"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
         "fair_spread_display": "Minnesota Vikings -7.5",
-        "fair_spread_home_margin": 7.475,
-        "executable_edge": 0.975,
+        "fair_spread_home_margin": 7.468,
+        "executable_edge": 0.968,
         "edge_side": "MIN",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Minnesota Vikings -7.5",
-        "structural_home_margin": 11.376,
-        "structural_edge": 4.876,
+        "structural_home_margin": 11.341,
+        "structural_edge": 4.841,
         "base_structural_home_margin": 10.042,
-        "advanced_process_adjustment": 1.334,
-        "motion_matchup_adjustment": 0.0,
-        "structural_fair": "Minnesota Vikings -11.4",
+        "advanced_process_adjustment": 1.299,
+        "motion_matchup_adjustment": 0,
+        "structural_fair": "Minnesota Vikings -11.3",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
           "throughWeek": 12,
@@ -1006,16 +1023,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": -0.037,
-          "homeProcessRatingPoints": 0.562,
+          "awayProcessRatingPoints": 0.081,
+          "homeProcessRatingPoints": 0.561,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
-          "structuralAdjustment": 1.334
+          "structuralAdjustment": 1.299
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": 0.184,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -1025,7 +1042,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -1052,11 +1069,11 @@
         "home_margin": -9.5,
         "home_team_sportsbook_spread": 9.5,
         "moneyline": {
-          "away": -516,
-          "home": 394
+          "away": -497,
+          "home": 381
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "New England Patriots -1.5",
         "opening_reference": {
@@ -1067,8 +1084,8 @@
             "away": "-105",
             "home": "-115"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -1078,15 +1095,15 @@
         "fair_spread_home_margin": -5.525,
         "executable_edge": 3.975,
         "edge_side": "NE",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Buffalo Bills -5.5",
         "structural_home_margin": 10.374,
         "structural_edge": 19.874,
         "base_structural_home_margin": 17.308,
         "advanced_process_adjustment": -6.934,
-        "motion_matchup_adjustment": 0.0,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "New England Patriots -10.4",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -1101,16 +1118,16 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 2.684,
-          "homeProcessRatingPoints": 0.773,
+          "awayProcessRatingPoints": 2.683,
+          "homeProcessRatingPoints": 0.771,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
           "structuralAdjustment": -6.934
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": 0.17,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -1120,7 +1137,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -1141,17 +1158,17 @@
       "priority": "High",
       "stage": "high-priority-audit",
       "market": {
-        "spread_display": "Houston Texans -3",
+        "spread_display": "Houston Texans -2.5",
         "spread": "HOU -3",
         "total": 40.5,
-        "home_margin": -3,
-        "home_team_sportsbook_spread": 3,
+        "home_margin": -2.5,
+        "home_team_sportsbook_spread": 2.5,
         "moneyline": {
-          "away": -151,
-          "home": 128
+          "away": -148,
+          "home": 126
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Houston Texans -1.5",
         "opening_reference": {
@@ -1162,26 +1179,26 @@
             "away": "-118",
             "home": "-102"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
       },
       "model": {
-        "fair_spread_display": "Houston Texans -0.8",
-        "fair_spread_home_margin": -0.849,
-        "executable_edge": 2.151,
+        "fair_spread_display": "Houston Texans -0.4",
+        "fair_spread_home_margin": -0.449,
+        "executable_edge": 2.051,
         "edge_side": "PIT",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
-        "fair_spread": "Houston Texans -0.8",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
+        "fair_spread": "Houston Texans -0.4",
         "structural_home_margin": 7.757,
-        "structural_edge": 10.757,
+        "structural_edge": 10.257,
         "base_structural_home_margin": 13.455,
         "advanced_process_adjustment": -5.698,
-        "motion_matchup_adjustment": 0.0,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Pittsburgh Steelers -7.8",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -1196,7 +1213,7 @@
             "netPressureRate",
             "netSituationalRate"
           ],
-          "awayProcessRatingPoints": 1.141,
+          "awayProcessRatingPoints": 1.139,
           "homeProcessRatingPoints": 0.492,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
@@ -1204,8 +1221,8 @@
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": 0.222,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -1215,7 +1232,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -1245,8 +1262,8 @@
           "away": 245,
           "home": -301
         },
-        "source": "ESPN Draft Kings",
-        "timestamp": "2026-12-01T04:38:45.376Z",
+        "source": "ESPN DraftKings",
+        "timestamp": "2026-12-01T05:36:51.816Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Seattle Seahawks -4.5",
         "opening_reference": {
@@ -1257,8 +1274,8 @@
             "away": "+185",
             "home": "-225"
           },
-          "source": "ESPN Draft Kings",
-          "observedAt": "2026-12-01T04:38:45.376Z",
+          "source": "ESPN DraftKings",
+          "observedAt": "2026-12-01T05:36:51.816Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -1268,15 +1285,15 @@
         "fair_spread_home_margin": 5.826,
         "executable_edge": -0.674,
         "edge_side": "DAL",
-        "confidence": "pending",
-        "edge_reconciled_at": "2026-12-01T04:38:51.631016+00:00",
-        "edge_convention": "fair_spread_home_margin - market.home_margin",
+        "confidence": "high-review",
+        "edge_reconciled_at": "2026-12-01T05:37:03.098Z",
+        "edge_convention": "production fair home margin - current market home margin",
         "fair_spread": "Seattle Seahawks -5.8",
         "structural_home_margin": 3.13,
         "structural_edge": 3.37,
         "base_structural_home_margin": 2.201,
         "advanced_process_adjustment": 0.929,
-        "motion_matchup_adjustment": 0.0,
+        "motion_matchup_adjustment": 0,
         "structural_fair": "Seattle Seahawks -3.1",
         "model_version": "NFL-v1.2 advanced process + research-only motion matchup",
         "advanced_process": {
@@ -1292,15 +1309,15 @@
             "netSituationalRate"
           ],
           "awayProcessRatingPoints": 0.003,
-          "homeProcessRatingPoints": 1.206,
+          "homeProcessRatingPoints": 1.205,
           "liveScoringMarginShare": 0.6,
           "liveAdvancedProcessShare": 0.4,
           "structuralAdjustment": 0.929
         },
         "motion_matchup": {
           "source": "governed motion-rate + categorical defensive response",
-          "directPointCap": 0.0,
-          "structuralAdjustment": 0.0,
+          "directPointCap": 0,
+          "structuralAdjustment": 0,
           "researchSignal": 0.02,
           "earlySample": true,
           "governance": "research/confidence only; 0.0 automatic fair-line points until validated"
@@ -1310,7 +1327,7 @@
         "high_risk_flags": [],
         "timestamp": null
       },
-      "why": "Canonical NFL Week 13 rollover row. No prior-week model, injury, expert or execution conclusion carried forward.",
+      "why": "Selected-week governed model rebuilt 2026-12-01T05:37:03.098Z; NFL-v1.2 advanced process + research-only motion matchup.",
       "event_state": "scheduled",
       "research": {
         "stage": "high-priority-audit",
@@ -1321,9 +1338,9 @@
   ],
   "runtime_refresh": {
     "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
-    "observed_at": "2026-12-01T04:38:45.376Z",
+    "observed_at": "2026-12-01T05:36:51.816Z",
     "espn_events": 14,
-    "current_odds_games": 13,
+    "current_odds_games": 14,
     "identity_normalization": "registry v1: canonical abbreviations and aliases normalized before joins",
     "edge_reconciliation": "Every legacy portal executable edge recomputed from fair_spread_home_margin - current market.home_margin"
   },
@@ -1333,7 +1350,13 @@
     "throughWeek": 12,
     "teamCoverage": 32,
     "processShareOfLiveLayer": 0.4,
-    "motionPointCap": 0.0,
+    "motionPointCap": 0,
     "leakageRule": "Target Week 13 uses Weeks 1-12 only"
+  },
+  "model_runtime": {
+    "status": "SYNCHRONIZED",
+    "canonicalWeek": 13,
+    "matchedGames": 14,
+    "verifiedAt": "2026-12-01T05:37:03.098Z"
   }
 }
