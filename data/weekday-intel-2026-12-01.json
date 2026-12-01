@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "generatedAt": "2026-12-01T03:41:56.897Z",
+  "generatedAt": "2026-12-01T04:38:47.934Z",
   "mode": "Wednesday full reprice / universal research",
   "scheduleCoverage": {
     "canonicalGameCount": 14,
@@ -117,7 +117,7 @@
       "priority": "Medium",
       "currentSpread": null,
       "productionSpread": null,
-      "structuralSpread": "Tampa Bay Buccaneers -10.7",
+      "structuralSpread": "Tampa Bay Buccaneers -5.6",
       "structuralEdge": null,
       "lean": null,
       "deepDiveStatus": "COMPLETE",
@@ -152,15 +152,15 @@
     {
       "gameId": "2026-W13-CAR-MIN",
       "matchup": "Carolina Panthers at Minnesota Vikings",
-      "stage": "market-pending",
-      "priority": "Medium",
-      "currentSpread": null,
-      "productionSpread": null,
-      "structuralSpread": "Minnesota Vikings -4.2",
-      "structuralEdge": null,
-      "lean": null,
+      "stage": "high-priority-audit",
+      "priority": "High",
+      "currentSpread": "Minnesota Vikings -6.5",
+      "productionSpread": "Minnesota Vikings -5",
+      "structuralSpread": "Carolina Panthers -0.8",
+      "structuralEdge": 7.333,
+      "lean": "CAR",
       "deepDiveStatus": "COMPLETE",
-      "upsetResearch": "SCREENED-NOT-QUALIFIED"
+      "upsetResearch": "COMPLETE-NEAR-THRESHOLD"
     },
     {
       "gameId": "2026-W13-BUF-NE",
@@ -204,7 +204,7 @@
   ],
   "modelReview": {
     "status": "COMPLETE",
-    "reviewedAt": "2026-12-01T03:41:56.897Z",
+    "reviewedAt": "2026-12-01T04:38:47.934Z",
     "methodologyVersion": "1.1-validated-structural-market-aware+expert-intelligence-v1",
     "phase": {
       "preseasonWeight": 0.275,
@@ -218,7 +218,7 @@
     "throughWeek": 12
   },
   "upsetResearch": {
-    "candidates": 8,
+    "candidates": 9,
     "pricePending": 0
   }
 }
