@@ -1,0 +1,342 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-DAL-SEA",
+  "portalGameId": "401873108",
+  "week": 13,
+  "away": "Dallas Cowboys",
+  "home": "Seattle Seahawks",
+  "awayAbbr": "DAL",
+  "homeAbbr": "SEA",
+  "kickoff": "2026-12-08T01:15Z",
+  "generatedAt": "2026-12-02T12:43:57.087597+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "SEA",
+  "assessmentSide": "SEA",
+  "structuralValueSide": "DAL",
+  "alignment": "CONFLICT",
+  "thesis": "SEA has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "SEA",
+      "gap": 0.061,
+      "unit": "EPA/play",
+      "awayOffense": 0.18604835920427307,
+      "homeDefenseAllowed": -0.06880812324636108,
+      "homeOffense": 0.06597133218700882,
+      "awayDefenseAllowed": 0.17314529195919612,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "SEA",
+      "gap": 0.002,
+      "unit": "EPA/play",
+      "awayOffense": 0.12675191165885283,
+      "homeDefenseAllowed": -0.07121369235616579,
+      "homeOffense": -0.04821784425270376,
+      "awayDefenseAllowed": 0.10842795877981336,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "SEA",
+      "gap": 2.385,
+      "unit": "percentage points",
+      "awayOffense": 0.08953341740226986,
+      "homeDefenseAllowed": 0.061823802163833076,
+      "homeOffense": 0.08928571428571429,
+      "awayDefenseAllowed": 0.10977242302543508,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "SEA",
+      "gap": 0.285,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.14112903225806453,
+      "homeDefenseAllowed": 0.1949367088607595,
+      "homeOffense": 0.18783068783068782,
+      "awayDefenseAllowed": 0.1425339366515837,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "counterarguments": [
+    {
+      "name": "Rushing efficiency",
+      "side": "DAL",
+      "gap": 0.029,
+      "unit": "EPA/play",
+      "awayOffense": 0.07061562824394353,
+      "homeDefenseAllowed": -0.05213149078073575,
+      "homeOffense": -0.08513480967869244,
+      "awayDefenseAllowed": 0.04620521539889241,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "SEA",
+      "gap": 0.061,
+      "unit": "EPA/play",
+      "awayOffense": 0.18604835920427307,
+      "homeDefenseAllowed": -0.06880812324636108,
+      "homeOffense": 0.06597133218700882,
+      "awayDefenseAllowed": 0.17314529195919612,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "SEA",
+      "gap": 0.002,
+      "unit": "EPA/play",
+      "awayOffense": 0.12675191165885283,
+      "homeDefenseAllowed": -0.07121369235616579,
+      "homeOffense": -0.04821784425270376,
+      "awayDefenseAllowed": 0.10842795877981336,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "DAL",
+      "gap": 0.029,
+      "unit": "EPA/play",
+      "awayOffense": 0.07061562824394353,
+      "homeDefenseAllowed": -0.05213149078073575,
+      "homeOffense": -0.08513480967869244,
+      "awayDefenseAllowed": 0.04620521539889241,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "SEA",
+      "gap": 2.385,
+      "unit": "percentage points",
+      "awayOffense": 0.08953341740226986,
+      "homeDefenseAllowed": 0.061823802163833076,
+      "homeOffense": 0.08928571428571429,
+      "awayDefenseAllowed": 0.10977242302543508,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "SEA",
+      "gap": 0.285,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.14112903225806453,
+      "homeDefenseAllowed": 0.1949367088607595,
+      "homeOffense": 0.18783068783068782,
+      "awayDefenseAllowed": 0.1425339366515837,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": 0.0879,
+  "profiles": {
+    "DAL": {
+      "season": {
+        "games": 12,
+        "offPlays": 793,
+        "defPlays": 747,
+        "offEpa": 0.1307,
+        "defEpa": 0.1124,
+        "netEpa": 0.0183,
+        "adjustedNetEpa": -0.0241,
+        "earlyOffEpa": 0.1294,
+        "earlyDefEpa": 0.1105,
+        "passOffEpa": 0.186,
+        "passDefEpa": 0.1731
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 208,
+        "defPlays": 180,
+        "offEpa": 0.2552,
+        "defEpa": 0.2055,
+        "netEpa": 0.0497,
+        "adjustedNetEpa": 0.0289,
+        "earlyOffEpa": 0.2093,
+        "earlyDefEpa": 0.2088,
+        "passOffEpa": 0.3725,
+        "passDefEpa": 0.2951
+      }
+    },
+    "SEA": {
+      "season": {
+        "games": 11,
+        "offPlays": 672,
+        "defPlays": 647,
+        "offEpa": -0.0183,
+        "defEpa": -0.0736,
+        "netEpa": 0.0553,
+        "adjustedNetEpa": 0.0638,
+        "earlyOffEpa": -0.0524,
+        "earlyDefEpa": -0.0735,
+        "passOffEpa": 0.066,
+        "passDefEpa": -0.0688
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 113,
+        "defPlays": 121,
+        "offEpa": 0.0151,
+        "defEpa": -0.0951,
+        "netEpa": 0.1101,
+        "adjustedNetEpa": 0.1802,
+        "earlyOffEpa": -0.1148,
+        "earlyDefEpa": -0.1493,
+        "passOffEpa": 0.0754,
+        "passDefEpa": -0.0767
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": 3.13,
+    "structuralHomeMargin": 3.13
+  },
+  "market": {
+    "spread_display": "Seattle Seahawks -6.5",
+    "spread": "SEA -6.5",
+    "total": 51.5,
+    "home_margin": 6.5,
+    "home_team_sportsbook_spread": -6.5,
+    "moneyline": {
+      "away": 243,
+      "home": -299
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-02T12:43:40.801Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Seattle Seahawks -4.5",
+    "opening_reference": {
+      "spread": "Seattle Seahawks -4.5",
+      "homeBookSpread": -4.5,
+      "total": 48.5,
+      "moneyline": {
+        "away": "+185",
+        "home": "-225"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-02T12:43:40.801Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": 5.826,
+  "structuralFair": 3.13,
+  "structuralDifference": -3.37,
+  "price": {
+    "side": "SEA",
+    "minimumSpreadAtSnapshot": -4.0,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-02T04:38:45.901961+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [],
+    "clusters": [],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-DAL-SEA",
+    "canonical_game_id": "2026-W13-DAL-SEA",
+    "matchup": "Dallas Cowboys at Seattle Seahawks",
+    "venue": "Lumen Field",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Mostly Sunny at kickoff: 45\u00b0F; wind S 1.0 mph, gust 2.3 mph; precipitation chance 3%.",
+    "risk": "no major hourly weather flag",
+    "observed_at": "2026-12-02T12:43:42.525852+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/47.5952,-122.3316",
+    "forecast_timestamp": "2026-12-02T06:27:13+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-DAL-SEA",
+      "kickoff": "2026-12-08T01:15Z",
+      "temp_f": 45,
+      "wind_mph": 1.0,
+      "gust_mph": 2.3,
+      "precip_chance_pct": 3,
+      "forecast_timestamp": "2026-12-02T06:27:13+00:00",
+      "sources": [
+        "https://api.weather.gov/points/47.5952,-122.3316",
+        "https://api.weather.gov/gridpoints/SEW/125,67/forecast/hourly",
+        "https://api.weather.gov/gridpoints/SEW/125,67"
+      ],
+      "wind_speed_raw": "1 mph",
+      "wind_direction": "S",
+      "forecast_hour_start": "2026-12-07T17:00:00-08:00",
+      "forecast_hour_end": "2026-12-07T18:00:00-08:00",
+      "conditions": "Mostly Sunny",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-02T12:43:42.525852+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/47.5952,-122.3316",
+      "https://api.weather.gov/gridpoints/SEW/125,67/forecast/hourly",
+      "https://api.weather.gov/gridpoints/SEW/125,67"
+    ]
+  },
+  "sustainability": {
+    "DAL": {
+      "turnoverRate": 0.013871374527112233,
+      "takeawayRate": 0.013386880856760375,
+      "thirdDownConversion": 0.46405228758169936,
+      "redZoneTdRate": 0.7916666666666666
+    },
+    "SEA": {
+      "turnoverRate": 0.026785714285714284,
+      "takeawayRate": 0.01854714064914992,
+      "thirdDownConversion": 0.4028776978417266,
+      "redZoneTdRate": 0.5
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Seattle Seahawks -6.5",
+      "homeMargin": 6.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-02T11:35:13.471Z",
+      "capturedAt": "2026-12-02T11:35:21.564256+00:00",
+      "spread": "Seattle Seahawks -6.5",
+      "homeMargin": 6.5,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
