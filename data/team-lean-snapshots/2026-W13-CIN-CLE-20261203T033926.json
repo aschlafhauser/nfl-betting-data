@@ -1,0 +1,493 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-CIN-CLE",
+  "portalGameId": "401873097",
+  "week": 13,
+  "away": "Cincinnati Bengals",
+  "home": "Cleveland Browns",
+  "awayAbbr": "CIN",
+  "homeAbbr": "CLE",
+  "kickoff": "2026-12-06T18:00Z",
+  "generatedAt": "2026-12-03T03:39:26.449270+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "CIN",
+  "assessmentSide": "CIN",
+  "structuralValueSide": "CLE",
+  "alignment": "CONFLICT",
+  "thesis": "CIN has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "CIN",
+      "gap": 0.104,
+      "unit": "EPA/play",
+      "awayOffense": 0.24065633873980943,
+      "homeDefenseAllowed": -0.004522620468480643,
+      "homeOffense": 0.008751173327663894,
+      "awayDefenseAllowed": 0.019957095123538618,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "CIN",
+      "gap": 0.062,
+      "unit": "EPA/play",
+      "awayOffense": 0.12149359641274228,
+      "homeDefenseAllowed": 0.01955921791497818,
+      "homeOffense": 0.006499649902836866,
+      "awayDefenseAllowed": 0.010677960842747861,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "CIN",
+      "gap": 0.008,
+      "unit": "EPA/play",
+      "awayOffense": -0.029847045326882374,
+      "homeDefenseAllowed": -0.01138731099556887,
+      "homeOffense": -0.08872239238574889,
+      "awayDefenseAllowed": 0.030813922762545406,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "CIN",
+      "gap": 0.568,
+      "unit": "percentage points",
+      "awayOffense": 0.09298780487804878,
+      "homeDefenseAllowed": 0.11470588235294117,
+      "homeOffense": 0.08456973293768547,
+      "awayDefenseAllowed": 0.11176470588235295,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    }
+  ],
+  "counterarguments": [
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "CLE",
+      "gap": 0.001,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.17011494252873563,
+      "homeDefenseAllowed": 0.16377171215880892,
+      "homeOffense": 0.19230769230769232,
+      "awayDefenseAllowed": 0.1415525114155251,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "CIN",
+      "gap": 0.104,
+      "unit": "EPA/play",
+      "awayOffense": 0.24065633873980943,
+      "homeDefenseAllowed": -0.004522620468480643,
+      "homeOffense": 0.008751173327663894,
+      "awayDefenseAllowed": 0.019957095123538618,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "CIN",
+      "gap": 0.062,
+      "unit": "EPA/play",
+      "awayOffense": 0.12149359641274228,
+      "homeDefenseAllowed": 0.01955921791497818,
+      "homeOffense": 0.006499649902836866,
+      "awayDefenseAllowed": 0.010677960842747861,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "CIN",
+      "gap": 0.008,
+      "unit": "EPA/play",
+      "awayOffense": -0.029847045326882374,
+      "homeDefenseAllowed": -0.01138731099556887,
+      "homeOffense": -0.08872239238574889,
+      "awayDefenseAllowed": 0.030813922762545406,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "CIN",
+      "gap": 0.568,
+      "unit": "percentage points",
+      "awayOffense": 0.09298780487804878,
+      "homeDefenseAllowed": 0.11470588235294117,
+      "homeOffense": 0.08456973293768547,
+      "awayDefenseAllowed": 0.11176470588235295,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "CLE",
+      "gap": 0.001,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.17011494252873563,
+      "homeDefenseAllowed": 0.16377171215880892,
+      "homeOffense": 0.19230769230769232,
+      "awayDefenseAllowed": 0.1415525114155251,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.1636,
+  "profiles": {
+    "CIN": {
+      "season": {
+        "games": 11,
+        "offPlays": 656,
+        "defPlays": 680,
+        "offEpa": 0.1388,
+        "defEpa": 0.0026,
+        "netEpa": 0.1363,
+        "adjustedNetEpa": 0.1276,
+        "earlyOffEpa": 0.1236,
+        "earlyDefEpa": 0.0065,
+        "passOffEpa": 0.2407,
+        "passDefEpa": 0.02
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 172,
+        "defPlays": 188,
+        "offEpa": 0.1481,
+        "defEpa": -0.0112,
+        "netEpa": 0.1593,
+        "adjustedNetEpa": 0.1524,
+        "earlyOffEpa": 0.2006,
+        "earlyDefEpa": 0.0531,
+        "passOffEpa": 0.2902,
+        "passDefEpa": 0.0178
+      }
+    },
+    "CLE": {
+      "season": {
+        "games": 11,
+        "offPlays": 674,
+        "defPlays": 680,
+        "offEpa": -0.0428,
+        "defEpa": -0.0182,
+        "netEpa": -0.0247,
+        "adjustedNetEpa": -0.036,
+        "earlyOffEpa": 0.0064,
+        "earlyDefEpa": 0.0214,
+        "passOffEpa": 0.0088,
+        "passDefEpa": -0.0045
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 127,
+        "defPlays": 113,
+        "offEpa": 0.0192,
+        "defEpa": -0.0692,
+        "netEpa": 0.0884,
+        "adjustedNetEpa": 0.0803,
+        "earlyOffEpa": 0.1001,
+        "earlyDefEpa": 0.0088,
+        "passOffEpa": 0.053,
+        "passDefEpa": 0.0084
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": -6.434,
+    "structuralHomeMargin": -6.434
+  },
+  "market": {
+    "spread_display": "Cincinnati Bengals -7",
+    "spread": "CIN -7",
+    "total": 42.5,
+    "home_margin": -7,
+    "home_team_sportsbook_spread": 7,
+    "moneyline": {
+      "away": -336,
+      "home": 271
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-03T03:39:09.381Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Cincinnati Bengals -4.5",
+    "opening_reference": {
+      "spread": "Cincinnati Bengals -4.5",
+      "homeBookSpread": 4.5,
+      "total": 45.5,
+      "moneyline": {
+        "away": "-218",
+        "home": "+180"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-03T03:39:09.381Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": -6.887,
+  "structuralFair": -6.434,
+  "structuralDifference": 0.566,
+  "price": {
+    "side": "CIN",
+    "minimumSpreadAtSnapshot": -5.0,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-03T03:39:10.018708+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "CIN",
+        "player": "Jonathan Allen",
+        "position": "DT",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CIN",
+        "player": "Joe Burrow",
+        "position": "QB",
+        "status": "Limited Participation in Practice",
+        "unit": "QB",
+        "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+      },
+      {
+        "team": "CIN",
+        "player": "Tee Higgins",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CIN",
+        "player": "B.J. Hill",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "Austin Barber",
+        "position": "G",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "CLE",
+        "player": "Derek Barnett",
+        "position": "DE",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "Denzel Boston",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "KC Concepcion",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "Malachi Corley",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "Grant Delpit",
+        "position": "S",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "CLE",
+        "player": "Harold Fannin Jr.",
+        "position": "TE",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "Mason Graham",
+        "position": "DT",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CLE",
+        "player": "Tytus Howard",
+        "position": "T",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "CLE",
+        "player": "Elgton Jenkins",
+        "position": "C",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "CLE",
+        "player": "Jerry Jeudy",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "CIN",
+        "unit": "QB",
+        "count": 1,
+        "players": [
+          "Joe Burrow"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "CLE",
+        "unit": "OL",
+        "count": 3,
+        "players": [
+          "Austin Barber",
+          "Tytus Howard",
+          "Elgton Jenkins"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "CLE",
+        "unit": "Secondary",
+        "count": 1,
+        "players": [
+          "Grant Delpit"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-CIN-CLE",
+    "canonical_game_id": "2026-W13-CIN-CLE",
+    "matchup": "Cincinnati Bengals at Cleveland Browns",
+    "venue": "Huntington Bank Field",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Light Rain Likely at kickoff: 55\u00b0F; wind SE 7.0 mph, gust 10.4 mph; precipitation chance 74%.",
+    "risk": "weather review required",
+    "observed_at": "2026-12-03T03:39:11.526848+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/41.5061,-81.6995",
+    "forecast_timestamp": "2026-12-02T20:01:20+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-CIN-CLE",
+      "kickoff": "2026-12-06T18:00Z",
+      "temp_f": 55,
+      "wind_mph": 7.0,
+      "gust_mph": 10.4,
+      "precip_chance_pct": 74,
+      "forecast_timestamp": "2026-12-02T20:01:20+00:00",
+      "sources": [
+        "https://api.weather.gov/points/41.5061,-81.6995",
+        "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly",
+        "https://api.weather.gov/gridpoints/CLE/83,65"
+      ],
+      "wind_speed_raw": "7 mph",
+      "wind_direction": "SE",
+      "forecast_hour_start": "2026-12-06T13:00:00-05:00",
+      "forecast_hour_end": "2026-12-06T14:00:00-05:00",
+      "conditions": "Light Rain Likely",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-03T03:39:11.526848+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/41.5061,-81.6995",
+      "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly",
+      "https://api.weather.gov/gridpoints/CLE/83,65"
+    ]
+  },
+  "sustainability": {
+    "CIN": {
+      "turnoverRate": 0.013719512195121951,
+      "takeawayRate": 0.01911764705882353,
+      "thirdDownConversion": 0.5,
+      "redZoneTdRate": 0.6976744186046512
+    },
+    "CLE": {
+      "turnoverRate": 0.016320474777448073,
+      "takeawayRate": 0.01764705882352941,
+      "thirdDownConversion": 0.35374149659863946,
+      "redZoneTdRate": 0.43333333333333335
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Cincinnati Bengals -7",
+      "homeMargin": -7,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-03T02:41:56.427Z",
+      "capturedAt": "2026-12-03T02:42:20.580527+00:00",
+      "spread": "Cincinnati Bengals -7",
+      "homeMargin": -7,
+      "source": "ESPN Draft Kings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
