@@ -1,0 +1,581 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-PHI-ARI",
+  "portalGameId": "401873104",
+  "week": 13,
+  "away": "Philadelphia Eagles",
+  "home": "Arizona Cardinals",
+  "awayAbbr": "PHI",
+  "homeAbbr": "ARI",
+  "kickoff": "2026-12-06T21:05Z",
+  "generatedAt": "2026-12-03T19:33:49.258392+00:00",
+  "status": "PASS",
+  "footballLean": null,
+  "assessmentSide": null,
+  "structuralValueSide": "PHI",
+  "alignment": "UNRESOLVED",
+  "thesis": "No clear separation in the current opponent-adjusted performance sample.",
+  "mechanisms": [],
+  "counterarguments": [
+    {
+      "name": "Passing efficiency",
+      "side": "PHI",
+      "gap": 0.061,
+      "unit": "EPA/play",
+      "awayOffense": -0.0776488426773314,
+      "homeDefenseAllowed": 0.23513969167873922,
+      "homeOffense": -0.07780618317463987,
+      "awayDefenseAllowed": 0.11247680300951755,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "ARI",
+      "gap": 0.015,
+      "unit": "EPA/play",
+      "awayOffense": -0.05476858675111087,
+      "homeDefenseAllowed": 0.05176096188835072,
+      "homeOffense": 0.0028707646165177553,
+      "awayDefenseAllowed": 0.024397489632256197,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "ARI",
+      "gap": 0.046,
+      "unit": "EPA/play",
+      "awayOffense": -0.07188988587964977,
+      "homeDefenseAllowed": -0.013066891151918848,
+      "homeOffense": -0.03506016010882907,
+      "awayDefenseAllowed": 0.04151504549286162,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "PHI",
+      "gap": 0.012,
+      "unit": "percentage points",
+      "awayOffense": 0.06646058732612056,
+      "homeDefenseAllowed": 0.09140518417462483,
+      "homeOffense": 0.05858854860186418,
+      "awayDefenseAllowed": 0.09903713892709766,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "PHI",
+      "gap": 0.173,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.16467780429594273,
+      "homeDefenseAllowed": 0.13670886075949368,
+      "homeOffense": 0.17894736842105263,
+      "awayDefenseAllowed": 0.12589073634204276,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "PHI",
+      "gap": 0.061,
+      "unit": "EPA/play",
+      "awayOffense": -0.0776488426773314,
+      "homeDefenseAllowed": 0.23513969167873922,
+      "homeOffense": -0.07780618317463987,
+      "awayDefenseAllowed": 0.11247680300951755,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "ARI",
+      "gap": 0.015,
+      "unit": "EPA/play",
+      "awayOffense": -0.05476858675111087,
+      "homeDefenseAllowed": 0.05176096188835072,
+      "homeOffense": 0.0028707646165177553,
+      "awayDefenseAllowed": 0.024397489632256197,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "ARI",
+      "gap": 0.046,
+      "unit": "EPA/play",
+      "awayOffense": -0.07188988587964977,
+      "homeDefenseAllowed": -0.013066891151918848,
+      "homeOffense": -0.03506016010882907,
+      "awayDefenseAllowed": 0.04151504549286162,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "PHI",
+      "gap": 0.012,
+      "unit": "percentage points",
+      "awayOffense": 0.06646058732612056,
+      "homeDefenseAllowed": 0.09140518417462483,
+      "homeOffense": 0.05858854860186418,
+      "awayDefenseAllowed": 0.09903713892709766,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "PHI",
+      "gap": 0.173,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.16467780429594273,
+      "homeDefenseAllowed": 0.13670886075949368,
+      "homeOffense": 0.17894736842105263,
+      "awayDefenseAllowed": 0.12589073634204276,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": 0.019,
+  "profiles": {
+    "PHI": {
+      "season": {
+        "games": 11,
+        "offPlays": 647,
+        "defPlays": 727,
+        "offEpa": -0.0908,
+        "defEpa": 0.0689,
+        "netEpa": -0.1596,
+        "adjustedNetEpa": -0.1431,
+        "earlyOffEpa": -0.0533,
+        "earlyDefEpa": 0.0243,
+        "passOffEpa": -0.0776,
+        "passDefEpa": 0.1125
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 103,
+        "defPlays": 137,
+        "offEpa": -0.0185,
+        "defEpa": 0.0191,
+        "netEpa": -0.0376,
+        "adjustedNetEpa": -0.0226,
+        "earlyOffEpa": 0.1012,
+        "earlyDefEpa": 0.0072,
+        "passOffEpa": 0.0698,
+        "passDefEpa": 0.0742
+      }
+    },
+    "ARI": {
+      "season": {
+        "games": 12,
+        "offPlays": 751,
+        "defPlays": 733,
+        "offEpa": -0.064,
+        "defEpa": 0.1022,
+        "netEpa": -0.1662,
+        "adjustedNetEpa": -0.1241,
+        "earlyOffEpa": 0.0029,
+        "earlyDefEpa": 0.0536,
+        "passOffEpa": -0.0778,
+        "passDefEpa": 0.2351
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 151,
+        "defPlays": 198,
+        "offEpa": -0.243,
+        "defEpa": 0.165,
+        "netEpa": -0.408,
+        "adjustedNetEpa": -0.3294,
+        "earlyOffEpa": -0.1395,
+        "earlyDefEpa": 0.0748,
+        "passOffEpa": -0.3529,
+        "passDefEpa": 0.2951
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": -4.849,
+    "structuralHomeMargin": -4.849
+  },
+  "market": {
+    "spread_display": "Philadelphia Eagles -4.5",
+    "spread": "PHI -4.5",
+    "total": 38.5,
+    "home_margin": -4.5,
+    "home_team_sportsbook_spread": 4.5,
+    "moneyline": {
+      "away": -218,
+      "home": 182
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-03T19:33:34.680Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Philadelphia Eagles -8.5",
+    "opening_reference": {
+      "spread": "Philadelphia Eagles -8.5",
+      "homeBookSpread": 8.5,
+      "total": 43.5,
+      "moneyline": {
+        "away": "-425",
+        "home": "+330"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-03T19:33:34.680Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": -4.57,
+  "structuralFair": -4.849,
+  "structuralDifference": -0.349,
+  "price": {
+    "side": null,
+    "minimumSpreadAtSnapshot": null,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-03T19:33:35.018610+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "PHI",
+        "player": "Saquon Barkley",
+        "position": "RB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PHI",
+        "player": "Markel Bell",
+        "position": "T",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "PHI",
+        "player": "Tank Bigsby",
+        "position": "RB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PHI",
+        "player": "Michael Carter II",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "PHI",
+        "player": "Cooper DeJean",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "PHI",
+        "player": "Arnold Ebiketie",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PHI",
+        "player": "Marcus Epps",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "PHI",
+        "player": "Dallas Goedert",
+        "position": "TE",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PHI",
+        "player": "Jonathan Jones",
+        "position": "CB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "PHI",
+        "player": "Drew Kendall",
+        "position": "C",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "PHI",
+        "player": "Smael Mondon Jr.",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PHI",
+        "player": "Will Shipley",
+        "position": "RB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PHI",
+        "player": "DeVonta Smith",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "ARI",
+        "player": "Budda Baker",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "ARI",
+        "player": "Carson Beck",
+        "position": "QB",
+        "status": "Did Not Participate In Practice",
+        "unit": "QB",
+        "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+      },
+      {
+        "team": "ARI",
+        "player": "Zaven Collins",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "ARI",
+        "player": "Hjalte Froholdt",
+        "position": "C",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "ARI",
+        "player": "Jon Gaines II",
+        "position": "G",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "ARI",
+        "player": "Bam Knight",
+        "position": "RB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "ARI",
+        "player": "Eku Leota",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "ARI",
+        "player": "Isaac Seumalo",
+        "position": "G",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "ARI",
+        "player": "Cody Simon",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "ARI",
+        "player": "Josh Sweat",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "ARI",
+        "player": "Harrison Wallace III",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "PHI",
+        "unit": "OL",
+        "count": 2,
+        "players": [
+          "Markel Bell",
+          "Drew Kendall"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "PHI",
+        "unit": "Secondary",
+        "count": 4,
+        "players": [
+          "Michael Carter II",
+          "Cooper DeJean",
+          "Marcus Epps",
+          "Jonathan Jones"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "ARI",
+        "unit": "QB",
+        "count": 1,
+        "players": [
+          "Carson Beck"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "ARI",
+        "unit": "OL",
+        "count": 3,
+        "players": [
+          "Hjalte Froholdt",
+          "Jon Gaines II",
+          "Isaac Seumalo"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "ARI",
+        "unit": "Secondary",
+        "count": 1,
+        "players": [
+          "Budda Baker"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-PHI-ARI",
+    "canonical_game_id": "2026-W13-PHI-ARI",
+    "matchup": "Philadelphia Eagles at Arizona Cardinals",
+    "venue": "State Farm Stadium",
+    "environment": "indoor",
+    "status": "Official indoor venue verified",
+    "summary": "State Farm Stadium is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
+    "risk": "indoor / roof controlled",
+    "observed_at": "2026-12-03T19:33:36.592009+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+    "forecast_timestamp": null,
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-PHI-ARI",
+      "kickoff": "2026-12-06T21:05Z",
+      "temp_f": null,
+      "wind_mph": null,
+      "gust_mph": null,
+      "precip_chance_pct": null,
+      "forecast_timestamp": null,
+      "verification_status": "indoor venue; outdoor weather forecast not applicable",
+      "venue": "State Farm Stadium",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
+      ],
+      "limitations": [
+        "Roof status is governed by venue/event information; outside air values are not on-field conditions."
+      ],
+      "retrieved_at": "2026-12-03T19:33:36.592009+00:00"
+    },
+    "sources": [
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
+    ]
+  },
+  "sustainability": {
+    "PHI": {
+      "turnoverRate": 0.015455950540958269,
+      "takeawayRate": 0.0068775790921595595,
+      "thirdDownConversion": 0.35333333333333333,
+      "redZoneTdRate": 0.7083333333333334
+    },
+    "ARI": {
+      "turnoverRate": 0.019973368841544607,
+      "takeawayRate": 0.01227830832196453,
+      "thirdDownConversion": 0.375,
+      "redZoneTdRate": 0.46153846153846156
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "No clear opponent-adjusted football separation or current sample unavailable.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Philadelphia Eagles -4.5",
+      "homeMargin": -4.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-03T18:39:32.564Z",
+      "capturedAt": "2026-12-03T18:39:48.163914+00:00",
+      "spread": "Philadelphia Eagles -4.5",
+      "homeMargin": -4.5,
+      "source": "ESPN Draft Kings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
