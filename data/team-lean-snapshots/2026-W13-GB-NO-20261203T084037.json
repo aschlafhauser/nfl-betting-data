@@ -1,0 +1,504 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-GB-NO",
+  "portalGameId": "401873099",
+  "week": 13,
+  "away": "Green Bay Packers",
+  "home": "New Orleans Saints",
+  "awayAbbr": "GB",
+  "homeAbbr": "NO",
+  "kickoff": "2026-12-06T18:00Z",
+  "generatedAt": "2026-12-03T08:40:37.963955+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "GB",
+  "assessmentSide": "GB",
+  "structuralValueSide": "NO",
+  "alignment": "CONFLICT",
+  "thesis": "GB has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "GB",
+      "gap": 0.092,
+      "unit": "EPA/play",
+      "awayOffense": 0.08877387625532512,
+      "homeDefenseAllowed": 0.06320397099598876,
+      "homeOffense": 0.0015407877870638113,
+      "awayDefenseAllowed": -0.034084950603484175,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "GB",
+      "gap": 0.069,
+      "unit": "EPA/play",
+      "awayOffense": -0.03219315450685841,
+      "homeDefenseAllowed": 0.05131688196849098,
+      "homeOffense": -0.055008380214473816,
+      "awayDefenseAllowed": -0.0631339303605842,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "GB",
+      "gap": 2.82,
+      "unit": "percentage points",
+      "awayOffense": 0.09800918836140889,
+      "homeDefenseAllowed": 0.10410557184750734,
+      "homeOffense": 0.06868131868131869,
+      "awayDefenseAllowed": 0.07702888583218707,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    }
+  ],
+  "counterarguments": [
+    {
+      "name": "Rushing efficiency",
+      "side": "NO",
+      "gap": 0.016,
+      "unit": "EPA/play",
+      "awayOffense": -0.15198278404076196,
+      "homeDefenseAllowed": 0.018458469459115986,
+      "homeOffense": -0.09043128306699012,
+      "awayDefenseAllowed": -0.01201543053660235,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "NO",
+      "gap": 1.264,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.16783216783216784,
+      "homeDefenseAllowed": 0.15089514066496162,
+      "homeOffense": 0.14760914760914762,
+      "awayDefenseAllowed": 0.14583333333333334,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "GB",
+      "gap": 0.092,
+      "unit": "EPA/play",
+      "awayOffense": 0.08877387625532512,
+      "homeDefenseAllowed": 0.06320397099598876,
+      "homeOffense": 0.0015407877870638113,
+      "awayDefenseAllowed": -0.034084950603484175,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "GB",
+      "gap": 0.069,
+      "unit": "EPA/play",
+      "awayOffense": -0.03219315450685841,
+      "homeDefenseAllowed": 0.05131688196849098,
+      "homeOffense": -0.055008380214473816,
+      "awayDefenseAllowed": -0.0631339303605842,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "NO",
+      "gap": 0.016,
+      "unit": "EPA/play",
+      "awayOffense": -0.15198278404076196,
+      "homeDefenseAllowed": 0.018458469459115986,
+      "homeOffense": -0.09043128306699012,
+      "awayDefenseAllowed": -0.01201543053660235,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "GB",
+      "gap": 2.82,
+      "unit": "percentage points",
+      "awayOffense": 0.09800918836140889,
+      "homeDefenseAllowed": 0.10410557184750734,
+      "homeOffense": 0.06868131868131869,
+      "awayDefenseAllowed": 0.07702888583218707,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "NO",
+      "gap": 1.264,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.16783216783216784,
+      "homeDefenseAllowed": 0.15089514066496162,
+      "homeOffense": 0.14760914760914762,
+      "awayDefenseAllowed": 0.14583333333333334,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.1322,
+  "profiles": {
+    "GB": {
+      "season": {
+        "games": 11,
+        "offPlays": 653,
+        "defPlays": 727,
+        "offEpa": 0.0006,
+        "defEpa": -0.0292,
+        "netEpa": 0.0298,
+        "adjustedNetEpa": 0.0495,
+        "earlyOffEpa": -0.0365,
+        "earlyDefEpa": -0.0623,
+        "passOffEpa": 0.0888,
+        "passDefEpa": -0.0341
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 98,
+        "defPlays": 135,
+        "offEpa": -0.2079,
+        "defEpa": 0.0321,
+        "netEpa": -0.24,
+        "adjustedNetEpa": -0.1763,
+        "earlyOffEpa": -0.2974,
+        "earlyDefEpa": -0.0165,
+        "passOffEpa": -0.1973,
+        "passDefEpa": 0.0445
+      }
+    },
+    "NO": {
+      "season": {
+        "games": 11,
+        "offPlays": 728,
+        "defPlays": 682,
+        "offEpa": -0.0474,
+        "defEpa": 0.0317,
+        "netEpa": -0.0791,
+        "adjustedNetEpa": -0.0827,
+        "earlyOffEpa": -0.0537,
+        "earlyDefEpa": 0.0572,
+        "passOffEpa": 0.0015,
+        "passDefEpa": 0.0632
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 199,
+        "defPlays": 174,
+        "offEpa": -0.1532,
+        "defEpa": -0.0446,
+        "netEpa": -0.1086,
+        "adjustedNetEpa": -0.0464,
+        "earlyOffEpa": -0.0742,
+        "earlyDefEpa": -0.006,
+        "passOffEpa": -0.0812,
+        "passDefEpa": -0.0236
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": 1.364,
+    "structuralHomeMargin": 1.364
+  },
+  "market": {
+    "spread_display": "Green Bay Packers -5.5",
+    "spread": "GB -7",
+    "total": 43.5,
+    "home_margin": -5.5,
+    "home_team_sportsbook_spread": 5.5,
+    "moneyline": {
+      "away": -279,
+      "home": 228
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-03T08:40:30.200Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Green Bay Packers -4.5",
+    "opening_reference": {
+      "spread": "Green Bay Packers -4.5",
+      "homeBookSpread": 4.5,
+      "total": 45.5,
+      "moneyline": {
+        "away": "-230",
+        "home": "+190"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-03T08:40:30.200Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": -4.127,
+  "structuralFair": 1.364,
+  "structuralDifference": 6.864,
+  "price": {
+    "side": "GB",
+    "minimumSpreadAtSnapshot": -2.5,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-03T08:40:30.373486+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "GB",
+        "player": "Jonathan Ford",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Zaire Franklin",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Matthew Golden",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Josh Jacobs",
+        "position": "RB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Chris McClellan",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Micah Parsons",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Lukas Van Ness",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Christian Watson",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Kevin Zeitler",
+        "position": "G",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "NO",
+        "player": "David Edwards",
+        "position": "G",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "NO",
+        "player": "Noah Fant",
+        "position": "TE",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NO",
+        "player": "Taliese Fuaga",
+        "position": "T",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "NO",
+        "player": "Juwan Johnson",
+        "position": "TE",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NO",
+        "player": "Asim Richards",
+        "position": "T",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "NO",
+        "player": "Quincy Riley",
+        "position": "CB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "NO",
+        "player": "Tyler Shough",
+        "position": "QB",
+        "status": "Did Not Participate In Practice",
+        "unit": "QB",
+        "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "GB",
+        "unit": "OL",
+        "count": 1,
+        "players": [
+          "Kevin Zeitler"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "NO",
+        "unit": "QB",
+        "count": 1,
+        "players": [
+          "Tyler Shough"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "NO",
+        "unit": "OL",
+        "count": 3,
+        "players": [
+          "David Edwards",
+          "Taliese Fuaga",
+          "Asim Richards"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "NO",
+        "unit": "Secondary",
+        "count": 1,
+        "players": [
+          "Quincy Riley"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-GB-NO",
+    "canonical_game_id": "2026-W13-GB-NO",
+    "matchup": "Green Bay Packers at New Orleans Saints",
+    "venue": "Caesars Superdome",
+    "environment": "indoor",
+    "status": "Official indoor venue verified",
+    "summary": "Caesars Superdome is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
+    "risk": "indoor / roof controlled",
+    "observed_at": "2026-12-03T08:40:30.978239+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+    "forecast_timestamp": null,
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-GB-NO",
+      "kickoff": "2026-12-06T18:00Z",
+      "temp_f": null,
+      "wind_mph": null,
+      "gust_mph": null,
+      "precip_chance_pct": null,
+      "forecast_timestamp": null,
+      "verification_status": "indoor venue; outdoor weather forecast not applicable",
+      "venue": "Caesars Superdome",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
+      ],
+      "limitations": [
+        "Roof status is governed by venue/event information; outside air values are not on-field conditions."
+      ],
+      "retrieved_at": "2026-12-03T08:40:30.978239+00:00"
+    },
+    "sources": [
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
+    ]
+  },
+  "sustainability": {
+    "GB": {
+      "turnoverRate": 0.02450229709035222,
+      "takeawayRate": 0.02888583218707015,
+      "thirdDownConversion": 0.36764705882352944,
+      "redZoneTdRate": 0.5555555555555556
+    },
+    "NO": {
+      "turnoverRate": 0.024725274725274724,
+      "takeawayRate": 0.013196480938416423,
+      "thirdDownConversion": 0.43037974683544306,
+      "redZoneTdRate": 0.6571428571428571
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Green Bay Packers -7",
+      "homeMargin": -7,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-03T07:39:35.892Z",
+      "capturedAt": "2026-12-03T07:39:56.913591+00:00",
+      "spread": "Green Bay Packers -5.5",
+      "homeMargin": -5.5,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
