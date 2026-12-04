@@ -1,0 +1,612 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-SF-NYG",
+  "portalGameId": "401873095",
+  "week": 13,
+  "away": "San Francisco 49ers",
+  "home": "New York Giants",
+  "awayAbbr": "SF",
+  "homeAbbr": "NYG",
+  "kickoff": "2026-12-06T18:00Z",
+  "generatedAt": "2026-12-04T06:38:20.548535+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "SF",
+  "assessmentSide": "SF",
+  "structuralValueSide": "NYG",
+  "alignment": "CONFLICT",
+  "thesis": "SF has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "SF",
+      "gap": 0.129,
+      "unit": "EPA/play",
+      "awayOffense": 0.30244530322535057,
+      "homeDefenseAllowed": 0.01279920066018418,
+      "homeOffense": 0.06036557310608496,
+      "awayDefenseAllowed": -0.003455434363025616,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "SF",
+      "gap": 0.154,
+      "unit": "EPA/play",
+      "awayOffense": 0.1693852225079517,
+      "homeDefenseAllowed": 0.02605455925013569,
+      "homeOffense": -0.02121550683666146,
+      "awayDefenseAllowed": -0.09049744341483826,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "SF",
+      "gap": 0.104,
+      "unit": "EPA/play",
+      "awayOffense": 0.0905311936721518,
+      "homeDefenseAllowed": 0.014999162428016804,
+      "homeOffense": -0.028646045838530962,
+      "awayDefenseAllowed": -0.07406174387502773,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "SF",
+      "gap": 3.435,
+      "unit": "percentage points",
+      "awayOffense": 0.1277258566978193,
+      "homeDefenseAllowed": 0.09281437125748503,
+      "homeOffense": 0.09482758620689655,
+      "awayDefenseAllowed": 0.05701754385964912,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "SF",
+      "gap": 4.133,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.12121212121212122,
+      "homeDefenseAllowed": 0.13022113022113022,
+      "homeOffense": 0.17391304347826086,
+      "awayDefenseAllowed": 0.16018306636155608,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "counterarguments": [],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "SF",
+      "gap": 0.129,
+      "unit": "EPA/play",
+      "awayOffense": 0.30244530322535057,
+      "homeDefenseAllowed": 0.01279920066018418,
+      "homeOffense": 0.06036557310608496,
+      "awayDefenseAllowed": -0.003455434363025616,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "SF",
+      "gap": 0.154,
+      "unit": "EPA/play",
+      "awayOffense": 0.1693852225079517,
+      "homeDefenseAllowed": 0.02605455925013569,
+      "homeOffense": -0.02121550683666146,
+      "awayDefenseAllowed": -0.09049744341483826,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "SF",
+      "gap": 0.104,
+      "unit": "EPA/play",
+      "awayOffense": 0.0905311936721518,
+      "homeDefenseAllowed": 0.014999162428016804,
+      "homeOffense": -0.028646045838530962,
+      "awayDefenseAllowed": -0.07406174387502773,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "SF",
+      "gap": 3.435,
+      "unit": "percentage points",
+      "awayOffense": 0.1277258566978193,
+      "homeDefenseAllowed": 0.09281437125748503,
+      "homeOffense": 0.09482758620689655,
+      "awayDefenseAllowed": 0.05701754385964912,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "SF",
+      "gap": 4.133,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.12121212121212122,
+      "homeDefenseAllowed": 0.13022113022113022,
+      "homeOffense": 0.17391304347826086,
+      "awayDefenseAllowed": 0.16018306636155608,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.2214,
+  "profiles": {
+    "SF": {
+      "season": {
+        "games": 11,
+        "offPlays": 642,
+        "defPlays": 684,
+        "offEpa": 0.1862,
+        "defEpa": -0.0322,
+        "netEpa": 0.2184,
+        "adjustedNetEpa": 0.2127,
+        "earlyOffEpa": 0.166,
+        "earlyDefEpa": -0.0932,
+        "passOffEpa": 0.3024,
+        "passDefEpa": -0.0035
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 175,
+        "defPlays": 203,
+        "offEpa": 0.2487,
+        "defEpa": 0.0084,
+        "netEpa": 0.2403,
+        "adjustedNetEpa": 0.2828,
+        "earlyOffEpa": 0.2082,
+        "earlyDefEpa": -0.0903,
+        "passOffEpa": 0.4025,
+        "passDefEpa": -0.015
+      }
+    },
+    "NYG": {
+      "season": {
+        "games": 11,
+        "offPlays": 696,
+        "defPlays": 668,
+        "offEpa": 0.0075,
+        "defEpa": -0.0109,
+        "netEpa": 0.0184,
+        "adjustedNetEpa": -0.0087,
+        "earlyOffEpa": -0.0217,
+        "earlyDefEpa": 0.022,
+        "passOffEpa": 0.0604,
+        "passDefEpa": 0.0128
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 177,
+        "defPlays": 192,
+        "offEpa": 0.0118,
+        "defEpa": -0.0139,
+        "netEpa": 0.0258,
+        "adjustedNetEpa": 0.0459,
+        "earlyOffEpa": -0.0045,
+        "earlyDefEpa": 0.0202,
+        "passOffEpa": 0.0397,
+        "passDefEpa": -0.0041
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": -1.512,
+    "structuralHomeMargin": -1.512
+  },
+  "market": {
+    "spread_display": "San Francisco 49ers -6.5",
+    "spread": "SF -6",
+    "total": 46.5,
+    "home_margin": -6.5,
+    "home_team_sportsbook_spread": 6.5,
+    "moneyline": {
+      "away": -317,
+      "home": 257
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-04T06:38:09.224Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "San Francisco 49ers -3",
+    "opening_reference": {
+      "spread": "San Francisco 49ers -3",
+      "homeBookSpread": 3,
+      "total": 47.5,
+      "moneyline": {
+        "away": "-162",
+        "home": "+136"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-04T06:38:09.224Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": -5.502,
+  "structuralFair": -1.512,
+  "structuralDifference": 4.988,
+  "price": {
+    "side": "SF",
+    "minimumSpreadAtSnapshot": -4.0,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-04T06:38:09.522350+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "SF",
+        "player": "Keenan Allen",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Ji'Ayir Brown",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "SF",
+        "player": "DeForest Buckner",
+        "position": "DT",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Mike Evans",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Renardo Green",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "SF",
+        "player": "Dre Greenlaw",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Mac Jones",
+        "position": "QB",
+        "status": "Limited Participation in Practice",
+        "unit": "QB",
+        "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+      },
+      {
+        "team": "SF",
+        "player": "Christian McCaffrey",
+        "position": "RB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Siran Neal",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "SF",
+        "player": "Dominick Puni",
+        "position": "G",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "SF",
+        "player": "Brock Purdy",
+        "position": "QB",
+        "status": "Limited Participation in Practice",
+        "unit": "QB",
+        "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+      },
+      {
+        "team": "SF",
+        "player": "Deebo Samuel Sr.",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Upton Stout",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "SF",
+        "player": "Jordan Watkins",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "C.J. West",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "SF",
+        "player": "Trent Williams",
+        "position": "T",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "NYG",
+        "player": "Deonte Banks",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "NYG",
+        "player": "Elijah Campbell",
+        "position": "S",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "NYG",
+        "player": "Abdul Carter",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NYG",
+        "player": "Francis Mauigoa",
+        "position": "T",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "NYG",
+        "player": "Malik Nabers",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NYG",
+        "player": "Cam Skattebo",
+        "position": "RB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NYG",
+        "player": "Jordan Stout",
+        "position": "P",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NYG",
+        "player": "Tavierre Thomas",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "NYG",
+        "player": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "NYG",
+        "player": "Jameis Winston",
+        "position": "QB",
+        "status": "Limited Participation in Practice",
+        "unit": "QB",
+        "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "SF",
+        "unit": "QB",
+        "count": 2,
+        "players": [
+          "Mac Jones",
+          "Brock Purdy"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "SF",
+        "unit": "OL",
+        "count": 2,
+        "players": [
+          "Dominick Puni",
+          "Trent Williams"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "SF",
+        "unit": "Secondary",
+        "count": 4,
+        "players": [
+          "Ji'Ayir Brown",
+          "Renardo Green",
+          "Siran Neal",
+          "Upton Stout"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "NYG",
+        "unit": "QB",
+        "count": 1,
+        "players": [
+          "Jameis Winston"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "NYG",
+        "unit": "OL",
+        "count": 1,
+        "players": [
+          "Francis Mauigoa"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "NYG",
+        "unit": "Secondary",
+        "count": 3,
+        "players": [
+          "Deonte Banks",
+          "Elijah Campbell",
+          "Tavierre Thomas"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-SF-NYG",
+    "canonical_game_id": "2026-W13-SF-NYG",
+    "matchup": "San Francisco 49ers at New York Giants",
+    "venue": "MetLife Stadium",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Mostly Cloudy at kickoff: 51\u00b0F; wind E 8.0 mph, gust 10.4 mph; precipitation chance 5%.",
+    "risk": "no major hourly weather flag",
+    "observed_at": "2026-12-04T06:38:10.115562+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/40.8135,-74.0745",
+    "forecast_timestamp": "2026-12-03T22:06:42+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-SF-NYG",
+      "kickoff": "2026-12-06T18:00Z",
+      "temp_f": 51,
+      "wind_mph": 8.0,
+      "gust_mph": 10.4,
+      "precip_chance_pct": 5,
+      "forecast_timestamp": "2026-12-03T22:06:42+00:00",
+      "sources": [
+        "https://api.weather.gov/points/40.8135,-74.0745",
+        "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly",
+        "https://api.weather.gov/gridpoints/OKX/30,46"
+      ],
+      "wind_speed_raw": "8 mph",
+      "wind_direction": "E",
+      "forecast_hour_start": "2026-12-06T13:00:00-05:00",
+      "forecast_hour_end": "2026-12-06T14:00:00-05:00",
+      "conditions": "Mostly Cloudy",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-04T06:38:10.115562+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/40.8135,-74.0745",
+      "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly",
+      "https://api.weather.gov/gridpoints/OKX/30,46"
+    ]
+  },
+  "sustainability": {
+    "SF": {
+      "turnoverRate": 0.01557632398753894,
+      "takeawayRate": 0.024853801169590642,
+      "thirdDownConversion": 0.512396694214876,
+      "redZoneTdRate": 0.8108108108108109
+    },
+    "NYG": {
+      "turnoverRate": 0.020114942528735632,
+      "takeawayRate": 0.020958083832335328,
+      "thirdDownConversion": 0.3793103448275862,
+      "redZoneTdRate": 0.625
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "San Francisco 49ers -6",
+      "homeMargin": -6,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-04T05:30:07.884Z",
+      "capturedAt": "2026-12-04T05:30:23.084507+00:00",
+      "spread": "San Francisco 49ers -6.5",
+      "homeMargin": -6.5,
+      "source": "ESPN Draft Kings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
