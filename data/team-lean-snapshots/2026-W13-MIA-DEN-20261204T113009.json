@@ -1,0 +1,472 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-MIA-DEN",
+  "portalGameId": "401873103",
+  "week": 13,
+  "away": "Miami Dolphins",
+  "home": "Denver Broncos",
+  "awayAbbr": "MIA",
+  "homeAbbr": "DEN",
+  "kickoff": "2026-12-06T21:05Z",
+  "generatedAt": "2026-12-04T11:30:09.935665+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "DEN",
+  "assessmentSide": "DEN",
+  "structuralValueSide": "MIA",
+  "alignment": "CONFLICT",
+  "thesis": "DEN has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "DEN",
+      "gap": 0.098,
+      "unit": "EPA/play",
+      "awayOffense": -0.09481138963978282,
+      "homeDefenseAllowed": 0.013757628710415318,
+      "homeOffense": -0.02278504139031092,
+      "awayDefenseAllowed": 0.13677524378378755,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "DEN",
+      "gap": 0.061,
+      "unit": "EPA/play",
+      "awayOffense": -0.09718605714363128,
+      "homeDefenseAllowed": -0.0026591358452414024,
+      "homeOffense": 0.02455679106559511,
+      "awayDefenseAllowed": -0.002062711863866211,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "DEN",
+      "gap": 5.665,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.16094986807387862,
+      "homeDefenseAllowed": 0.20316027088036118,
+      "homeOffense": 0.09718670076726342,
+      "awayDefenseAllowed": 0.1536231884057971,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "counterarguments": [
+    {
+      "name": "Rushing efficiency",
+      "side": "MIA",
+      "gap": 0.011,
+      "unit": "EPA/play",
+      "awayOffense": -0.02830060070141251,
+      "homeDefenseAllowed": 0.0022236141400536146,
+      "homeOffense": -0.021076992686565554,
+      "awayDefenseAllowed": -0.02638827859609987,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "MIA",
+      "gap": 0.692,
+      "unit": "percentage points",
+      "awayOffense": 0.09508716323296355,
+      "homeDefenseAllowed": 0.09153952843273232,
+      "homeOffense": 0.0672782874617737,
+      "awayDefenseAllowed": 0.10551181102362205,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "DEN",
+      "gap": 0.098,
+      "unit": "EPA/play",
+      "awayOffense": -0.09481138963978282,
+      "homeDefenseAllowed": 0.013757628710415318,
+      "homeOffense": -0.02278504139031092,
+      "awayDefenseAllowed": 0.13677524378378755,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "DEN",
+      "gap": 0.061,
+      "unit": "EPA/play",
+      "awayOffense": -0.09718605714363128,
+      "homeDefenseAllowed": -0.0026591358452414024,
+      "homeOffense": 0.02455679106559511,
+      "awayDefenseAllowed": -0.002062711863866211,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "MIA",
+      "gap": 0.011,
+      "unit": "EPA/play",
+      "awayOffense": -0.02830060070141251,
+      "homeDefenseAllowed": 0.0022236141400536146,
+      "homeOffense": -0.021076992686565554,
+      "awayDefenseAllowed": -0.02638827859609987,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "MIA",
+      "gap": 0.692,
+      "unit": "percentage points",
+      "awayOffense": 0.09508716323296355,
+      "homeDefenseAllowed": 0.09153952843273232,
+      "homeOffense": 0.0672782874617737,
+      "awayDefenseAllowed": 0.10551181102362205,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "DEN",
+      "gap": 5.665,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.16094986807387862,
+      "homeDefenseAllowed": 0.20316027088036118,
+      "homeOffense": 0.09718670076726342,
+      "awayDefenseAllowed": 0.1536231884057971,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": 0.1642,
+  "profiles": {
+    "MIA": {
+      "season": {
+        "games": 11,
+        "offPlays": 631,
+        "defPlays": 635,
+        "offEpa": -0.0945,
+        "defEpa": 0.0592,
+        "netEpa": -0.1537,
+        "adjustedNetEpa": -0.1317,
+        "earlyOffEpa": -0.0941,
+        "earlyDefEpa": -0.0042,
+        "passOffEpa": -0.0948,
+        "passDefEpa": 0.1368
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 185,
+        "defPlays": 181,
+        "offEpa": -0.2276,
+        "defEpa": -0.0625,
+        "netEpa": -0.1652,
+        "adjustedNetEpa": -0.1892,
+        "earlyOffEpa": -0.1326,
+        "earlyDefEpa": -0.0904,
+        "passOffEpa": -0.2902,
+        "passDefEpa": -0.0942
+      }
+    },
+    "DEN": {
+      "season": {
+        "games": 11,
+        "offPlays": 654,
+        "defPlays": 721,
+        "offEpa": -0.0272,
+        "defEpa": -0.0065,
+        "netEpa": -0.0207,
+        "adjustedNetEpa": 0.0325,
+        "earlyOffEpa": 0.0184,
+        "earlyDefEpa": -0.0046,
+        "passOffEpa": -0.0228,
+        "passDefEpa": 0.0138
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 137,
+        "defPlays": 113,
+        "offEpa": -0.1334,
+        "defEpa": -0.0767,
+        "netEpa": -0.0568,
+        "adjustedNetEpa": -0.0981,
+        "earlyOffEpa": -0.046,
+        "earlyDefEpa": -0.1461,
+        "passOffEpa": -0.1946,
+        "passDefEpa": 0.0511
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": -0.861,
+    "structuralHomeMargin": -0.861
+  },
+  "market": {
+    "spread_display": "Denver Broncos -16.5",
+    "spread": "DEN -14.5",
+    "total": 36.5,
+    "home_margin": 16.5,
+    "home_team_sportsbook_spread": -16.5,
+    "moneyline": {
+      "away": 800,
+      "home": -1340
+    },
+    "source": "ESPN Draft Kings",
+    "timestamp": "2026-12-04T11:29:55.055Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Denver Broncos -9.5",
+    "opening_reference": {
+      "spread": "Denver Broncos -9.5",
+      "homeBookSpread": -9.5,
+      "total": 42.5,
+      "moneyline": {
+        "away": "+380",
+        "home": "-500"
+      },
+      "source": "ESPN Draft Kings",
+      "observedAt": "2026-12-04T11:29:55.055Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": 13.028,
+  "structuralFair": -0.861,
+  "structuralDifference": -17.361,
+  "price": {
+    "side": "DEN",
+    "minimumSpreadAtSnapshot": -11.5,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-04T11:29:55.512124+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "MIA",
+        "player": "Zayne Anderson",
+        "position": "S",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIA",
+        "player": "Julius Brents",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIA",
+        "player": "Aaron Brewer",
+        "position": "C",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "MIA",
+        "player": "Greg Dulcich",
+        "position": "TE",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIA",
+        "player": "Willie Gay Jr.",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIA",
+        "player": "Austin Jackson",
+        "position": "T",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "MIA",
+        "player": "Chris Johnson",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIA",
+        "player": "Jason Marshall Jr.",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIA",
+        "player": "Bradley Pinion",
+        "position": "P",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIA",
+        "player": "Jacob Rodriguez",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIA",
+        "player": "Jaylin Simpson",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIA",
+        "player": "Dante Trader Jr.",
+        "position": "S",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIA",
+        "player": "Jared Wayne",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "MIA",
+        "unit": "OL",
+        "count": 2,
+        "players": [
+          "Aaron Brewer",
+          "Austin Jackson"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "MIA",
+        "unit": "Secondary",
+        "count": 6,
+        "players": [
+          "Zayne Anderson",
+          "Julius Brents",
+          "Chris Johnson",
+          "Jason Marshall Jr.",
+          "Jaylin Simpson",
+          "Dante Trader Jr."
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-MIA-DEN",
+    "canonical_game_id": "2026-W13-MIA-DEN",
+    "matchup": "Miami Dolphins at Denver Broncos",
+    "venue": "Empower Field at Mile High",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Chance Light Snow at kickoff: 36\u00b0F; wind N 6.0 mph, gust 10.4 mph; precipitation chance 51%.",
+    "risk": "weather review required",
+    "observed_at": "2026-12-04T11:29:56.404135+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/39.7439,-105.0201",
+    "forecast_timestamp": "2026-12-04T06:46:02+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-MIA-DEN",
+      "kickoff": "2026-12-06T21:05Z",
+      "temp_f": 36,
+      "wind_mph": 6.0,
+      "gust_mph": 10.4,
+      "precip_chance_pct": 51,
+      "forecast_timestamp": "2026-12-04T06:46:02+00:00",
+      "sources": [
+        "https://api.weather.gov/points/39.7439,-105.0201",
+        "https://api.weather.gov/gridpoints/BOU/62,62/forecast/hourly",
+        "https://api.weather.gov/gridpoints/BOU/62,62"
+      ],
+      "wind_speed_raw": "6 mph",
+      "wind_direction": "N",
+      "forecast_hour_start": "2026-12-06T14:00:00-07:00",
+      "forecast_hour_end": "2026-12-06T15:00:00-07:00",
+      "conditions": "Chance Light Snow",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-04T11:29:56.404135+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/39.7439,-105.0201",
+      "https://api.weather.gov/gridpoints/BOU/62,62/forecast/hourly",
+      "https://api.weather.gov/gridpoints/BOU/62,62"
+    ]
+  },
+  "sustainability": {
+    "MIA": {
+      "turnoverRate": 0.022187004754358162,
+      "takeawayRate": 0.01889763779527559,
+      "thirdDownConversion": 0.34532374100719426,
+      "redZoneTdRate": 0.46153846153846156
+    },
+    "DEN": {
+      "turnoverRate": 0.01529051987767584,
+      "takeawayRate": 0.019417475728155338,
+      "thirdDownConversion": 0.3333333333333333,
+      "redZoneTdRate": 0.65625
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Denver Broncos -14.5",
+      "homeMargin": 14.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-04T10:29:59.758Z",
+      "capturedAt": "2026-12-04T10:30:08.824751+00:00",
+      "spread": "Denver Broncos -16.5",
+      "homeMargin": 16.5,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
