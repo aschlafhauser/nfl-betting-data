@@ -1,13 +1,13 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-12-05T18:30:30.052Z",
+  "generated_at": "2026-12-05T19:30:10.000Z",
   "method": "Wednesday spread-based upset screen plus exact-price governance",
   "coverage": {
     "all_current_threshold_candidates_represented": true,
     "selected_week_games": 14,
     "spread_screen_candidates": 0,
-    "near_threshold_watch": 4,
+    "near_threshold_watch": 3,
     "price_policy": "Exact moneylines never inferred from spreads."
   },
   "candidates": [
@@ -20,7 +20,7 @@
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
       "market_implied_probability": 0.2825,
       "reason": null,
       "spread": "Detroit Lions -6.5",
@@ -62,14 +62,14 @@
     {
       "game_id": "2026-W13-CIN-CLE",
       "team": "CLE",
-      "moneyline": 270,
+      "moneyline": 263,
       "eligible": true,
       "nearThreshold": false,
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
-      "market_implied_probability": 0.2703,
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
+      "market_implied_probability": 0.2755,
       "reason": null,
       "spread": "Cincinnati Bengals -7",
       "structuralFair": "Cincinnati Bengals -6.4",
@@ -105,7 +105,7 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 270 via ESPN Draft Kings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 263 via ESPN Draft Kings; threshold qualification is separate from recommendation."
     },
     {
       "game_id": "2026-W13-MIA-DEN",
@@ -116,7 +116,7 @@
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
       "market_implied_probability": 0.102,
       "reason": null,
       "spread": "Denver Broncos -16.5",
@@ -164,7 +164,7 @@
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
       "market_implied_probability": 0.2732,
       "reason": null,
       "spread": "Minnesota Vikings -7",
@@ -206,14 +206,14 @@
     {
       "game_id": "2026-W13-BUF-NE",
       "team": "NE",
-      "moneyline": 382,
+      "moneyline": 389,
       "eligible": true,
       "nearThreshold": false,
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
-      "market_implied_probability": 0.2075,
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
+      "market_implied_probability": 0.2045,
       "reason": null,
       "spread": "Buffalo Bills -8.5",
       "structuralFair": "New England Patriots -10.4",
@@ -249,7 +249,55 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 382 via ESPN Draft Kings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 389 via ESPN Draft Kings; threshold qualification is separate from recommendation."
+    },
+    {
+      "game_id": "2026-W13-DAL-SEA",
+      "team": "DAL",
+      "moneyline": 267,
+      "eligible": true,
+      "nearThreshold": false,
+      "status": "PRICE_QUALIFIED-RESEARCH",
+      "minimum_playable_ml": "NOT_VALIDATED",
+      "priceSource": "ESPN Draft Kings",
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
+      "market_implied_probability": 0.2725,
+      "reason": null,
+      "spread": "Seattle Seahawks -7",
+      "structuralFair": "Seattle Seahawks -3.1",
+      "criteria": [
+        {
+          "name": "market-underdog-profile",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Dallas Cowboys is 7 points from the current spread favorite."
+        },
+        {
+          "name": "structural-resistance",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Current structural lean DAL; structural fair Seattle Seahawks -3.1."
+        },
+        {
+          "name": "prior-quality-gap",
+          "status": "FAIL",
+          "passed": false,
+          "evidence": "Preseason prior -1.96 vs opponent 7.68."
+        },
+        {
+          "name": "recent-form",
+          "status": "PASS",
+          "passed": true,
+          "evidence": "Prior-week scoring margin -1."
+        },
+        {
+          "name": "availability",
+          "status": "PENDING",
+          "passed": false,
+          "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
+        }
+      ],
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 267 via ESPN Draft Kings; threshold qualification is separate from recommendation."
     }
   ],
   "near_threshold_watch": [
@@ -262,7 +310,7 @@
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
       "market_implied_probability": 0.3086,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "Green Bay Packers -5.5",
@@ -310,7 +358,7 @@
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
       "market_implied_probability": 0.2865,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "San Francisco 49ers -6.5",
@@ -352,14 +400,14 @@
     {
       "game_id": "2026-W13-LAC-TB",
       "team": "LAC",
-      "moneyline": 242,
+      "moneyline": 239,
       "eligible": false,
       "nearThreshold": true,
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
-      "market_implied_probability": 0.2924,
+      "priceObservedAt": "2026-12-05T19:30:07.658Z",
+      "market_implied_probability": 0.295,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "Tampa Bay Buccaneers -6",
       "structuralFair": "Tampa Bay Buccaneers -15.5",
@@ -395,57 +443,9 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 242 via ESPN Draft Kings; threshold qualification is separate from recommendation."
-    },
-    {
-      "game_id": "2026-W13-DAL-SEA",
-      "team": "DAL",
-      "moneyline": 243,
-      "eligible": false,
-      "nearThreshold": true,
-      "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
-      "minimum_playable_ml": "NOT_VALIDATED",
-      "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-05T18:30:27.507Z",
-      "market_implied_probability": 0.2915,
-      "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
-      "spread": "Seattle Seahawks -6.5",
-      "structuralFair": "Seattle Seahawks -3.1",
-      "criteria": [
-        {
-          "name": "market-underdog-profile",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Dallas Cowboys is 6.5 points from the current spread favorite."
-        },
-        {
-          "name": "structural-resistance",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Current structural lean DAL; structural fair Seattle Seahawks -3.1."
-        },
-        {
-          "name": "prior-quality-gap",
-          "status": "FAIL",
-          "passed": false,
-          "evidence": "Preseason prior -1.96 vs opponent 7.68."
-        },
-        {
-          "name": "recent-form",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Prior-week scoring margin -1."
-        },
-        {
-          "name": "availability",
-          "status": "PENDING",
-          "passed": false,
-          "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
-        }
-      ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 243 via ESPN Draft Kings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 239 via ESPN Draft Kings; threshold qualification is separate from recommendation."
     }
   ],
   "price_pending": [],
-  "narrativeReconciledAt": "2026-12-05T18:30:48.320Z"
+  "narrativeReconciledAt": "2026-12-05T19:30:24.833Z"
 }
