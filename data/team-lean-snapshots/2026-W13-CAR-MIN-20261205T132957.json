@@ -1,0 +1,507 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-CAR-MIN",
+  "portalGameId": "401873106",
+  "week": 13,
+  "away": "Carolina Panthers",
+  "home": "Minnesota Vikings",
+  "awayAbbr": "CAR",
+  "homeAbbr": "MIN",
+  "kickoff": "2026-12-06T21:25Z",
+  "generatedAt": "2026-12-05T13:29:57.900729+00:00",
+  "status": "PASS",
+  "footballLean": null,
+  "assessmentSide": null,
+  "structuralValueSide": null,
+  "alignment": "UNRESOLVED",
+  "thesis": "No clear separation in the current opponent-adjusted performance sample.",
+  "mechanisms": [],
+  "counterarguments": [
+    {
+      "name": "Passing efficiency",
+      "side": "CAR",
+      "gap": 0.006,
+      "unit": "EPA/play",
+      "awayOffense": 0.06736554808837325,
+      "homeDefenseAllowed": -0.09938531353195845,
+      "homeOffense": -0.06948339264291367,
+      "awayDefenseAllowed": 0.026249383214317246,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "CAR",
+      "gap": 0.056,
+      "unit": "EPA/play",
+      "awayOffense": 0.09197110354740047,
+      "homeDefenseAllowed": -0.037473280089948706,
+      "homeOffense": -0.06821152048429793,
+      "awayDefenseAllowed": 0.010143387184050178,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "CAR",
+      "gap": 0.03,
+      "unit": "EPA/play",
+      "awayOffense": 0.05932253803028863,
+      "homeDefenseAllowed": -0.03281609930990001,
+      "homeOffense": -0.05829498145519373,
+      "awayDefenseAllowed": 0.02535281759861996,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "CAR",
+      "gap": 1.063,
+      "unit": "percentage points",
+      "awayOffense": 0.10084033613445378,
+      "homeDefenseAllowed": 0.09273570324574962,
+      "homeOffense": 0.09062003179650238,
+      "awayDefenseAllowed": 0.08169014084507042,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "MIN",
+      "gap": 6.859,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.17040358744394618,
+      "homeDefenseAllowed": 0.24585635359116023,
+      "homeOffense": 0.1622340425531915,
+      "awayDefenseAllowed": 0.11685393258426967,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "CAR",
+      "gap": 0.006,
+      "unit": "EPA/play",
+      "awayOffense": 0.06736554808837325,
+      "homeDefenseAllowed": -0.09938531353195845,
+      "homeOffense": -0.06948339264291367,
+      "awayDefenseAllowed": 0.026249383214317246,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "CAR",
+      "gap": 0.056,
+      "unit": "EPA/play",
+      "awayOffense": 0.09197110354740047,
+      "homeDefenseAllowed": -0.037473280089948706,
+      "homeOffense": -0.06821152048429793,
+      "awayDefenseAllowed": 0.010143387184050178,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "CAR",
+      "gap": 0.03,
+      "unit": "EPA/play",
+      "awayOffense": 0.05932253803028863,
+      "homeDefenseAllowed": -0.03281609930990001,
+      "homeOffense": -0.05829498145519373,
+      "awayDefenseAllowed": 0.02535281759861996,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "CAR",
+      "gap": 1.063,
+      "unit": "percentage points",
+      "awayOffense": 0.10084033613445378,
+      "homeDefenseAllowed": 0.09273570324574962,
+      "homeOffense": 0.09062003179650238,
+      "awayDefenseAllowed": 0.08169014084507042,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "MIN",
+      "gap": 6.859,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.17040358744394618,
+      "homeDefenseAllowed": 0.24585635359116023,
+      "homeOffense": 0.1622340425531915,
+      "awayDefenseAllowed": 0.11685393258426967,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.0147,
+  "profiles": {
+    "CAR": {
+      "season": {
+        "games": 11,
+        "offPlays": 714,
+        "defPlays": 710,
+        "offEpa": 0.0545,
+        "defEpa": 0.0166,
+        "netEpa": 0.038,
+        "adjustedNetEpa": 0.018,
+        "earlyOffEpa": 0.096,
+        "earlyDefEpa": 0.0118,
+        "passOffEpa": 0.0674,
+        "passDefEpa": 0.0262
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 190,
+        "defPlays": 192,
+        "offEpa": 0.0911,
+        "defEpa": -0.0445,
+        "netEpa": 0.1356,
+        "adjustedNetEpa": 0.1081,
+        "earlyOffEpa": 0.168,
+        "earlyDefEpa": -0.0715,
+        "passOffEpa": 0.0574,
+        "passDefEpa": -0.0596
+      }
+    },
+    "MIN": {
+      "season": {
+        "games": 11,
+        "offPlays": 629,
+        "defPlays": 647,
+        "offEpa": -0.0815,
+        "defEpa": -0.0753,
+        "netEpa": -0.0062,
+        "adjustedNetEpa": 0.0033,
+        "earlyOffEpa": -0.0729,
+        "earlyDefEpa": -0.0356,
+        "passOffEpa": -0.0695,
+        "passDefEpa": -0.0994
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 182,
+        "defPlays": 166,
+        "offEpa": -0.0157,
+        "defEpa": -0.0017,
+        "netEpa": -0.014,
+        "adjustedNetEpa": 0.0232,
+        "earlyOffEpa": -0.0613,
+        "earlyDefEpa": -0.0024,
+        "passOffEpa": -0.0403,
+        "passDefEpa": 0.0122
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": false,
+    "reason": "Structural component arithmetic failed; disagreement withheld.",
+    "reconstructedHomeMargin": 0.466,
+    "structuralHomeMargin": null
+  },
+  "market": {
+    "spread_display": "Minnesota Vikings -7",
+    "spread": null,
+    "total": 44.5,
+    "home_margin": 7,
+    "home_team_sportsbook_spread": -7,
+    "moneyline": {
+      "away": 266,
+      "home": -329
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-05T13:29:42.325Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Minnesota Vikings -3.5",
+    "opening_reference": {
+      "spread": "Minnesota Vikings -3.5",
+      "homeBookSpread": -3.5,
+      "total": 42.5,
+      "moneyline": {
+        "away": "+164",
+        "home": "-198"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-05T13:29:42.325Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": 7.868,
+  "structuralFair": null,
+  "structuralDifference": null,
+  "price": {
+    "side": null,
+    "minimumSpreadAtSnapshot": null,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-05T13:29:42.654313+00:00",
+    "reviewComplete": false,
+    "flags": [
+      "CAR QUESTIONABLE: TE Feleipe Franks (Wrist).",
+      "CAR QUESTIONABLE: T Monroe Freeling (Knee).",
+      "CAR QUESTIONABLE: LB Bobby Okereke (Foot).",
+      "CAR QUESTIONABLE: T Rasheed Walker (Groin).",
+      "MIN QUESTIONABLE: WR Jordan Addison (Thumb).",
+      "MIN OUT: LB Blake Cashman (Back).",
+      "MIN QUESTIONABLE: T Christian Darrisaw (Shoulder).",
+      "MIN QUESTIONABLE: WR Myles Price (Groin).",
+      "MIN OUT: CB Isaiah Rodgers (Thigh)."
+    ],
+    "watch": [
+      {
+        "team": "CAR",
+        "player": "Feleipe Franks",
+        "position": "TE",
+        "status": "Questionable Full Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CAR",
+        "player": "Monroe Freeling",
+        "position": "T",
+        "status": "Questionable Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "CAR",
+        "player": "Bobby Okereke",
+        "position": "LB",
+        "status": "Questionable Full Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CAR",
+        "player": "Jaelan Phillips",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CAR",
+        "player": "Tommy Tremble",
+        "position": "TE",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "CAR",
+        "player": "Rasheed Walker",
+        "position": "T",
+        "status": "Questionable Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "CAR",
+        "player": "Darren Waller",
+        "position": "TE",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIN",
+        "player": "Jordan Addison",
+        "position": "WR",
+        "status": "Questionable Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIN",
+        "player": "Blake Cashman",
+        "position": "LB",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIN",
+        "player": "Christian Darrisaw",
+        "position": "T",
+        "status": "Questionable Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "MIN",
+        "player": "Justin Jefferson",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIN",
+        "player": "Brian O'Neill",
+        "position": "T",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "MIN",
+        "player": "Myles Price",
+        "position": "WR",
+        "status": "Questionable Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "MIN",
+        "player": "Isaiah Rodgers",
+        "position": "CB",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIN",
+        "player": "Harrison Smith",
+        "position": "S",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "MIN",
+        "player": "Kyle Van Noy",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "CAR",
+        "unit": "OL",
+        "count": 2,
+        "players": [
+          "Monroe Freeling",
+          "Rasheed Walker"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "MIN",
+        "unit": "OL",
+        "count": 2,
+        "players": [
+          "Christian Darrisaw",
+          "Brian O'Neill"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "MIN",
+        "unit": "Secondary",
+        "count": 2,
+        "players": [
+          "Isaiah Rodgers",
+          "Harrison Smith"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-CAR-MIN",
+    "canonical_game_id": "2026-W13-CAR-MIN",
+    "matchup": "Carolina Panthers at Minnesota Vikings",
+    "venue": "U.S. Bank Stadium",
+    "environment": "indoor",
+    "status": "Official indoor venue verified",
+    "summary": "U.S. Bank Stadium is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
+    "risk": "indoor / roof controlled",
+    "observed_at": "2026-12-05T13:29:43.824509+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+    "forecast_timestamp": null,
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-CAR-MIN",
+      "kickoff": "2026-12-06T21:25Z",
+      "temp_f": null,
+      "wind_mph": null,
+      "gust_mph": null,
+      "precip_chance_pct": null,
+      "forecast_timestamp": null,
+      "verification_status": "indoor venue; outdoor weather forecast not applicable",
+      "venue": "U.S. Bank Stadium",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
+      ],
+      "limitations": [
+        "Roof status is governed by venue/event information; outside air values are not on-field conditions."
+      ],
+      "retrieved_at": "2026-12-05T13:29:43.824509+00:00"
+    },
+    "sources": [
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
+    ]
+  },
+  "sustainability": {
+    "CAR": {
+      "turnoverRate": 0.015406162464985995,
+      "takeawayRate": 0.022535211267605635,
+      "thirdDownConversion": 0.36619718309859156,
+      "redZoneTdRate": 0.6590909090909091
+    },
+    "MIN": {
+      "turnoverRate": 0.019077901430842606,
+      "takeawayRate": 0.02936630602782071,
+      "thirdDownConversion": 0.3706293706293706,
+      "redZoneTdRate": 0.5
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Structural component arithmetic failed; disagreement withheld.",
+    "No clear opponent-adjusted football separation or current sample unavailable.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Minnesota Vikings -6.5",
+      "homeMargin": 6.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-05T12:32:40.335Z",
+      "capturedAt": "2026-12-05T12:32:57.086754+00:00",
+      "spread": "Minnesota Vikings -7",
+      "homeMargin": 7,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
