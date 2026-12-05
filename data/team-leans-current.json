@@ -2,8 +2,8 @@
   "schemaVersion": "1.0-team-leans-research",
   "season": 2026,
   "week": 13,
-  "generatedAt": "2026-12-05T00:45:35.130234+00:00",
-  "inputBoardAt": "2026-12-05T00:45:34.359Z",
+  "generatedAt": "2026-12-05T01:29:52.525591+00:00",
+  "inputBoardAt": "2026-12-05T01:29:51.774Z",
   "throughWeek": 12,
   "researchOnly": true,
   "productionPointImpact": 0,
@@ -26,7 +26,7 @@
       "awayAbbr": "KC",
       "homeAbbr": "LAR",
       "kickoff": "2026-12-04T01:15Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "STARTED \u2014 NOT ISSUED",
       "footballLean": null,
       "assessmentSide": null,
@@ -472,7 +472,7 @@
       "awayAbbr": "DET",
       "homeAbbr": "ATL",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "DET",
       "assessmentSide": "DET",
@@ -671,7 +671,7 @@
           "home": 254
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Detroit Lions -3.5",
         "opening_reference": {
@@ -683,7 +683,7 @@
             "home": "+154"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -700,15 +700,31 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "DET QUESTIONABLE: S Brian Branch (Shoulder).",
+          "DET QUESTIONABLE: DE Derrick Moore (Ankle).",
+          "DET QUESTIONABLE: RB Isiah Pacheco (Back).",
+          "DET OUT: CB Ennis Rakestraw Jr. (Shoulder).",
+          "DET QUESTIONABLE: G Tate Ratledge (Knee).",
+          "DET OUT: LB Malcolm Rodriguez (Ankle).",
+          "DET QUESTIONABLE: DE DJ Wonnum (Back).",
+          "ATL QUESTIONABLE: G Matthew Bergeron (Back).",
+          "ATL OUT: CB Billy Bowman Jr. (Hamstring).",
+          "ATL QUESTIONABLE: WR Zachariah Branch (Hamstring).",
+          "ATL DOUBTFUL: LB Divine Deablo (Hamstring).",
+          "ATL OUT: WR Jahan Dotson (Hamstring).",
+          "ATL QUESTIONABLE: S DeMarcco Hellams (Foot).",
+          "ATL QUESTIONABLE: QB Michael Penix Jr. (Back).",
+          "ATL QUESTIONABLE: DE Cameron Thomas (Groin, Shin)."
+        ],
         "watch": [
           {
             "team": "DET",
             "player": "Brian Branch",
             "position": "S",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -716,7 +732,15 @@
             "team": "DET",
             "player": "Derrick Moore",
             "position": "DE",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "DET",
+            "player": "Isiah Pacheco",
+            "position": "RB",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -724,7 +748,7 @@
             "team": "DET",
             "player": "Ennis Rakestraw Jr.",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -732,7 +756,7 @@
             "team": "DET",
             "player": "Tate Ratledge",
             "position": "G",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -740,7 +764,7 @@
             "team": "DET",
             "player": "Malcolm Rodriguez",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -748,7 +772,7 @@
             "team": "DET",
             "player": "DJ Wonnum",
             "position": "DE",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -756,7 +780,7 @@
             "team": "ATL",
             "player": "Matthew Bergeron",
             "position": "G",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -764,7 +788,7 @@
             "team": "ATL",
             "player": "Billy Bowman Jr.",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -772,15 +796,7 @@
             "team": "ATL",
             "player": "Zachariah Branch",
             "position": "WR",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "ATL",
-            "player": "Kendal Daniels",
-            "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -788,7 +804,7 @@
             "team": "ATL",
             "player": "Divine Deablo",
             "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Doubtful Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -796,7 +812,7 @@
             "team": "ATL",
             "player": "Jahan Dotson",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -804,31 +820,31 @@
             "team": "ATL",
             "player": "DeMarcco Hellams",
             "position": "S",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "ATL",
-            "player": "James Pearce Jr.",
-            "position": "DE",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "ATL",
-            "player": "Jawaan Taylor",
+            "player": "Jake Matthews",
             "position": "T",
-            "status": "Did Not Participate In Practice",
+            "status": "Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
           {
             "team": "ATL",
+            "player": "Michael Penix Jr.",
+            "position": "QB",
+            "status": "Questionable Did Not Participate In Practice",
+            "unit": "QB",
+            "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+          },
+          {
+            "team": "ATL",
             "player": "Cameron Thomas",
             "position": "DE",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           }
@@ -855,11 +871,20 @@
           },
           {
             "team": "ATL",
+            "unit": "QB",
+            "count": 1,
+            "players": [
+              "Michael Penix Jr."
+            ],
+            "note": "Practice/designation watch; starter status and replacement quality not certified."
+          },
+          {
+            "team": "ATL",
             "unit": "OL",
             "count": 2,
             "players": [
               "Matthew Bergeron",
-              "Jawaan Taylor"
+              "Jake Matthews"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           },
@@ -886,7 +911,7 @@
         "status": "Official indoor venue verified",
         "summary": "Mercedes-Benz Stadium is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
         "risk": "indoor / roof controlled",
-        "observed_at": "2026-12-05T00:45:17.856961+00:00",
+        "observed_at": "2026-12-05T01:29:35.275848+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
@@ -908,7 +933,7 @@
           "limitations": [
             "Roof status is governed by venue/event information; outside air values are not on-field conditions."
           ],
-          "retrieved_at": "2026-12-05T00:45:17.856961+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275848+00:00"
         },
         "sources": [
           "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
@@ -958,11 +983,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Detroit Lions -6.5",
           "homeMargin": -6.5,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -977,7 +1002,7 @@
       "awayAbbr": "JAX",
       "homeAbbr": "CHI",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "PRICE WATCH",
       "footballLean": "JAX",
       "assessmentSide": "JAX",
@@ -1176,7 +1201,7 @@
           "home": -169
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Chicago Bears -2.5",
         "opening_reference": {
@@ -1188,7 +1213,7 @@
             "home": "-142"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -1205,15 +1230,29 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "JAX OUT: CB Jarrian Jones (Knee).",
+          "JAX OUT: T Walker Little (Knee).",
+          "JAX QUESTIONABLE: G Patrick Mekari (Back).",
+          "JAX QUESTIONABLE: S Kaevon Merriweather (Foot).",
+          "JAX OUT: G Wyatt Milum (Concussion).",
+          "JAX QUESTIONABLE: S Caleb Ransaw (Hamstring).",
+          "JAX OUT: TE Brenton Strange (Concussion).",
+          "JAX OUT: RB Bhayshul Tuten (Ankle, Foot).",
+          "JAX OUT: WR Parker Washington (Shoulder).",
+          "CHI QUESTIONABLE: CB Kyler Gordon (Shoulder).",
+          "CHI QUESTIONABLE: TE Hayden Large (Abdomen).",
+          "CHI OUT: TE Colston Loveland (Knee).",
+          "CHI QUESTIONABLE: T Darnell Wright (Calf)."
+        ],
         "watch": [
           {
             "team": "JAX",
             "player": "Jarrian Jones",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -1221,7 +1260,15 @@
             "team": "JAX",
             "player": "Walker Little",
             "position": "T",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
+            "unit": "OL",
+            "scenario": "If unavailable, reassess protection and the passing matchup."
+          },
+          {
+            "team": "JAX",
+            "player": "Patrick Mekari",
+            "position": "G",
+            "status": "Questionable Full Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -1229,23 +1276,15 @@
             "team": "JAX",
             "player": "Kaevon Merriweather",
             "position": "S",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "JAX",
-            "player": "Jakobi Meyers",
-            "position": "WR",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "JAX",
             "player": "Wyatt Milum",
             "position": "G",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -1261,7 +1300,7 @@
             "team": "JAX",
             "player": "Caleb Ransaw",
             "position": "S",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -1269,7 +1308,7 @@
             "team": "JAX",
             "player": "Brenton Strange",
             "position": "TE",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1277,7 +1316,7 @@
             "team": "JAX",
             "player": "Bhayshul Tuten",
             "position": "RB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1285,7 +1324,7 @@
             "team": "JAX",
             "player": "Parker Washington",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1293,15 +1332,23 @@
             "team": "CHI",
             "player": "Kyler Gordon",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "CHI",
+            "player": "Hayden Large",
+            "position": "TE",
+            "status": "Questionable Full Participation in Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "CHI",
             "player": "Colston Loveland",
             "position": "TE",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1309,7 +1356,7 @@
             "team": "CHI",
             "player": "Darnell Wright",
             "position": "T",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           }
@@ -1318,9 +1365,10 @@
           {
             "team": "JAX",
             "unit": "OL",
-            "count": 2,
+            "count": 3,
             "players": [
               "Walker Little",
+              "Patrick Mekari",
               "Wyatt Milum"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
@@ -1367,7 +1415,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Rain at kickoff: 55\u00b0F; wind NE 15.0 mph, gust 16.1 mph; precipitation chance 99%.",
         "risk": "weather review required",
-        "observed_at": "2026-12-05T00:45:17.856979+00:00",
+        "observed_at": "2026-12-05T01:29:35.275864+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/41.8623,-87.6167",
@@ -1393,7 +1441,7 @@
           "conditions": "Rain",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.856979+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275864+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/41.8623,-87.6167",
@@ -1445,11 +1493,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Chicago Bears -3",
           "homeMargin": 3,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -1464,7 +1512,7 @@
       "awayAbbr": "CIN",
       "homeAbbr": "CLE",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "CIN",
       "assessmentSide": "CIN",
@@ -1663,7 +1711,7 @@
           "home": 274
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Cincinnati Bengals -4.5",
         "opening_reference": {
@@ -1675,7 +1723,7 @@
             "home": "+180"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -1692,23 +1740,39 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "CIN QUESTIONABLE: QB Joe Burrow (Ankle).",
+          "CIN QUESTIONABLE: WR Tee Higgins (Hamstring).",
+          "CIN QUESTIONABLE: LB Demetrius Knight Jr. (Knee).",
+          "CLE OUT: DE Derek Barnett (Hamstring).",
+          "CLE QUESTIONABLE: WR Denzel Boston (Quadricep).",
+          "CLE OUT: WR Malachi Corley (Quadricep).",
+          "CLE QUESTIONABLE: TE Harold Fannin Jr. (Concussion)."
+        ],
         "watch": [
           {
             "team": "CIN",
             "player": "Jonathan Allen",
             "position": "DT",
-            "status": "Did Not Participate In Practice",
+            "status": "Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
             "team": "CIN",
+            "player": "Joe Burrow",
+            "position": "QB",
+            "status": "Questionable Limited Participation in Practice",
+            "unit": "QB",
+            "scenario": "If unavailable, reassess starter/replacement performance and the game script."
+          },
+          {
+            "team": "CIN",
             "player": "Tee Higgins",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1716,23 +1780,31 @@
             "team": "CIN",
             "player": "B.J. Hill",
             "position": "DT",
-            "status": "Limited Participation in Practice",
+            "status": "Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "CIN",
+            "player": "Demetrius Knight Jr.",
+            "position": "LB",
+            "status": "Questionable Limited Participation in Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "CIN",
+            "player": "Dexter Lawrence",
+            "position": "DT",
+            "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
             "team": "CLE",
-            "player": "Austin Barber",
-            "position": "G",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "CLE",
             "player": "Derek Barnett",
             "position": "DE",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1740,7 +1812,7 @@
             "team": "CLE",
             "player": "Denzel Boston",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1756,7 +1828,7 @@
             "team": "CLE",
             "player": "Malachi Corley",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -1764,33 +1836,9 @@
             "team": "CLE",
             "player": "Harold Fannin Jr.",
             "position": "TE",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "CLE",
-            "player": "Mason Graham",
-            "position": "DT",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "CLE",
-            "player": "Tytus Howard",
-            "position": "T",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "CLE",
-            "player": "Elgton Jenkins",
-            "position": "C",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
           },
           {
             "team": "CLE",
@@ -1803,13 +1851,11 @@
         ],
         "clusters": [
           {
-            "team": "CLE",
-            "unit": "OL",
-            "count": 3,
+            "team": "CIN",
+            "unit": "QB",
+            "count": 1,
             "players": [
-              "Austin Barber",
-              "Tytus Howard",
-              "Elgton Jenkins"
+              "Joe Burrow"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           }
@@ -1826,7 +1872,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Light Rain at kickoff: 60\u00b0F; wind SE 14.0 mph, gust 24.2 mph; precipitation chance 97%.",
         "risk": "weather review required",
-        "observed_at": "2026-12-05T00:45:17.856984+00:00",
+        "observed_at": "2026-12-05T01:29:35.275869+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/41.5061,-81.6995",
@@ -1852,7 +1898,7 @@
           "conditions": "Light Rain",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.856984+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275869+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/41.5061,-81.6995",
@@ -1904,11 +1950,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Cincinnati Bengals -7",
           "homeMargin": -7,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -1923,7 +1969,7 @@
       "awayAbbr": "WSH",
       "homeAbbr": "TEN",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "PASS",
       "footballLean": null,
       "assessmentSide": null,
@@ -2094,7 +2140,7 @@
           "home": 169
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Washington Commanders -1.5",
         "opening_reference": {
@@ -2106,7 +2152,7 @@
             "home": "-102"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -2123,15 +2169,31 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "WAS QUESTIONABLE: WR Dyami Brown (Calf).",
+          "WAS OUT: LB Ale Kaho (Hamstring).",
+          "WAS OUT: WR Luke McCaffrey (Neck).",
+          "WAS QUESTIONABLE: C Lucas Patrick (Back).",
+          "WAS OUT: CB Amik Robertson (Ankle).",
+          "WAS OUT: WR Antonio Williams (Knee).",
+          "TEN QUESTIONABLE: S Terrell Burgess (Knee).",
+          "TEN QUESTIONABLE: G Fernando Carmona (Ankle).",
+          "TEN OUT: WR Chimere Dike (Shoulder).",
+          "TEN QUESTIONABLE: DE John Franklin-Myers (Back, Foot).",
+          "TEN OUT: T Dan Moore Jr. (Biceps).",
+          "TEN OUT: G Jackson Slater (Foot).",
+          "TEN QUESTIONABLE: WR Carnell Tate (Shoulder, Neck).",
+          "TEN QUESTIONABLE: CB Alontae Taylor (Neck).",
+          "TEN OUT: G Chandler Zavala (Hamstring)."
+        ],
         "watch": [
           {
             "team": "WAS",
-            "player": "Treylon Burks",
+            "player": "Dyami Brown",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2145,17 +2207,9 @@
           },
           {
             "team": "WAS",
-            "player": "Austin Ekeler",
-            "position": "RB",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "WAS",
             "player": "Ale Kaho",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2163,7 +2217,7 @@
             "team": "WAS",
             "player": "Luke McCaffrey",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2171,7 +2225,7 @@
             "team": "WAS",
             "player": "Lucas Patrick",
             "position": "C",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -2179,7 +2233,7 @@
             "team": "WAS",
             "player": "Amik Robertson",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -2187,29 +2241,13 @@
             "team": "WAS",
             "player": "Antonio Williams",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
-            "team": "TEN",
-            "player": "Terrell Burgess",
-            "position": "S",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
-          {
-            "team": "TEN",
-            "player": "Chimere Dike",
-            "position": "WR",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "TEN",
-            "player": "John Franklin-Myers",
+            "team": "WAS",
+            "player": "Deatrich Wise",
             "position": "DE",
             "status": "Limited Participation in Practice",
             "unit": "Other",
@@ -2217,25 +2255,49 @@
           },
           {
             "team": "TEN",
-            "player": "Dan Moore Jr.",
-            "position": "T",
-            "status": "Did Not Participate In Practice",
+            "player": "Terrell Burgess",
+            "position": "S",
+            "status": "Questionable Limited Participation in Practice",
+            "unit": "Secondary",
+            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+          },
+          {
+            "team": "TEN",
+            "player": "Fernando Carmona",
+            "position": "G",
+            "status": "Questionable Full Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
           {
             "team": "TEN",
-            "player": "Tony Pollard",
-            "position": "RB",
-            "status": "Did Not Participate In Practice",
+            "player": "Chimere Dike",
+            "position": "WR",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
             "team": "TEN",
+            "player": "John Franklin-Myers",
+            "position": "DE",
+            "status": "Questionable Limited Participation in Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "TEN",
+            "player": "Dan Moore Jr.",
+            "position": "T",
+            "status": "Out Did Not Participate In Practice",
+            "unit": "OL",
+            "scenario": "If unavailable, reassess protection and the passing matchup."
+          },
+          {
+            "team": "TEN",
             "player": "Jackson Slater",
             "position": "G",
-            "status": "Limited Participation in Practice",
+            "status": "Out Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -2243,15 +2305,23 @@
             "team": "TEN",
             "player": "Carnell Tate",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
             "team": "TEN",
+            "player": "Alontae Taylor",
+            "position": "CB",
+            "status": "Questionable Full Participation in Practice",
+            "unit": "Secondary",
+            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+          },
+          {
+            "team": "TEN",
             "player": "Chandler Zavala",
             "position": "G",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           }
@@ -2260,8 +2330,9 @@
           {
             "team": "TEN",
             "unit": "OL",
-            "count": 3,
+            "count": 4,
             "players": [
+              "Fernando Carmona",
               "Dan Moore Jr.",
               "Jackson Slater",
               "Chandler Zavala"
@@ -2271,9 +2342,10 @@
           {
             "team": "TEN",
             "unit": "Secondary",
-            "count": 1,
+            "count": 2,
             "players": [
-              "Terrell Burgess"
+              "Terrell Burgess",
+              "Alontae Taylor"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           }
@@ -2290,7 +2362,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Showers And Thunderstorms at kickoff: 71\u00b0F; wind SSW 20.0 mph, gust 32.2 mph; precipitation chance 99%.",
         "risk": "weather review required",
-        "observed_at": "2026-12-05T00:45:17.856988+00:00",
+        "observed_at": "2026-12-05T01:29:35.275873+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/36.1665,-86.7713",
@@ -2316,7 +2388,7 @@
           "conditions": "Showers And Thunderstorms",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.856988+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275873+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/36.1665,-86.7713",
@@ -2370,11 +2442,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Washington Commanders -3.5",
           "homeMargin": -3.5,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -2389,7 +2461,7 @@
       "awayAbbr": "GB",
       "homeAbbr": "NO",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "GB",
       "assessmentSide": "GB",
@@ -2584,11 +2656,11 @@
         "home_margin": -5.5,
         "home_team_sportsbook_spread": 5.5,
         "moneyline": {
-          "away": -276,
+          "away": -275,
           "home": 226
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Green Bay Packers -4.5",
         "opening_reference": {
@@ -2600,7 +2672,7 @@
             "home": "+190"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -2617,15 +2689,29 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "GB QUESTIONABLE: S Javon Bullard (Neck).",
+          "GB QUESTIONABLE: DT Jonathan Ford (Calf).",
+          "GB QUESTIONABLE: LB Zaire Franklin (Shin).",
+          "GB QUESTIONABLE: WR Matthew Golden (Ankle).",
+          "GB QUESTIONABLE: RB Josh Jacobs (Finger).",
+          "GB QUESTIONABLE: CB Keisean Nixon (Foot).",
+          "GB QUESTIONABLE: TE Jonnu Smith (Glute).",
+          "GB QUESTIONABLE: LB Lukas Van Ness (Toe).",
+          "GB QUESTIONABLE: WR Christian Watson (Concussion, Rib).",
+          "GB QUESTIONABLE: G Kevin Zeitler (Back, Ankle).",
+          "NO QUESTIONABLE: CB Martin Emerson (Shin).",
+          "NO QUESTIONABLE: CB Quincy Riley (Back).",
+          "NO OUT: QB Tyler Shough (Shoulder)."
+        ],
         "watch": [
           {
             "team": "GB",
             "player": "Javon Bullard",
             "position": "S",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -2633,7 +2719,7 @@
             "team": "GB",
             "player": "Jonathan Ford",
             "position": "DT",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2641,7 +2727,7 @@
             "team": "GB",
             "player": "Zaire Franklin",
             "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2649,7 +2735,7 @@
             "team": "GB",
             "player": "Matthew Golden",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2657,15 +2743,7 @@
             "team": "GB",
             "player": "Josh Jacobs",
             "position": "RB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "GB",
-            "player": "Chris McClellan",
-            "position": "DT",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2673,7 +2751,7 @@
             "team": "GB",
             "player": "Keisean Nixon",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -2689,7 +2767,7 @@
             "team": "GB",
             "player": "Jonnu Smith",
             "position": "TE",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2697,7 +2775,7 @@
             "team": "GB",
             "player": "Lukas Van Ness",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2705,7 +2783,7 @@
             "team": "GB",
             "player": "Christian Watson",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -2713,15 +2791,7 @@
             "team": "GB",
             "player": "Kevin Zeitler",
             "position": "G",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "NO",
-            "player": "David Edwards",
-            "position": "G",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -2729,55 +2799,15 @@
             "team": "NO",
             "player": "Martin Emerson",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "NO",
-            "player": "Travis Etienne",
-            "position": "RB",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "NO",
-            "player": "Noah Fant",
-            "position": "TE",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "NO",
-            "player": "Taliese Fuaga",
-            "position": "T",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "NO",
-            "player": "Juwan Johnson",
-            "position": "TE",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "NO",
-            "player": "Asim Richards",
-            "position": "T",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "NO",
             "player": "Quincy Riley",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -2785,7 +2815,7 @@
             "team": "NO",
             "player": "Tyler Shough",
             "position": "QB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "QB",
             "scenario": "If unavailable, reassess starter/replacement performance and the game script."
           }
@@ -2821,17 +2851,6 @@
           },
           {
             "team": "NO",
-            "unit": "OL",
-            "count": 3,
-            "players": [
-              "David Edwards",
-              "Taliese Fuaga",
-              "Asim Richards"
-            ],
-            "note": "Practice/designation watch; starter status and replacement quality not certified."
-          },
-          {
-            "team": "NO",
             "unit": "Secondary",
             "count": 2,
             "players": [
@@ -2853,7 +2872,7 @@
         "status": "Official indoor venue verified",
         "summary": "Caesars Superdome is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
         "risk": "indoor / roof controlled",
-        "observed_at": "2026-12-05T00:45:17.856993+00:00",
+        "observed_at": "2026-12-05T01:29:35.275878+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
@@ -2875,7 +2894,7 @@
           "limitations": [
             "Roof status is governed by venue/event information; outside air values are not on-field conditions."
           ],
-          "retrieved_at": "2026-12-05T00:45:17.856993+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275878+00:00"
         },
         "sources": [
           "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
@@ -2925,11 +2944,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Green Bay Packers -5.5",
           "homeMargin": -5.5,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -2944,7 +2963,7 @@
       "awayAbbr": "SF",
       "homeAbbr": "NYG",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "SF",
       "assessmentSide": "SF",
@@ -3138,11 +3157,11 @@
         "home_margin": -6.5,
         "home_team_sportsbook_spread": 6.5,
         "moneyline": {
-          "away": -290,
-          "home": 237
+          "away": -292,
+          "home": 239
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "San Francisco 49ers -3",
         "opening_reference": {
@@ -3154,7 +3173,7 @@
             "home": "+136"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -3171,23 +3190,29 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "SF QUESTIONABLE: DT DeForest Buckner (Stinger).",
+          "SF QUESTIONABLE: WR Mike Evans (Achilles).",
+          "SF QUESTIONABLE: QB Mac Jones (Ankle).",
+          "SF QUESTIONABLE: G Dominick Puni (Knee).",
+          "SF OUT: WR Deebo Samuel Sr. (Shoulder).",
+          "NYG QUESTIONABLE: CB Deonte Banks (Hamstring).",
+          "NYG QUESTIONABLE: CB Korie Black (Groin).",
+          "NYG QUESTIONABLE: LB Abdul Carter (Neck).",
+          "NYG QUESTIONABLE: T Francis Mauigoa (Neck).",
+          "NYG QUESTIONABLE: WR Malik Nabers (Heel).",
+          "NYG OUT: RB Cam Skattebo (Calf).",
+          "NYG OUT: S Tavierre Thomas (Hamstring).",
+          "NYG DOUBTFUL: RB Tyrone Tracy Jr. (Hamstring)."
+        ],
         "watch": [
-          {
-            "team": "SF",
-            "player": "Ji'Ayir Brown",
-            "position": "S",
-            "status": "Did Not Participate In Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
           {
             "team": "SF",
             "player": "DeForest Buckner",
             "position": "DT",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3195,23 +3220,7 @@
             "team": "SF",
             "player": "Mike Evans",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "SF",
-            "player": "Renardo Green",
-            "position": "CB",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
-          {
-            "team": "SF",
-            "player": "Dre Greenlaw",
-            "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3219,7 +3228,7 @@
             "team": "SF",
             "player": "Mac Jones",
             "position": "QB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "QB",
             "scenario": "If unavailable, reassess starter/replacement performance and the game script."
           },
@@ -3235,23 +3244,15 @@
             "team": "SF",
             "player": "Dominick Puni",
             "position": "G",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
           {
             "team": "SF",
-            "player": "Brock Purdy",
-            "position": "QB",
-            "status": "Limited Participation in Practice",
-            "unit": "QB",
-            "scenario": "If unavailable, reassess starter/replacement performance and the game script."
-          },
-          {
-            "team": "SF",
             "player": "Deebo Samuel Sr.",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3264,34 +3265,18 @@
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
-            "team": "SF",
-            "player": "Jordan Watkins",
-            "position": "WR",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "SF",
-            "player": "C.J. West",
-            "position": "DT",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
             "team": "NYG",
             "player": "Deonte Banks",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "NYG",
-            "player": "Elijah Campbell",
-            "position": "S",
-            "status": "Limited Participation in Practice",
+            "player": "Korie Black",
+            "position": "CB",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -3299,7 +3284,7 @@
             "team": "NYG",
             "player": "Abdul Carter",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3307,7 +3292,7 @@
             "team": "NYG",
             "player": "Francis Mauigoa",
             "position": "T",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -3315,7 +3300,7 @@
             "team": "NYG",
             "player": "Malik Nabers",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3323,7 +3308,7 @@
             "team": "NYG",
             "player": "Cam Skattebo",
             "position": "RB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3331,7 +3316,7 @@
             "team": "NYG",
             "player": "Jordan Stout",
             "position": "P",
-            "status": "Did Not Participate In Practice",
+            "status": "Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3339,7 +3324,7 @@
             "team": "NYG",
             "player": "Tavierre Thomas",
             "position": "S",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -3347,27 +3332,18 @@
             "team": "NYG",
             "player": "Tyrone Tracy Jr.",
             "position": "RB",
-            "status": "Limited Participation in Practice",
+            "status": "Doubtful Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "NYG",
-            "player": "Jameis Winston",
-            "position": "QB",
-            "status": "Limited Participation in Practice",
-            "unit": "QB",
-            "scenario": "If unavailable, reassess starter/replacement performance and the game script."
           }
         ],
         "clusters": [
           {
             "team": "SF",
             "unit": "QB",
-            "count": 2,
+            "count": 1,
             "players": [
-              "Mac Jones",
-              "Brock Purdy"
+              "Mac Jones"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           },
@@ -3383,21 +3359,10 @@
           {
             "team": "SF",
             "unit": "Secondary",
-            "count": 4,
+            "count": 2,
             "players": [
-              "Ji'Ayir Brown",
-              "Renardo Green",
               "Siran Neal",
               "Upton Stout"
-            ],
-            "note": "Practice/designation watch; starter status and replacement quality not certified."
-          },
-          {
-            "team": "NYG",
-            "unit": "QB",
-            "count": 1,
-            "players": [
-              "Jameis Winston"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           },
@@ -3416,7 +3381,7 @@
             "count": 3,
             "players": [
               "Deonte Banks",
-              "Elijah Campbell",
+              "Korie Black",
               "Tavierre Thomas"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
@@ -3434,7 +3399,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Slight Chance Light Rain at kickoff: 48\u00b0F; wind E 9.0 mph, gust 16.1 mph; precipitation chance 15%.",
         "risk": "no major hourly weather flag",
-        "observed_at": "2026-12-05T00:45:17.856996+00:00",
+        "observed_at": "2026-12-05T01:29:35.275882+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/40.8135,-74.0745",
@@ -3460,7 +3425,7 @@
           "conditions": "Slight Chance Light Rain",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.856996+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275882+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/40.8135,-74.0745",
@@ -3512,11 +3477,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
-          "spread": "San Francisco 49ers -7",
-          "homeMargin": -7,
-          "source": "ESPN Draft Kings"
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
+          "spread": "San Francisco 49ers -6.5",
+          "homeMargin": -6.5,
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -3531,7 +3496,7 @@
       "awayAbbr": "LAC",
       "homeAbbr": "TB",
       "kickoff": "2026-12-06T18:00Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "TB",
       "assessmentSide": "TB",
@@ -3729,7 +3694,7 @@
           "home": -298
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Los Angeles Chargers -1.5",
         "opening_reference": {
@@ -3741,7 +3706,7 @@
             "home": "+105"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -3758,15 +3723,30 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "LAC QUESTIONABLE: T Travis Burke (Shoulder).",
+          "LAC OUT: WR Derius Davis (Concussion).",
+          "LAC QUESTIONABLE: DE Bud Dupree (Illness).",
+          "LAC QUESTIONABLE: WR Tre Harris (Back).",
+          "LAC OUT: LB Daiyan Henley (Knee).",
+          "LAC QUESTIONABLE: QB Justin Herbert (Concussion).",
+          "LAC QUESTIONABLE: TE David Njoku (Shoulder).",
+          "LAC QUESTIONABLE: CB Tarheeb Still (Ankle).",
+          "LAC OUT: G Logan Taylor (Concussion).",
+          "LAC OUT: WR Brenen Thompson (Hamstring).",
+          "LAC OUT: RB Kimani Vidal (Knee).",
+          "TB OUT: CB Josh Hayes (Knee).",
+          "TB QUESTIONABLE: WR Jalen McMillan (Knee, Calf).",
+          "TB OUT: S Antoine Winfield Jr. (Ankle)."
+        ],
         "watch": [
           {
             "team": "LAC",
             "player": "Travis Burke",
             "position": "T",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -3774,7 +3754,7 @@
             "team": "LAC",
             "player": "Derius Davis",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3782,7 +3762,7 @@
             "team": "LAC",
             "player": "Bud Dupree",
             "position": "DE",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3790,7 +3770,7 @@
             "team": "LAC",
             "player": "Tre Harris",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3798,31 +3778,23 @@
             "team": "LAC",
             "player": "Daiyan Henley",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
             "team": "LAC",
-            "player": "Akheem Mesidor",
-            "position": "DE",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "LAC",
-            "player": "Keaton Mitchell",
-            "position": "RB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
+            "player": "Justin Herbert",
+            "position": "QB",
+            "status": "Questionable Full Participation in Practice",
+            "unit": "QB",
+            "scenario": "If unavailable, reassess starter/replacement performance and the game script."
           },
           {
             "team": "LAC",
             "player": "David Njoku",
             "position": "TE",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3830,7 +3802,7 @@
             "team": "LAC",
             "player": "Tarheeb Still",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -3838,7 +3810,7 @@
             "team": "LAC",
             "player": "Logan Taylor",
             "position": "G",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -3846,15 +3818,7 @@
             "team": "LAC",
             "player": "Brenen Thompson",
             "position": "WR",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "LAC",
-            "player": "Dalvin Tomlinson",
-            "position": "DT",
-            "status": "Limited Participation in Practice",
+            "status": "Out Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3862,7 +3826,23 @@
             "team": "LAC",
             "player": "Kimani Vidal",
             "position": "RB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "TB",
+            "player": "Josh Hayes",
+            "position": "CB",
+            "status": "Out Full Participation in Practice",
+            "unit": "Secondary",
+            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+          },
+          {
+            "team": "TB",
+            "player": "Jalen McMillan",
+            "position": "WR",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -3870,12 +3850,21 @@
             "team": "TB",
             "player": "Antoine Winfield Jr.",
             "position": "S",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           }
         ],
         "clusters": [
+          {
+            "team": "LAC",
+            "unit": "QB",
+            "count": 1,
+            "players": [
+              "Justin Herbert"
+            ],
+            "note": "Practice/designation watch; starter status and replacement quality not certified."
+          },
           {
             "team": "LAC",
             "unit": "OL",
@@ -3898,8 +3887,9 @@
           {
             "team": "TB",
             "unit": "Secondary",
-            "count": 1,
+            "count": 2,
             "players": [
+              "Josh Hayes",
               "Antoine Winfield Jr."
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
@@ -3917,11 +3907,11 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Sunny at kickoff: 82\u00b0F; wind SSE 8.0 mph, gust 13.8 mph; precipitation chance 2%.",
         "risk": "no major hourly weather flag",
-        "observed_at": "2026-12-05T00:45:17.857000+00:00",
+        "observed_at": "2026-12-05T01:29:35.275885+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/27.9759,-82.5033",
-        "forecast_timestamp": "2026-12-04T18:56:54+00:00",
+        "forecast_timestamp": "2026-12-05T00:02:30+00:00",
         "forecast_verified": true,
         "forecast": {
           "game_id": "2026-W13-LAC-TB",
@@ -3930,7 +3920,7 @@
           "wind_mph": 8.0,
           "gust_mph": 13.8,
           "precip_chance_pct": 2,
-          "forecast_timestamp": "2026-12-04T18:56:54+00:00",
+          "forecast_timestamp": "2026-12-05T00:02:30+00:00",
           "sources": [
             "https://api.weather.gov/points/27.9759,-82.5033",
             "https://api.weather.gov/gridpoints/TBW/69,99/forecast/hourly",
@@ -3943,7 +3933,7 @@
           "conditions": "Sunny",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.857000+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275885+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/27.9759,-82.5033",
@@ -3996,11 +3986,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Tampa Bay Buccaneers -6",
           "homeMargin": 6,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -4015,7 +4005,7 @@
       "awayAbbr": "MIA",
       "homeAbbr": "DEN",
       "kickoff": "2026-12-06T21:05Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "DEN",
       "assessmentSide": "DEN",
@@ -4214,7 +4204,7 @@
           "home": -1540
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Denver Broncos -9.5",
         "opening_reference": {
@@ -4226,7 +4216,7 @@
             "home": "-500"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -4243,15 +4233,25 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "MIA QUESTIONABLE: S Zayne Anderson (Neck).",
+          "MIA QUESTIONABLE: CB Julius Brents (Neck, Shoulder).",
+          "MIA QUESTIONABLE: C Aaron Brewer (Shoulder).",
+          "MIA QUESTIONABLE: LB Willie Gay Jr. (Neck).",
+          "MIA OUT: T Austin Jackson (Elbow, Knee).",
+          "MIA OUT: P Bradley Pinion (Groin).",
+          "MIA OUT: WR Jared Wayne (Quadricep).",
+          "DEN QUESTIONABLE: RB RJ Harvey (Knee).",
+          "DEN OUT: TE Caleb Lohner (Foot)."
+        ],
         "watch": [
           {
             "team": "MIA",
             "player": "Zayne Anderson",
             "position": "S",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -4259,7 +4259,7 @@
             "team": "MIA",
             "player": "Julius Brents",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -4267,23 +4267,15 @@
             "team": "MIA",
             "player": "Aaron Brewer",
             "position": "C",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
           {
             "team": "MIA",
-            "player": "Greg Dulcich",
-            "position": "TE",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "MIA",
             "player": "Willie Gay Jr.",
             "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4291,63 +4283,39 @@
             "team": "MIA",
             "player": "Austin Jackson",
             "position": "T",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
           {
             "team": "MIA",
-            "player": "Chris Johnson",
-            "position": "CB",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
-          {
-            "team": "MIA",
-            "player": "Jason Marshall Jr.",
-            "position": "CB",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
-          {
-            "team": "MIA",
             "player": "Bradley Pinion",
             "position": "P",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "MIA",
-            "player": "Jacob Rodriguez",
-            "position": "LB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "MIA",
-            "player": "Jaylin Simpson",
-            "position": "CB",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
-          {
-            "team": "MIA",
-            "player": "Dante Trader Jr.",
-            "position": "S",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "MIA",
             "player": "Jared Wayne",
             "position": "WR",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "DEN",
+            "player": "RJ Harvey",
+            "position": "RB",
+            "status": "Questionable Full Participation in Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "DEN",
+            "player": "Caleb Lohner",
+            "position": "TE",
+            "status": "Out Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           }
@@ -4366,14 +4334,10 @@
           {
             "team": "MIA",
             "unit": "Secondary",
-            "count": 6,
+            "count": 2,
             "players": [
               "Zayne Anderson",
-              "Julius Brents",
-              "Chris Johnson",
-              "Jason Marshall Jr.",
-              "Jaylin Simpson",
-              "Dante Trader Jr."
+              "Julius Brents"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           }
@@ -4390,7 +4354,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Chance Light Snow at kickoff: 35\u00b0F; wind NNE 5.0 mph, gust 8.1 mph; precipitation chance 31%.",
         "risk": "no major hourly weather flag",
-        "observed_at": "2026-12-05T00:45:17.857003+00:00",
+        "observed_at": "2026-12-05T01:29:35.275889+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/39.7439,-105.0201",
@@ -4416,7 +4380,7 @@
           "conditions": "Chance Light Snow",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.857003+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275889+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/39.7439,-105.0201",
@@ -4468,11 +4432,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Denver Broncos -16.5",
           "homeMargin": 16.5,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -4487,7 +4451,7 @@
       "awayAbbr": "PHI",
       "homeAbbr": "ARI",
       "kickoff": "2026-12-06T21:05Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "PASS",
       "footballLean": null,
       "assessmentSide": null,
@@ -4685,7 +4649,7 @@
           "home": 156
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Philadelphia Eagles -8.5",
         "opening_reference": {
@@ -4697,7 +4661,7 @@
             "home": "+330"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -4714,47 +4678,29 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "PHI DOUBTFUL: RB Tank Bigsby (Abdomen).",
+          "PHI OUT: S Marcus Epps (Foot).",
+          "PHI OUT: TE Dallas Goedert (Shoulder).",
+          "PHI OUT: CB Jonathan Jones (Ankle).",
+          "PHI QUESTIONABLE: WR DeVonta Smith (Glute, Elbow).",
+          "ARI OUT: QB Carson Beck (Back).",
+          "ARI QUESTIONABLE: LB Zaven Collins (Hip).",
+          "ARI QUESTIONABLE: G Jon Gaines II (Ankle).",
+          "ARI OUT: RB Bam Knight (Back).",
+          "ARI QUESTIONABLE: LB Eku Leota (Ribs).",
+          "ARI OUT: RB Jeremiyah Love (Ankle).",
+          "ARI QUESTIONABLE: CB Max Melton (Foot).",
+          "ARI OUT: LB Cody Simon (Shoulder)."
+        ],
         "watch": [
-          {
-            "team": "PHI",
-            "player": "Saquon Barkley",
-            "position": "RB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PHI",
-            "player": "Markel Bell",
-            "position": "T",
-            "status": "Did Not Participate In Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
           {
             "team": "PHI",
             "player": "Tank Bigsby",
             "position": "RB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PHI",
-            "player": "Cooper DeJean",
-            "position": "CB",
-            "status": "Limited Participation in Practice",
-            "unit": "Secondary",
-            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
-          },
-          {
-            "team": "PHI",
-            "player": "Arnold Ebiketie",
-            "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Doubtful Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4762,7 +4708,7 @@
             "team": "PHI",
             "player": "Marcus Epps",
             "position": "S",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -4770,6 +4716,14 @@
             "team": "PHI",
             "player": "Dallas Goedert",
             "position": "TE",
+            "status": "Out Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "PHI",
+            "player": "Jonathan Greenard",
+            "position": "LB",
             "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
@@ -4778,39 +4732,15 @@
             "team": "PHI",
             "player": "Jonathan Jones",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "PHI",
-            "player": "Drew Kendall",
-            "position": "C",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "PHI",
-            "player": "Smael Mondon Jr.",
-            "position": "LB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PHI",
-            "player": "Will Shipley",
-            "position": "RB",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PHI",
             "player": "DeVonta Smith",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4818,7 +4748,7 @@
             "team": "ARI",
             "player": "Carson Beck",
             "position": "QB",
-            "status": "Limited Participation in Practice",
+            "status": "Out Limited Participation in Practice",
             "unit": "QB",
             "scenario": "If unavailable, reassess starter/replacement performance and the game script."
           },
@@ -4826,7 +4756,7 @@
             "team": "ARI",
             "player": "Zaven Collins",
             "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4834,7 +4764,7 @@
             "team": "ARI",
             "player": "Jon Gaines II",
             "position": "G",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -4842,7 +4772,7 @@
             "team": "ARI",
             "player": "Bam Knight",
             "position": "RB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4850,7 +4780,7 @@
             "team": "ARI",
             "player": "Eku Leota",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4858,7 +4788,7 @@
             "team": "ARI",
             "player": "Jeremiyah Love",
             "position": "RB",
-            "status": "Limited Participation in Practice",
+            "status": "Out Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -4866,7 +4796,7 @@
             "team": "ARI",
             "player": "Max Melton",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -4874,7 +4804,7 @@
             "team": "ARI",
             "player": "Cody Simon",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           }
@@ -4882,20 +4812,9 @@
         "clusters": [
           {
             "team": "PHI",
-            "unit": "OL",
+            "unit": "Secondary",
             "count": 2,
             "players": [
-              "Markel Bell",
-              "Drew Kendall"
-            ],
-            "note": "Practice/designation watch; starter status and replacement quality not certified."
-          },
-          {
-            "team": "PHI",
-            "unit": "Secondary",
-            "count": 3,
-            "players": [
-              "Cooper DeJean",
               "Marcus Epps",
               "Jonathan Jones"
             ],
@@ -4941,7 +4860,7 @@
         "status": "Official indoor venue verified",
         "summary": "State Farm Stadium is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
         "risk": "indoor / roof controlled",
-        "observed_at": "2026-12-05T00:45:17.857008+00:00",
+        "observed_at": "2026-12-05T01:29:35.275894+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
@@ -4963,7 +4882,7 @@
           "limitations": [
             "Roof status is governed by venue/event information; outside air values are not on-field conditions."
           ],
-          "retrieved_at": "2026-12-05T00:45:17.857008+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275894+00:00"
         },
         "sources": [
           "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
@@ -5014,11 +4933,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
-          "spread": "Philadelphia Eagles -4.5",
-          "homeMargin": -4.5,
-          "source": "ESPN Draft Kings"
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
+          "spread": "Philadelphia Eagles -3.5",
+          "homeMargin": -3.5,
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -5033,7 +4952,7 @@
       "awayAbbr": "CAR",
       "homeAbbr": "MIN",
       "kickoff": "2026-12-06T21:25Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "PASS",
       "footballLean": null,
       "assessmentSide": null,
@@ -5227,11 +5146,11 @@
         "home_margin": 7,
         "home_team_sportsbook_spread": -7,
         "moneyline": {
-          "away": 266,
+          "away": 265,
           "home": -329
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Minnesota Vikings -3.5",
         "opening_reference": {
@@ -5243,7 +5162,7 @@
             "home": "-198"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -5260,9 +5179,13 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
         "flags": [
+          "CAR QUESTIONABLE: TE Feleipe Franks (Wrist).",
+          "CAR QUESTIONABLE: T Monroe Freeling (Knee).",
+          "CAR QUESTIONABLE: LB Bobby Okereke (Foot).",
+          "CAR QUESTIONABLE: T Rasheed Walker (Groin).",
           "MIN QUESTIONABLE: WR Jordan Addison (Thumb).",
           "MIN OUT: LB Blake Cashman (Back).",
           "MIN QUESTIONABLE: T Christian Darrisaw (Shoulder).",
@@ -5272,9 +5195,17 @@
         "watch": [
           {
             "team": "CAR",
+            "player": "Feleipe Franks",
+            "position": "TE",
+            "status": "Questionable Full Participation in Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "CAR",
             "player": "Monroe Freeling",
             "position": "T",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -5282,7 +5213,7 @@
             "team": "CAR",
             "player": "Bobby Okereke",
             "position": "LB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -5306,7 +5237,7 @@
             "team": "CAR",
             "player": "Rasheed Walker",
             "position": "T",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -5435,7 +5366,7 @@
         "status": "Official indoor venue verified",
         "summary": "U.S. Bank Stadium is listed as indoor/roof-controlled in the current ESPN event feed; no wind or precipitation adjustment applies.",
         "risk": "indoor / roof controlled",
-        "observed_at": "2026-12-05T00:45:17.857013+00:00",
+        "observed_at": "2026-12-05T01:29:35.275898+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
@@ -5457,7 +5388,7 @@
           "limitations": [
             "Roof status is governed by venue/event information; outside air values are not on-field conditions."
           ],
-          "retrieved_at": "2026-12-05T00:45:17.857013+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275898+00:00"
         },
         "sources": [
           "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100"
@@ -5509,11 +5440,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Minnesota Vikings -7",
           "homeMargin": 7,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -5528,7 +5459,7 @@
       "awayAbbr": "BUF",
       "homeAbbr": "NE",
       "kickoff": "2026-12-06T21:25Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "BUF",
       "assessmentSide": "BUF",
@@ -5726,7 +5657,7 @@
           "home": 406
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "New England Patriots -1.5",
         "opening_reference": {
@@ -5738,7 +5669,7 @@
             "home": "-115"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -5755,23 +5686,59 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "BUF QUESTIONABLE: CB Christian Benford (Groin).",
+          "BUF QUESTIONABLE: DE T.J. Sanders (Shoulder).",
+          "NE OUT: DT Christian Barmore (Knee).",
+          "NE QUESTIONABLE: T Will Campbell (Ankle).",
+          "NE OUT: CB Carlton Davis III (Knee).",
+          "NE QUESTIONABLE: WR Romeo Doubs (Shoulder).",
+          "NE QUESTIONABLE: LB Christian Elliss (Foot).",
+          "NE OUT: QB Drake Maye (Fibula).",
+          "NE QUESTIONABLE: G Alijah Vera-Tucker (Hamstring).",
+          "NE QUESTIONABLE: C Jared Wilson (Elbow).",
+          "NE QUESTIONABLE: CB Charles Woods (Ankle)."
+        ],
         "watch": [
           {
             "team": "BUF",
             "player": "Christian Benford",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
           {
             "team": "BUF",
-            "player": "James Cook",
-            "position": "RB",
+            "player": "Terrel Bernard",
+            "position": "LB",
             "status": "Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "BUF",
+            "player": "Bradley Chubb",
+            "position": "LB",
+            "status": "Limited Participation in Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "BUF",
+            "player": "Ed Oliver",
+            "position": "DE",
+            "status": "Did Not Participate In Practice",
+            "unit": "Other",
+            "scenario": "Verify role and replacement before execution."
+          },
+          {
+            "team": "BUF",
+            "player": "Greg Rousseau",
+            "position": "LB",
+            "status": "Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -5779,7 +5746,7 @@
             "team": "BUF",
             "player": "T.J. Sanders",
             "position": "DE",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -5787,7 +5754,7 @@
             "team": "NE",
             "player": "Christian Barmore",
             "position": "DT",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -5795,7 +5762,7 @@
             "team": "NE",
             "player": "Will Campbell",
             "position": "T",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -5803,7 +5770,7 @@
             "team": "NE",
             "player": "Carlton Davis III",
             "position": "CB",
-            "status": "Limited Participation in Practice",
+            "status": "Out Limited Participation in Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -5811,7 +5778,7 @@
             "team": "NE",
             "player": "Romeo Doubs",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -5819,7 +5786,7 @@
             "team": "NE",
             "player": "Christian Elliss",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -5833,33 +5800,17 @@
           },
           {
             "team": "NE",
-            "player": "Mack Hollins",
-            "position": "WR",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "NE",
             "player": "Drake Maye",
             "position": "QB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "QB",
             "scenario": "If unavailable, reassess starter/replacement performance and the game script."
           },
           {
             "team": "NE",
-            "player": "Morgan Moses",
-            "position": "T",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "NE",
             "player": "Alijah Vera-Tucker",
             "position": "G",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
           },
@@ -5867,9 +5818,17 @@
             "team": "NE",
             "player": "Jared Wilson",
             "position": "C",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Limited Participation in Practice",
             "unit": "OL",
             "scenario": "If unavailable, reassess protection and the passing matchup."
+          },
+          {
+            "team": "NE",
+            "player": "Charles Woods",
+            "position": "CB",
+            "status": "Questionable Limited Participation in Practice",
+            "unit": "Secondary",
+            "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           }
         ],
         "clusters": [
@@ -5894,10 +5853,9 @@
           {
             "team": "NE",
             "unit": "OL",
-            "count": 4,
+            "count": 3,
             "players": [
               "Will Campbell",
-              "Morgan Moses",
               "Alijah Vera-Tucker",
               "Jared Wilson"
             ],
@@ -5906,9 +5864,10 @@
           {
             "team": "NE",
             "unit": "Secondary",
-            "count": 1,
+            "count": 2,
             "players": [
-              "Carlton Davis III"
+              "Carlton Davis III",
+              "Charles Woods"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           }
@@ -5925,7 +5884,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Mostly Cloudy at kickoff: 43\u00b0F; wind E 5.0 mph, gust 9.2 mph; precipitation chance 1%.",
         "risk": "no major hourly weather flag",
-        "observed_at": "2026-12-05T00:45:17.857016+00:00",
+        "observed_at": "2026-12-05T01:29:35.275902+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/42.0909,-71.2643",
@@ -5951,7 +5910,7 @@
           "conditions": "Mostly Cloudy",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.857016+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275902+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/42.0909,-71.2643",
@@ -6003,11 +5962,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Buffalo Bills -8.5",
           "homeMargin": -8.5,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -6022,7 +5981,7 @@
       "awayAbbr": "HOU",
       "homeAbbr": "PIT",
       "kickoff": "2026-12-07T01:20Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "HOU",
       "assessmentSide": "HOU",
@@ -6221,7 +6180,7 @@
           "home": 112
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Houston Texans -1.5",
         "opening_reference": {
@@ -6233,7 +6192,7 @@
             "home": "-102"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -6250,9 +6209,15 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
-        "flags": [],
+        "flags": [
+          "PIT QUESTIONABLE: G Gennings Dunker (Knee).",
+          "PIT OUT: CB Brandin Echols (Quadricep).",
+          "PIT QUESTIONABLE: TE Pat Freiermuth (Illness).",
+          "PIT QUESTIONABLE: WR Michael Pittman (Foot).",
+          "PIT OUT: LB Jack Sawyer (Knee)."
+        ],
         "watch": [
           {
             "team": "HOU",
@@ -6328,9 +6293,17 @@
           },
           {
             "team": "PIT",
+            "player": "Gennings Dunker",
+            "position": "G",
+            "status": "Questionable Full Participation in Practice",
+            "unit": "OL",
+            "scenario": "If unavailable, reassess protection and the passing matchup."
+          },
+          {
+            "team": "PIT",
             "player": "Brandin Echols",
             "position": "CB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Secondary",
             "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
           },
@@ -6346,15 +6319,7 @@
             "team": "PIT",
             "player": "Pat Freiermuth",
             "position": "TE",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PIT",
-            "player": "DK Metcalf",
-            "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -6362,7 +6327,7 @@
             "team": "PIT",
             "player": "Michael Pittman",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Questionable Full Participation in Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -6370,28 +6335,21 @@
             "team": "PIT",
             "player": "Jack Sawyer",
             "position": "LB",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PIT",
-            "player": "Jaylen Warren",
-            "position": "RB",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "PIT",
-            "player": "T.J. Watt",
-            "position": "LB",
-            "status": "Did Not Participate In Practice",
+            "status": "Out Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           }
         ],
         "clusters": [
+          {
+            "team": "PIT",
+            "unit": "OL",
+            "count": 1,
+            "players": [
+              "Gennings Dunker"
+            ],
+            "note": "Practice/designation watch; starter status and replacement quality not certified."
+          },
           {
             "team": "PIT",
             "unit": "Secondary",
@@ -6415,7 +6373,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Light Rain at kickoff: 59\u00b0F; wind S 16.0 mph, gust 31.1 mph; precipitation chance 100%.",
         "risk": "weather review required",
-        "observed_at": "2026-12-05T00:45:17.857020+00:00",
+        "observed_at": "2026-12-05T01:29:35.275906+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/40.4468,-80.0158",
@@ -6441,7 +6399,7 @@
           "conditions": "Light Rain",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.857020+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275906+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/40.4468,-80.0158",
@@ -6493,11 +6451,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
-          "spread": "Houston Texans -2.5",
-          "homeMargin": -2.5,
-          "source": "ESPN Draft Kings"
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
+          "spread": "Houston Texans -1.5",
+          "homeMargin": -1.5,
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
@@ -6512,7 +6470,7 @@
       "awayAbbr": "DAL",
       "homeAbbr": "SEA",
       "kickoff": "2026-12-08T01:15Z",
-      "generatedAt": "2026-12-05T00:45:35.130234+00:00",
+      "generatedAt": "2026-12-05T01:29:52.525591+00:00",
       "status": "FOOTBALL LEAN",
       "footballLean": "SEA",
       "assessmentSide": "SEA",
@@ -6711,7 +6669,7 @@
           "home": -294
         },
         "source": "ESPN DraftKings",
-        "timestamp": "2026-12-05T00:45:16.275Z",
+        "timestamp": "2026-12-05T01:29:33.476Z",
         "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
         "opener_display": "Seattle Seahawks -4.5",
         "opening_reference": {
@@ -6723,7 +6681,7 @@
             "home": "-225"
           },
           "source": "ESPN DraftKings",
-          "observedAt": "2026-12-05T00:45:16.275Z",
+          "observedAt": "2026-12-05T01:29:33.476Z",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
           "note": "Provider opening reference; source does not publish the original quote timestamp."
         }
@@ -6740,7 +6698,7 @@
         "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
       },
       "availability": {
-        "observedAt": "2026-12-05T00:45:16.671383+00:00",
+        "observedAt": "2026-12-05T01:29:33.908075+00:00",
         "reviewComplete": false,
         "flags": [],
         "watch": [
@@ -6762,17 +6720,17 @@
           },
           {
             "team": "DAL",
-            "player": "Jake Ferguson",
-            "position": "TE",
+            "player": "Camden Brown",
+            "position": "WR",
             "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
           {
             "team": "DAL",
-            "player": "Malachi Lawrence",
-            "position": "LB",
-            "status": "Limited Participation in Practice",
+            "player": "Jake Ferguson",
+            "position": "TE",
+            "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -6788,7 +6746,7 @@
             "team": "DAL",
             "player": "LT Overton",
             "position": "DT",
-            "status": "Limited Participation in Practice",
+            "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -6828,7 +6786,7 @@
             "team": "SEA",
             "player": "Cooper Kupp",
             "position": "WR",
-            "status": "Limited Participation in Practice",
+            "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -6850,22 +6808,6 @@
           },
           {
             "team": "SEA",
-            "player": "Rylie Mills",
-            "position": "DT",
-            "status": "Limited Participation in Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "SEA",
-            "player": "Quenton Nelson",
-            "position": "G",
-            "status": "Limited Participation in Practice",
-            "unit": "OL",
-            "scenario": "If unavailable, reassess protection and the passing matchup."
-          },
-          {
-            "team": "SEA",
             "player": "Uchenna Nwosu",
             "position": "LB",
             "status": "Limited Participation in Practice",
@@ -6876,7 +6818,7 @@
             "team": "SEA",
             "player": "Jadarian Price",
             "position": "RB",
-            "status": "Limited Participation in Practice",
+            "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
           },
@@ -6884,14 +6826,6 @@
             "team": "SEA",
             "player": "Jarran Reed",
             "position": "DT",
-            "status": "Did Not Participate In Practice",
-            "unit": "Other",
-            "scenario": "Verify role and replacement before execution."
-          },
-          {
-            "team": "SEA",
-            "player": "Jaxon Smith-Njigba",
-            "position": "WR",
             "status": "Did Not Participate In Practice",
             "unit": "Other",
             "scenario": "Verify role and replacement before execution."
@@ -6919,11 +6853,10 @@
           {
             "team": "SEA",
             "unit": "OL",
-            "count": 3,
+            "count": 2,
             "players": [
               "Anthony Bradford",
-              "Abraham Lucas",
-              "Quenton Nelson"
+              "Abraham Lucas"
             ],
             "note": "Practice/designation watch; starter status and replacement quality not certified."
           }
@@ -6940,7 +6873,7 @@
         "status": "Official kickoff-hour forecast verified",
         "summary": "Slight Chance Light Rain at kickoff: 49\u00b0F; wind S 6.0 mph, gust 10.4 mph; precipitation chance 18%.",
         "risk": "no major hourly weather flag",
-        "observed_at": "2026-12-05T00:45:17.857023+00:00",
+        "observed_at": "2026-12-05T01:29:35.275910+00:00",
         "total_adjustment_points": 0,
         "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
         "source": "https://api.weather.gov/points/47.5952,-122.3316",
@@ -6966,7 +6899,7 @@
           "conditions": "Slight Chance Light Rain",
           "verification_status": "verified official NWS kickoff-containing hourly forecast",
           "gust_unit_original": "wmoUnit:km_h-1",
-          "retrieved_at": "2026-12-05T00:45:17.857023+00:00"
+          "retrieved_at": "2026-12-05T01:29:35.275910+00:00"
         },
         "sources": [
           "https://api.weather.gov/points/47.5952,-122.3316",
@@ -7018,11 +6951,11 @@
           "source": "ESPN DraftKings"
         },
         {
-          "observedAt": "2026-12-04T23:29:41.526Z",
-          "capturedAt": "2026-12-04T23:29:55.109365+00:00",
+          "observedAt": "2026-12-05T00:45:16.275Z",
+          "capturedAt": "2026-12-05T00:45:35.130234+00:00",
           "spread": "Seattle Seahawks -6.5",
           "homeMargin": 6.5,
-          "source": "ESPN Draft Kings"
+          "source": "ESPN DraftKings"
         }
       ],
       "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
