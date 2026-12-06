@@ -1,0 +1,462 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W13-HOU-PIT",
+  "portalGameId": "401873107",
+  "week": 13,
+  "away": "Houston Texans",
+  "home": "Pittsburgh Steelers",
+  "awayAbbr": "HOU",
+  "homeAbbr": "PIT",
+  "kickoff": "2026-12-07T01:20Z",
+  "generatedAt": "2026-12-06T06:37:12.285200+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "HOU",
+  "assessmentSide": "HOU",
+  "structuralValueSide": "PIT",
+  "alignment": "CONFLICT",
+  "thesis": "HOU has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "HOU",
+      "gap": 0.084,
+      "unit": "EPA/play",
+      "awayOffense": 0.14248409934053088,
+      "homeDefenseAllowed": -0.02793071592892213,
+      "homeOffense": -0.06139383906320326,
+      "awayDefenseAllowed": 0.007512650410773134,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "HOU",
+      "gap": 0.026,
+      "unit": "EPA/play",
+      "awayOffense": 0.06619442103111581,
+      "homeDefenseAllowed": -0.02928215224962113,
+      "homeOffense": -0.02175284397590509,
+      "awayDefenseAllowed": 0.007149669485731747,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "HOU",
+      "gap": 0.037,
+      "unit": "percentage points",
+      "awayOffense": 0.10130246020260492,
+      "homeDefenseAllowed": 0.08408408408408409,
+      "homeOffense": 0.09281437125748503,
+      "awayDefenseAllowed": 0.09183673469387756,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "HOU",
+      "gap": 2.069,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.13394919168591224,
+      "homeDefenseAllowed": 0.14651162790697675,
+      "homeOffense": 0.1523809523809524,
+      "awayDefenseAllowed": 0.16945107398568018,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "counterarguments": [
+    {
+      "name": "Rushing efficiency",
+      "side": "PIT",
+      "gap": 0.067,
+      "unit": "EPA/play",
+      "awayOffense": -0.059112688886030544,
+      "homeDefenseAllowed": -0.06407590650708458,
+      "homeOffense": 0.037387428229177344,
+      "awayDefenseAllowed": -0.02659866917638989,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "HOU",
+      "gap": 0.084,
+      "unit": "EPA/play",
+      "awayOffense": 0.14248409934053088,
+      "homeDefenseAllowed": -0.02793071592892213,
+      "homeOffense": -0.06139383906320326,
+      "awayDefenseAllowed": 0.007512650410773134,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "HOU",
+      "gap": 0.026,
+      "unit": "EPA/play",
+      "awayOffense": 0.06619442103111581,
+      "homeDefenseAllowed": -0.02928215224962113,
+      "homeOffense": -0.02175284397590509,
+      "awayDefenseAllowed": 0.007149669485731747,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "PIT",
+      "gap": 0.067,
+      "unit": "EPA/play",
+      "awayOffense": -0.059112688886030544,
+      "homeDefenseAllowed": -0.06407590650708458,
+      "homeOffense": 0.037387428229177344,
+      "awayDefenseAllowed": -0.02659866917638989,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "HOU",
+      "gap": 0.037,
+      "unit": "percentage points",
+      "awayOffense": 0.10130246020260492,
+      "homeDefenseAllowed": 0.08408408408408409,
+      "homeOffense": 0.09281437125748503,
+      "awayDefenseAllowed": 0.09183673469387756,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "HOU",
+      "gap": 2.069,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.13394919168591224,
+      "homeDefenseAllowed": 0.14651162790697675,
+      "homeOffense": 0.1523809523809524,
+      "awayDefenseAllowed": 0.16945107398568018,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.044,
+  "profiles": {
+    "HOU": {
+      "season": {
+        "games": 11,
+        "offPlays": 691,
+        "defPlays": 686,
+        "offEpa": 0.0496,
+        "defEpa": -0.01,
+        "netEpa": 0.0596,
+        "adjustedNetEpa": 0.0476,
+        "earlyOffEpa": 0.0644,
+        "earlyDefEpa": 0.0108,
+        "passOffEpa": 0.1425,
+        "passDefEpa": 0.0075
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 202,
+        "defPlays": 174,
+        "offEpa": 0.0125,
+        "defEpa": -0.0682,
+        "netEpa": 0.0807,
+        "adjustedNetEpa": 0.025,
+        "earlyOffEpa": 0.0256,
+        "earlyDefEpa": 0.0146,
+        "passOffEpa": 0.1174,
+        "passDefEpa": -0.0897
+      }
+    },
+    "PIT": {
+      "season": {
+        "games": 11,
+        "offPlays": 668,
+        "defPlays": 666,
+        "offEpa": -0.0277,
+        "defEpa": -0.056,
+        "netEpa": 0.0284,
+        "adjustedNetEpa": 0.0036,
+        "earlyOffEpa": -0.0241,
+        "earlyDefEpa": -0.0293,
+        "passOffEpa": -0.0614,
+        "passDefEpa": -0.0279
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 174,
+        "defPlays": 180,
+        "offEpa": -0.0828,
+        "defEpa": -0.042,
+        "netEpa": -0.0408,
+        "adjustedNetEpa": -0.0546,
+        "earlyOffEpa": -0.1832,
+        "earlyDefEpa": 0.0639,
+        "passOffEpa": -0.0339,
+        "passDefEpa": -0.0243
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": 7.758,
+    "structuralHomeMargin": 7.758
+  },
+  "market": {
+    "spread_display": "Houston Texans -1.5",
+    "spread": "HOU -3",
+    "total": 36.5,
+    "home_margin": -1.5,
+    "home_team_sportsbook_spread": 1.5,
+    "moneyline": {
+      "away": -131,
+      "home": 111
+    },
+    "source": "ESPN Draft Kings",
+    "timestamp": "2026-12-06T06:36:53.886Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Houston Texans -1.5",
+    "opening_reference": {
+      "spread": "Houston Texans -1.5",
+      "homeBookSpread": 1.5,
+      "total": 41.5,
+      "moneyline": {
+        "away": "-118",
+        "home": "-102"
+      },
+      "source": "ESPN Draft Kings",
+      "observedAt": "2026-12-06T06:36:53.886Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": 0.352,
+  "structuralFair": 7.758,
+  "structuralDifference": 9.258,
+  "price": {
+    "side": "HOU",
+    "minimumSpreadAtSnapshot": 2.0,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-06T06:36:54.166870+00:00",
+    "reviewComplete": true,
+    "flags": [
+      "HOU OUT: WR Kayshon Boutte (Hip).",
+      "HOU QUESTIONABLE: WR Tank Dell (Shoulder).",
+      "HOU OUT: LB Jake Hansen (Back).",
+      "HOU QUESTIONABLE: WR Marvin Harrison Jr. (Hamstring).",
+      "HOU OUT: LB Jacob Hummel (Abdomen, Groin).",
+      "HOU OUT: DE Danielle Hunter (Hamstring).",
+      "HOU OUT: WR Nikko Remigio (Concussion).",
+      "PIT OUT: CB Brandin Echols (Quadricep).",
+      "PIT QUESTIONABLE: TE Pat Freiermuth (Illness).",
+      "PIT QUESTIONABLE: WR Michael Pittman (Foot).",
+      "PIT OUT: LB Jack Sawyer (Knee)."
+    ],
+    "watch": [
+      {
+        "team": "HOU",
+        "player": "Kayshon Boutte",
+        "position": "WR",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "HOU",
+        "player": "Tank Dell",
+        "position": "WR",
+        "status": "Questionable Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "HOU",
+        "player": "Jake Hansen",
+        "position": "LB",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "HOU",
+        "player": "Marvin Harrison Jr.",
+        "position": "WR",
+        "status": "Questionable Full Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "HOU",
+        "player": "Jacob Hummel",
+        "position": "LB",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "HOU",
+        "player": "Danielle Hunter",
+        "position": "DE",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "HOU",
+        "player": "Nikko Remigio",
+        "position": "WR",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PIT",
+        "player": "Brandin Echols",
+        "position": "CB",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "PIT",
+        "player": "DeShon Elliott",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "PIT",
+        "player": "Pat Freiermuth",
+        "position": "TE",
+        "status": "Questionable Full Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PIT",
+        "player": "Michael Pittman",
+        "position": "WR",
+        "status": "Questionable Full Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "PIT",
+        "player": "Jack Sawyer",
+        "position": "LB",
+        "status": "Out Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "PIT",
+        "unit": "Secondary",
+        "count": 2,
+        "players": [
+          "Brandin Echols",
+          "DeShon Elliott"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W13-HOU-PIT",
+    "canonical_game_id": "2026-W13-HOU-PIT",
+    "matchup": "Houston Texans at Pittsburgh Steelers",
+    "venue": "Acrisure Stadium",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Rain Showers at kickoff: 60\u00b0F; wind S 16.0 mph, gust 31.1 mph; precipitation chance 82%.",
+    "risk": "weather review required",
+    "observed_at": "2026-12-06T06:36:55.032113+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/40.4468,-80.0158",
+    "forecast_timestamp": "2026-12-06T05:56:18+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W13-HOU-PIT",
+      "kickoff": "2026-12-07T01:20Z",
+      "temp_f": 60,
+      "wind_mph": 16.0,
+      "gust_mph": 31.1,
+      "precip_chance_pct": 82,
+      "forecast_timestamp": "2026-12-06T05:56:18+00:00",
+      "sources": [
+        "https://api.weather.gov/points/40.4468,-80.0158",
+        "https://api.weather.gov/gridpoints/PBZ/77,66/forecast/hourly",
+        "https://api.weather.gov/gridpoints/PBZ/77,66"
+      ],
+      "wind_speed_raw": "16 mph",
+      "wind_direction": "S",
+      "forecast_hour_start": "2026-12-06T20:00:00-05:00",
+      "forecast_hour_end": "2026-12-06T21:00:00-05:00",
+      "conditions": "Rain Showers",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-06T06:36:55.032113+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/40.4468,-80.0158",
+      "https://api.weather.gov/gridpoints/PBZ/77,66/forecast/hourly",
+      "https://api.weather.gov/gridpoints/PBZ/77,66"
+    ]
+  },
+  "sustainability": {
+    "HOU": {
+      "turnoverRate": 0.008683068017366137,
+      "takeawayRate": 0.014577259475218658,
+      "thirdDownConversion": 0.410958904109589,
+      "redZoneTdRate": 0.6216216216216216
+    },
+    "PIT": {
+      "turnoverRate": 0.01347305389221557,
+      "takeawayRate": 0.02252252252252252,
+      "thirdDownConversion": 0.3793103448275862,
+      "redZoneTdRate": 0.41379310344827586
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 12,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-01T05:36:51.816Z",
+      "capturedAt": "2026-12-01T05:37:03.606019+00:00",
+      "spread": "Houston Texans -2.5",
+      "homeMargin": -2.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-06T05:29:39.981Z",
+      "capturedAt": "2026-12-06T05:29:58.786864+00:00",
+      "spread": "Houston Texans -1.5",
+      "homeMargin": -1.5,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
