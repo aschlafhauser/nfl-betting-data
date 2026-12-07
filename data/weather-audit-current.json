@@ -1,29 +1,26 @@
 {
   "season": 2026,
   "week": 13,
-  "checkedAt": "2026-12-07T01:30:13.781445+00:00",
+  "checkedAt": "2026-12-07T02:32:38.222677+00:00",
   "games": [
     {
       "game_id": "2026-W13-HOU-PIT",
       "kickoff": "2026-12-07T01:20Z",
-      "temp_f": 58,
-      "wind_mph": 15.0,
-      "gust_mph": 28.8,
-      "precip_chance_pct": 94,
+      "temp_f": null,
+      "wind_mph": null,
+      "gust_mph": null,
+      "precip_chance_pct": null,
       "forecast_timestamp": "2026-12-06T23:21:20+00:00",
       "sources": [
         "https://api.weather.gov/points/40.4468,-80.0158",
-        "https://api.weather.gov/gridpoints/PBZ/77,66/forecast/hourly",
-        "https://api.weather.gov/gridpoints/PBZ/77,66"
+        "https://api.weather.gov/gridpoints/PBZ/77,66/forecast/hourly"
       ],
-      "wind_speed_raw": "15 mph",
-      "wind_direction": "S",
-      "forecast_hour_start": "2026-12-06T20:00:00-05:00",
-      "forecast_hour_end": "2026-12-06T21:00:00-05:00",
-      "conditions": "Rain",
-      "verification_status": "verified official NWS kickoff-containing hourly forecast",
-      "gust_unit_original": "wmoUnit:km_h-1",
-      "retrieved_at": "2026-12-07T01:30:13.781424+00:00"
+      "verification_status": "unavailable: official hourly feed does not cover target kickoff",
+      "feed_valid_range": [
+        "2026-12-06T21:00:00-05:00",
+        "2026-12-13T09:00:00-05:00"
+      ],
+      "retrieved_at": "2026-12-07T02:32:38.222657+00:00"
     },
     {
       "game_id": "2026-W13-DAL-SEA",
@@ -45,7 +42,7 @@
       "conditions": "Chance Light Rain",
       "verification_status": "verified official NWS kickoff-containing hourly forecast",
       "gust_unit_original": "wmoUnit:km_h-1",
-      "retrieved_at": "2026-12-07T01:30:13.781442+00:00"
+      "retrieved_at": "2026-12-07T02:32:38.222675+00:00"
     }
   ]
 }
