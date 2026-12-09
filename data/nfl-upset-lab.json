@@ -1,13 +1,13 @@
 {
   "season": 2026,
   "week": 14,
-  "generated_at": "2026-12-09T00:46:31.269Z",
+  "generated_at": "2026-12-09T01:29:47.043Z",
   "method": "Wednesday spread-based upset screen plus exact-price governance",
   "coverage": {
     "all_current_threshold_candidates_represented": true,
     "selected_week_games": 15,
     "spread_screen_candidates": 0,
-    "near_threshold_watch": 3,
+    "near_threshold_watch": 2,
     "price_policy": "Exact moneylines never inferred from spreads."
   },
   "candidates": [
@@ -20,7 +20,7 @@
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-09T00:46:29.073Z",
+      "priceObservedAt": "2026-12-09T01:29:43.724Z",
       "market_implied_probability": 0.232,
       "reason": null,
       "spread": "Detroit Lions -7.5",
@@ -68,7 +68,7 @@
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-09T00:46:29.073Z",
+      "priceObservedAt": "2026-12-09T01:29:43.724Z",
       "market_implied_probability": 0.0847,
       "reason": null,
       "spread": "Chicago Bears -16.5",
@@ -110,14 +110,14 @@
     {
       "game_id": "2026-W14-NYG-SEA",
       "team": "NYG",
-      "moneyline": 270,
+      "moneyline": 267,
       "eligible": true,
       "nearThreshold": false,
       "status": "PRICE_QUALIFIED-RESEARCH",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-09T00:46:29.073Z",
-      "market_implied_probability": 0.2703,
+      "priceObservedAt": "2026-12-09T01:29:43.724Z",
+      "market_implied_probability": 0.2725,
       "reason": null,
       "spread": "Seattle Seahawks -7",
       "structuralFair": "Seattle Seahawks -1.1",
@@ -153,58 +153,10 @@
           "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
         }
       ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 270 via ESPN Draft Kings; threshold qualification is separate from recommendation."
+      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 267 via ESPN Draft Kings; threshold qualification is separate from recommendation."
     }
   ],
   "near_threshold_watch": [
-    {
-      "game_id": "2026-W14-NO-CAR",
-      "team": "NO",
-      "moneyline": 210,
-      "eligible": false,
-      "nearThreshold": true,
-      "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
-      "minimum_playable_ml": "NOT_VALIDATED",
-      "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-09T00:46:29.073Z",
-      "market_implied_probability": 0.3226,
-      "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
-      "spread": "Carolina Panthers -5.5",
-      "structuralFair": "Carolina Panthers -1.1",
-      "criteria": [
-        {
-          "name": "market-underdog-profile",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "New Orleans Saints is 5.5 points from the current spread favorite."
-        },
-        {
-          "name": "structural-resistance",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Current structural lean NO; structural fair Carolina Panthers -1.1."
-        },
-        {
-          "name": "prior-quality-gap",
-          "status": "PASS",
-          "passed": true,
-          "evidence": "Preseason prior -1.94 vs opponent -3.16."
-        },
-        {
-          "name": "recent-form",
-          "status": "FAIL",
-          "passed": false,
-          "evidence": "Prior-week scoring margin -13."
-        },
-        {
-          "name": "availability",
-          "status": "PENDING",
-          "passed": false,
-          "evidence": "Final injury/inactive status is not assumed on Wednesday morning; late availability is an execution veto."
-        }
-      ],
-      "analysis": "Upset/underdog research completed from spread, frozen model and prior-week state. Observed exact moneyline 210 via ESPN Draft Kings; threshold qualification is separate from recommendation."
-    },
     {
       "game_id": "2026-W14-LAR-SF",
       "team": "LAR",
@@ -214,7 +166,7 @@
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-09T00:46:29.073Z",
+      "priceObservedAt": "2026-12-09T01:29:43.724Z",
       "market_implied_probability": 0.3115,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "San Francisco 49ers -5.5",
@@ -262,7 +214,7 @@
       "status": "NEAR_THRESHOLD-NOT_ELIGIBLE",
       "minimum_playable_ml": "NOT_VALIDATED",
       "priceSource": "ESPN Draft Kings",
-      "priceObservedAt": "2026-12-09T00:46:29.073Z",
+      "priceObservedAt": "2026-12-09T01:29:43.724Z",
       "market_implied_probability": 0.2899,
       "reason": "Observed moneyline is below the +250 qualifying threshold; research watch only.",
       "spread": "Jacksonville Jaguars -6.5",
@@ -303,5 +255,5 @@
     }
   ],
   "price_pending": [],
-  "narrativeReconciledAt": "2026-12-09T00:47:04.086Z"
+  "narrativeReconciledAt": "2026-12-09T01:30:15.649Z"
 }
