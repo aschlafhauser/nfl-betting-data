@@ -1,0 +1,477 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W14-TB-BAL",
+  "portalGameId": "401873116",
+  "week": 14,
+  "away": "Tampa Bay Buccaneers",
+  "home": "Baltimore Ravens",
+  "awayAbbr": "TB",
+  "homeAbbr": "BAL",
+  "kickoff": "2026-12-13T18:00Z",
+  "generatedAt": "2026-12-10T03:37:19.817858+00:00",
+  "status": "PRICE WATCH",
+  "footballLean": "TB",
+  "assessmentSide": "TB",
+  "structuralValueSide": "TB",
+  "alignment": "ALIGNED",
+  "thesis": "TB has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "TB",
+      "gap": 0.001,
+      "unit": "EPA/play",
+      "awayOffense": -0.09170308325526422,
+      "homeDefenseAllowed": 0.06361284107856549,
+      "homeOffense": 0.026542786509974804,
+      "awayDefenseAllowed": -0.057417713440893976,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "TB",
+      "gap": 0.009,
+      "unit": "EPA/play",
+      "awayOffense": 0.0430430954040636,
+      "homeDefenseAllowed": -0.01612620334875007,
+      "homeOffense": -0.003831531197576848,
+      "awayDefenseAllowed": 0.012417446614989716,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    }
+  ],
+  "counterarguments": [
+    {
+      "name": "Early-down efficiency",
+      "side": "BAL",
+      "gap": 0.023,
+      "unit": "EPA/play",
+      "awayOffense": -0.027799184332972095,
+      "homeDefenseAllowed": 0.015985472326313685,
+      "homeOffense": 0.03785979200098695,
+      "awayDefenseAllowed": -0.0031461925838351576,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "BAL",
+      "gap": 0.226,
+      "unit": "percentage points",
+      "awayOffense": 0.09163346613545817,
+      "homeDefenseAllowed": 0.08544726301735647,
+      "homeOffense": 0.10084033613445378,
+      "awayDefenseAllowed": 0.08076358296622614,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "BAL",
+      "gap": 0.856,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.14523809523809525,
+      "homeDefenseAllowed": 0.18181818181818182,
+      "homeOffense": 0.1724137931034483,
+      "awayDefenseAllowed": 0.13752913752913754,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "TB",
+      "gap": 0.001,
+      "unit": "EPA/play",
+      "awayOffense": -0.09170308325526422,
+      "homeDefenseAllowed": 0.06361284107856549,
+      "homeOffense": 0.026542786509974804,
+      "awayDefenseAllowed": -0.057417713440893976,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "BAL",
+      "gap": 0.023,
+      "unit": "EPA/play",
+      "awayOffense": -0.027799184332972095,
+      "homeDefenseAllowed": 0.015985472326313685,
+      "homeOffense": 0.03785979200098695,
+      "awayDefenseAllowed": -0.0031461925838351576,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "TB",
+      "gap": 0.009,
+      "unit": "EPA/play",
+      "awayOffense": 0.0430430954040636,
+      "homeDefenseAllowed": -0.01612620334875007,
+      "homeOffense": -0.003831531197576848,
+      "awayDefenseAllowed": 0.012417446614989716,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "BAL",
+      "gap": 0.226,
+      "unit": "percentage points",
+      "awayOffense": 0.09163346613545817,
+      "homeDefenseAllowed": 0.08544726301735647,
+      "homeOffense": 0.10084033613445378,
+      "awayDefenseAllowed": 0.08076358296622614,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "BAL",
+      "gap": 0.856,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.14523809523809525,
+      "homeDefenseAllowed": 0.18181818181818182,
+      "homeOffense": 0.1724137931034483,
+      "awayDefenseAllowed": 0.13752913752913754,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.0504,
+  "profiles": {
+    "TB": {
+      "season": {
+        "games": 12,
+        "offPlays": 753,
+        "defPlays": 681,
+        "offEpa": -0.0448,
+        "defEpa": -0.0477,
+        "netEpa": 0.0029,
+        "adjustedNetEpa": 0.0102,
+        "earlyOffEpa": -0.028,
+        "earlyDefEpa": -0.0013,
+        "passOffEpa": -0.0917,
+        "passDefEpa": -0.0574
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 197,
+        "defPlays": 166,
+        "offEpa": 0.0591,
+        "defEpa": 0.1789,
+        "netEpa": -0.1198,
+        "adjustedNetEpa": -0.1536,
+        "earlyOffEpa": 0.0038,
+        "earlyDefEpa": 0.1909,
+        "passOffEpa": 0.0747,
+        "passDefEpa": 0.2087
+      }
+    },
+    "BAL": {
+      "season": {
+        "games": 12,
+        "offPlays": 714,
+        "defPlays": 749,
+        "offEpa": 0.005,
+        "defEpa": 0.0273,
+        "netEpa": -0.0223,
+        "adjustedNetEpa": -0.0402,
+        "earlyOffEpa": 0.0379,
+        "earlyDefEpa": 0.0105,
+        "passOffEpa": 0.0265,
+        "passDefEpa": 0.0636
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 121,
+        "defPlays": 142,
+        "offEpa": 0.0449,
+        "defEpa": 0.0428,
+        "netEpa": 0.0021,
+        "adjustedNetEpa": 0.0352,
+        "earlyOffEpa": 0.0542,
+        "earlyDefEpa": 0.0835,
+        "passOffEpa": 0.0551,
+        "passDefEpa": 0.102
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": -0.926,
+    "structuralHomeMargin": -0.926
+  },
+  "market": {
+    "spread_display": "Baltimore Ravens -2.5",
+    "spread": "BAL -2.5",
+    "total": 43.5,
+    "home_margin": 2.5,
+    "home_team_sportsbook_spread": -2.5,
+    "moneyline": {
+      "away": 117,
+      "home": -139
+    },
+    "source": "ESPN Draft Kings",
+    "timestamp": "2026-12-10T03:37:04.970Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Baltimore Ravens -6",
+    "opening_reference": {
+      "spread": "Baltimore Ravens -6",
+      "homeBookSpread": -6,
+      "total": 48.5,
+      "moneyline": {
+        "away": "+215",
+        "home": "-265"
+      },
+      "source": "ESPN Draft Kings",
+      "observedAt": "2026-12-10T03:37:04.970Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": 1.815,
+  "structuralFair": -0.926,
+  "structuralDifference": -3.426,
+  "price": {
+    "side": "TB",
+    "minimumSpreadAtSnapshot": 3.5,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-10T03:37:05.377200+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "TB",
+        "player": "Chris Godwin Jr.",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "TB",
+        "player": "Calijah Kancey",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "TB",
+        "player": "Cody Mauch",
+        "position": "G",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "TB",
+        "player": "Antoine Winfield Jr.",
+        "position": "S",
+        "status": "Did Not Participate In Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "BAL",
+        "player": "Rashod Bateman",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "BAL",
+        "player": "Calais Campbell",
+        "position": "DT",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "BAL",
+        "player": "Jaylinn Hawkins",
+        "position": "S",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "BAL",
+        "player": "Trey Hendrickson",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "BAL",
+        "player": "Olaivavega Ioane",
+        "position": "G",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "BAL",
+        "player": "Bilhal Kone",
+        "position": "CB",
+        "status": "Limited Participation in Practice",
+        "unit": "Secondary",
+        "scenario": "If unavailable, reassess explosive-pass exposure and coverage matchups."
+      },
+      {
+        "team": "BAL",
+        "player": "Tyler Loop",
+        "position": "K",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "BAL",
+        "player": "Nnamdi Madubuike",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "TB",
+        "unit": "OL",
+        "count": 1,
+        "players": [
+          "Cody Mauch"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "TB",
+        "unit": "Secondary",
+        "count": 1,
+        "players": [
+          "Antoine Winfield Jr."
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "BAL",
+        "unit": "OL",
+        "count": 1,
+        "players": [
+          "Olaivavega Ioane"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "BAL",
+        "unit": "Secondary",
+        "count": 2,
+        "players": [
+          "Jaylinn Hawkins",
+          "Bilhal Kone"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W14-TB-BAL",
+    "canonical_game_id": "2026-W14-TB-BAL",
+    "matchup": "Tampa Bay Buccaneers at Baltimore Ravens",
+    "venue": "M&T Bank Stadium",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Mostly Sunny at kickoff: 55\u00b0F; wind S 9.0 mph, gust 15.0 mph; precipitation chance 1%.",
+    "risk": "no major hourly weather flag",
+    "observed_at": "2026-12-10T03:37:06.507320+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/39.278,-76.6227",
+    "forecast_timestamp": "2026-12-10T02:52:41+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W14-TB-BAL",
+      "kickoff": "2026-12-13T18:00Z",
+      "temp_f": 55,
+      "wind_mph": 9.0,
+      "gust_mph": 15.0,
+      "precip_chance_pct": 1,
+      "forecast_timestamp": "2026-12-10T02:52:41+00:00",
+      "sources": [
+        "https://api.weather.gov/points/39.278,-76.6227",
+        "https://api.weather.gov/gridpoints/LWX/109,90/forecast/hourly",
+        "https://api.weather.gov/gridpoints/LWX/109,90"
+      ],
+      "wind_speed_raw": "9 mph",
+      "wind_direction": "S",
+      "forecast_hour_start": "2026-12-13T13:00:00-05:00",
+      "forecast_hour_end": "2026-12-13T14:00:00-05:00",
+      "conditions": "Mostly Sunny",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-10T03:37:06.507320+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/39.278,-76.6227",
+      "https://api.weather.gov/gridpoints/LWX/109,90/forecast/hourly",
+      "https://api.weather.gov/gridpoints/LWX/109,90"
+    ]
+  },
+  "sustainability": {
+    "TB": {
+      "turnoverRate": 0.02390438247011952,
+      "takeawayRate": 0.030837004405286344,
+      "thirdDownConversion": 0.4107142857142857,
+      "redZoneTdRate": 0.525
+    },
+    "BAL": {
+      "turnoverRate": 0.02100840336134454,
+      "takeawayRate": 0.01335113484646195,
+      "thirdDownConversion": 0.3706293706293706,
+      "redZoneTdRate": 0.5526315789473685
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 13,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-08T01:29:32.638Z",
+      "capturedAt": "2026-12-08T01:29:50.709632+00:00",
+      "spread": "Baltimore Ravens -2.5",
+      "homeMargin": 2.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-10T02:37:11.060Z",
+      "capturedAt": "2026-12-10T02:37:25.698460+00:00",
+      "spread": "Baltimore Ravens -2.5",
+      "homeMargin": 2.5,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
