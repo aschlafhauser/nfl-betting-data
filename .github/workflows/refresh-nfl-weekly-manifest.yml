@@ -9,8 +9,6 @@ on:
       - 'data/expert-episode-audit/**'
       - 'data/player-props-expert.json'
       - '.github/workflows/refresh-nfl-weekly-manifest.yml'
-  schedule:
-    - cron: '27 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
