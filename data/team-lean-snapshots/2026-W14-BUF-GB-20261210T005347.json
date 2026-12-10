@@ -1,0 +1,458 @@
+{
+  "methodologyVersion": "1.0-team-leans-research",
+  "gameId": "2026-W14-BUF-GB",
+  "portalGameId": "401873122",
+  "week": 14,
+  "away": "Buffalo Bills",
+  "home": "Green Bay Packers",
+  "awayAbbr": "BUF",
+  "homeAbbr": "GB",
+  "kickoff": "2026-12-14T01:20Z",
+  "generatedAt": "2026-12-10T00:53:47.584884+00:00",
+  "status": "FOOTBALL LEAN",
+  "footballLean": "BUF",
+  "assessmentSide": "BUF",
+  "structuralValueSide": "GB",
+  "alignment": "CONFLICT",
+  "thesis": "BUF has the stronger opponent-adjusted performance profile; inspect the matchup mechanisms and price separately.",
+  "mechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "BUF",
+      "gap": 0.01,
+      "unit": "EPA/play",
+      "awayOffense": 0.1468137026608837,
+      "homeDefenseAllowed": -0.0335838634477301,
+      "homeOffense": 0.10072093326090607,
+      "awayDefenseAllowed": -0.007549750160564453,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "BUF",
+      "gap": 0.01,
+      "unit": "EPA/play",
+      "awayOffense": 0.08951372034427907,
+      "homeDefenseAllowed": -0.05784379498094555,
+      "homeOffense": -0.010633338674966884,
+      "awayDefenseAllowed": 0.022256328639518947,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "BUF",
+      "gap": 0.129,
+      "unit": "EPA/play",
+      "awayOffense": 0.11982061199130677,
+      "homeDefenseAllowed": -0.014905551503647637,
+      "homeOffense": -0.15236002094046594,
+      "awayDefenseAllowed": -0.0012361190068772311,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "BUF",
+      "gap": 0.57,
+      "unit": "percentage points",
+      "awayOffense": 0.1248339973439575,
+      "homeDefenseAllowed": 0.08165829145728644,
+      "homeOffense": 0.0997191011235955,
+      "awayDefenseAllowed": 0.09536784741144415,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "BUF",
+      "gap": 4.643,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.13170731707317074,
+      "homeDefenseAllowed": 0.1471861471861472,
+      "homeOffense": 0.16883116883116883,
+      "awayDefenseAllowed": 0.20292887029288703,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "counterarguments": [],
+  "allMechanisms": [
+    {
+      "name": "Passing efficiency",
+      "side": "BUF",
+      "gap": 0.01,
+      "unit": "EPA/play",
+      "awayOffense": 0.1468137026608837,
+      "homeDefenseAllowed": -0.0335838634477301,
+      "homeOffense": 0.10072093326090607,
+      "awayDefenseAllowed": -0.007549750160564453,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Early-down efficiency",
+      "side": "BUF",
+      "gap": 0.01,
+      "unit": "EPA/play",
+      "awayOffense": 0.08951372034427907,
+      "homeDefenseAllowed": -0.05784379498094555,
+      "homeOffense": -0.010633338674966884,
+      "awayDefenseAllowed": 0.022256328639518947,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Rushing efficiency",
+      "side": "BUF",
+      "gap": 0.129,
+      "unit": "EPA/play",
+      "awayOffense": 0.11982061199130677,
+      "homeDefenseAllowed": -0.014905551503647637,
+      "homeOffense": -0.15236002094046594,
+      "awayDefenseAllowed": -0.0012361190068772311,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Explosive plays",
+      "side": "BUF",
+      "gap": 0.57,
+      "unit": "percentage points",
+      "awayOffense": 0.1248339973439575,
+      "homeDefenseAllowed": 0.08165829145728644,
+      "homeOffense": 0.0997191011235955,
+      "awayDefenseAllowed": 0.09536784741144415,
+      "explanation": "Descriptive matchup environment: mean of offense and opposing defense allowed. Season averages, not a calibrated forecast."
+    },
+    {
+      "name": "Protection versus hit/sack production",
+      "side": "BUF",
+      "gap": 4.643,
+      "unit": "percentage points (QB hit/sack proxy; lower allowed is better)",
+      "awayOffense": 0.13170731707317074,
+      "homeDefenseAllowed": 0.1471861471861472,
+      "homeOffense": 0.16883116883116883,
+      "awayDefenseAllowed": 0.20292887029288703,
+      "explanation": "QB hit/sack proxy, not tracking pressure or pass-block win rate."
+    }
+  ],
+  "footballGapHome": -0.086,
+  "profiles": {
+    "BUF": {
+      "season": {
+        "games": 12,
+        "offPlays": 753,
+        "defPlays": 734,
+        "offEpa": 0.1036,
+        "defEpa": -0.0215,
+        "netEpa": 0.125,
+        "adjustedNetEpa": 0.1346,
+        "earlyOffEpa": 0.0933,
+        "earlyDefEpa": 0.0222,
+        "passOffEpa": 0.1468,
+        "passDefEpa": -0.0075
+      },
+      "recent": {
+        "games": 3,
+        "offPlays": 198,
+        "defPlays": 162,
+        "offEpa": -0.0083,
+        "defEpa": -0.0725,
+        "netEpa": 0.0642,
+        "adjustedNetEpa": 0.0783,
+        "earlyOffEpa": -0.0367,
+        "earlyDefEpa": 0.0024,
+        "passOffEpa": -0.006,
+        "passDefEpa": -0.0866
+      }
+    },
+    "GB": {
+      "season": {
+        "games": 12,
+        "offPlays": 712,
+        "defPlays": 796,
+        "offEpa": 0.0067,
+        "defEpa": -0.0304,
+        "netEpa": 0.0371,
+        "adjustedNetEpa": 0.0486,
+        "earlyOffEpa": -0.0145,
+        "earlyDefEpa": -0.057,
+        "passOffEpa": 0.1007,
+        "passDefEpa": -0.0336
+      },
+      "recent": {
+        "games": 2,
+        "offPlays": 103,
+        "defPlays": 140,
+        "offEpa": -0.0297,
+        "defEpa": -0.0196,
+        "netEpa": -0.0101,
+        "adjustedNetEpa": 0.0124,
+        "earlyOffEpa": 0.0109,
+        "earlyDefEpa": -0.0191,
+        "passOffEpa": 0.0305,
+        "passDefEpa": -0.051
+      }
+    }
+  },
+  "structuralAudit": {
+    "verified": true,
+    "reason": "Reconciled team priors, prior-week scoring and process adjustment; market excluded from this arithmetic. Structural spread-value comparison still uses market.",
+    "reconstructedHomeMargin": 5.842,
+    "structuralHomeMargin": 5.841
+  },
+  "market": {
+    "spread_display": "Buffalo Bills -2.5",
+    "spread": "BUF -2.5",
+    "total": 49.5,
+    "home_margin": -2.5,
+    "home_team_sportsbook_spread": 2.5,
+    "moneyline": {
+      "away": -143,
+      "home": 121
+    },
+    "source": "ESPN DraftKings",
+    "timestamp": "2026-12-10T00:53:31.816Z",
+    "status": "current governed ESPN snapshot; exact sportsbook/juice required before execution",
+    "opener_display": "Green Bay Packers -1.5",
+    "opening_reference": {
+      "spread": "Green Bay Packers -1.5",
+      "homeBookSpread": -1.5,
+      "total": 49.5,
+      "moneyline": {
+        "away": "+100",
+        "home": "-120"
+      },
+      "source": "ESPN DraftKings",
+      "observedAt": "2026-12-10T00:53:31.816Z",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14&limit=100",
+      "note": "Provider opening reference; source does not publish the original quote timestamp."
+    }
+  },
+  "productionFair": -0.832,
+  "structuralFair": 5.841,
+  "structuralDifference": 8.341,
+  "price": {
+    "side": "BUF",
+    "minimumSpreadAtSnapshot": 1.0,
+    "assumedJuice": -110,
+    "minimumModelPoints": 1.5,
+    "status": "ILLUSTRATIVE WATCH REFERENCE \u2014 NOT EXECUTABLE",
+    "note": "Requires a fresh exact book/line/juice and availability review. Uses the current production fair held fixed; that fair changes with market. No probability, EV or playable-price claim."
+  },
+  "availability": {
+    "observedAt": "2026-12-10T00:53:32.074042+00:00",
+    "reviewComplete": false,
+    "flags": [],
+    "watch": [
+      {
+        "team": "BUF",
+        "player": "Dion Dawkins",
+        "position": "T",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "BUF",
+        "player": "Greg Rousseau",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Aaron Banks",
+        "position": "G",
+        "status": "Did Not Participate In Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "GB",
+        "player": "Jonathan Ford",
+        "position": "DT",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Matthew Golden",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Josh Jacobs",
+        "position": "RB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Jacob Monk",
+        "position": "C",
+        "status": "Limited Participation in Practice",
+        "unit": "OL",
+        "scenario": "If unavailable, reassess protection and the passing matchup."
+      },
+      {
+        "team": "GB",
+        "player": "Skyy Moore",
+        "position": "WR",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Collin Oliver",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Micah Parsons",
+        "position": "LB",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Lukas Van Ness",
+        "position": "LB",
+        "status": "Did Not Participate In Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      },
+      {
+        "team": "GB",
+        "player": "Christian Watson",
+        "position": "WR",
+        "status": "Limited Participation in Practice",
+        "unit": "Other",
+        "scenario": "Verify role and replacement before execution."
+      }
+    ],
+    "clusters": [
+      {
+        "team": "BUF",
+        "unit": "OL",
+        "count": 1,
+        "players": [
+          "Dion Dawkins"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      },
+      {
+        "team": "GB",
+        "unit": "OL",
+        "count": 2,
+        "players": [
+          "Aaron Banks",
+          "Jacob Monk"
+        ],
+        "note": "Practice/designation watch; starter status and replacement quality not certified."
+      }
+    ],
+    "officialInactives": {},
+    "pointAdjustment": 0
+  },
+  "weather": {
+    "game_id": "2026-W14-BUF-GB",
+    "canonical_game_id": "2026-W14-BUF-GB",
+    "matchup": "Buffalo Bills at Green Bay Packers",
+    "venue": "Lambeau Field",
+    "environment": "outdoor",
+    "status": "Official kickoff-hour forecast verified",
+    "summary": "Partly Cloudy at kickoff: 32\u00b0F; wind SW 7.0 mph, gust 18.4 mph; precipitation chance 2%.",
+    "risk": "no major hourly weather flag",
+    "observed_at": "2026-12-10T00:53:34.020707+00:00",
+    "total_adjustment_points": 0,
+    "model_treatment": "Display/context and execution checkpoint only; 0.0 production-total points until a weather rule is independently validated.",
+    "source": "https://api.weather.gov/points/44.5013,-88.0622",
+    "forecast_timestamp": "2026-12-10T00:01:07+00:00",
+    "forecast_verified": true,
+    "forecast": {
+      "game_id": "2026-W14-BUF-GB",
+      "kickoff": "2026-12-14T01:20Z",
+      "temp_f": 32,
+      "wind_mph": 7.0,
+      "gust_mph": 18.4,
+      "precip_chance_pct": 2,
+      "forecast_timestamp": "2026-12-10T00:01:07+00:00",
+      "sources": [
+        "https://api.weather.gov/points/44.5013,-88.0622",
+        "https://api.weather.gov/gridpoints/GRB/78,31/forecast/hourly",
+        "https://api.weather.gov/gridpoints/GRB/78,31"
+      ],
+      "wind_speed_raw": "7 mph",
+      "wind_direction": "SW",
+      "forecast_hour_start": "2026-12-13T19:00:00-06:00",
+      "forecast_hour_end": "2026-12-13T20:00:00-06:00",
+      "conditions": "Partly Cloudy",
+      "verification_status": "verified official NWS kickoff-containing hourly forecast",
+      "gust_unit_original": "wmoUnit:km_h-1",
+      "retrieved_at": "2026-12-10T00:53:34.020707+00:00"
+    },
+    "sources": [
+      "https://api.weather.gov/points/44.5013,-88.0622",
+      "https://api.weather.gov/gridpoints/GRB/78,31/forecast/hourly",
+      "https://api.weather.gov/gridpoints/GRB/78,31"
+    ]
+  },
+  "sustainability": {
+    "BUF": {
+      "turnoverRate": 0.02390438247011952,
+      "takeawayRate": 0.020435967302452316,
+      "thirdDownConversion": 0.4513888888888889,
+      "redZoneTdRate": 0.6170212765957447
+    },
+    "GB": {
+      "turnoverRate": 0.023876404494382022,
+      "takeawayRate": 0.028894472361809045,
+      "thirdDownConversion": 0.35374149659863946,
+      "redZoneTdRate": 0.5365853658536586
+    }
+  },
+  "experts": [],
+  "expertFamilies": [],
+  "sourceCoverage": {
+    "required": 8,
+    "current": 8,
+    "selectedWeekRecords": 0
+  },
+  "scheme": {
+    "offenseThroughWeek": 13,
+    "defenseThroughWeek": 1,
+    "excludedFromDirection": true
+  },
+  "limitations": [
+    "Official game-day inactives pending.",
+    "No attributable current game-specific expert analysis reviewed.",
+    "Defense versus motion is Week 1; excluded from lean direction."
+  ],
+  "started": false,
+  "officialWager": null,
+  "researchOnly": true,
+  "productionPointImpact": 0,
+  "marketHistory": [
+    {
+      "observedAt": "2026-12-08T01:29:32.638Z",
+      "capturedAt": "2026-12-08T01:29:50.709632+00:00",
+      "spread": "Buffalo Bills -2.5",
+      "homeMargin": -2.5,
+      "source": "ESPN DraftKings"
+    },
+    {
+      "observedAt": "2026-12-09T23:29:54.379Z",
+      "capturedAt": "2026-12-09T23:30:06.586105+00:00",
+      "spread": "Buffalo Bills -2.5",
+      "homeMargin": -2.5,
+      "source": "ESPN DraftKings"
+    }
+  ],
+  "marketHistoryNote": "First/last saved research observations; not verified sportsbook opening or closing prices."
+}
